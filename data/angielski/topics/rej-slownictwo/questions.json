@@ -5777,11 +5777,11 @@
   "id": "q-en-rslow-476",
   "type": "write",
   "level": 2,
-  "q": "Please speak up, I can't h _ _ _ you.",
+  "q": "The roads were so i _ _ that the buses stopped running.",
   "answers": [
-   "hear"
+   "icy"
   ],
-  "explain": "Hear – słyszeć."
+  "explain": "Icy – oblodzony; autobusy przestały jeździć."
  },
  {
   "id": "q-en-rslow-477",
@@ -5827,11 +5827,11 @@
   "id": "q-en-rslow-481",
   "type": "write",
   "level": 2,
-  "q": "The towel was still w _ _ , so I hung it in the sun.",
+  "q": "She is very r _ _ _ _ _ _ _ and always arrives on time.",
   "answers": [
-   "wet"
+   "reliable"
   ],
-  "explain": "Wet – mokry; ręcznik był jeszcze mokry."
+  "explain": "Reliable – niezawodny, na którym można polegać."
  },
  {
   "id": "q-en-rslow-482",
@@ -5857,21 +5857,21 @@
   "id": "q-en-rslow-484",
   "type": "write",
   "level": 2,
-  "q": "She wore a beautiful d _ _ _ _ to the wedding.",
+  "q": "The museum has a new e _ _ _ _ _ _ _ _ _ about space.",
   "answers": [
-   "dress"
+   "exhibition"
   ],
-  "explain": "Dress – sukienka."
+  "explain": "Exhibition – wystawa w muzeum."
  },
  {
   "id": "q-en-rslow-485",
   "type": "write",
   "level": 2,
-  "q": "The train was late, so we had to w _ _ _ for half an hour.",
+  "q": "We had to q _ _ _ _ for an hour to get the tickets.",
   "answers": [
-   "wait"
+   "queue"
   ],
-  "explain": "Wait – czekać; musieliśmy czekać pół godziny."
+  "explain": "Queue – stać w kolejce."
  },
  {
   "id": "q-en-rslow-486",
@@ -5959,7 +5959,8 @@
   "level": 3,
   "q": "She has made great ___ in her English this year. (IMPROVE)",
   "answers": [
-   "improvement"
+   "improvement",
+   "improvements"
   ],
   "explain": "Rzeczownik: improve → improvement (postęp)."
  },
@@ -6089,8 +6090,8 @@
   "level": 3,
   "q": "He ++glanced++ at his watch.",
   "options": [
-   "stared for long",
    "looked briefly",
+   "stared for a long time",
    "searched",
    "studied"
   ],
@@ -6101,7 +6102,7 @@
   "id": "q-en-rslow-506",
   "type": "choice",
   "level": 2,
-  "q": "The ++ancient++ temple is in ruins.",
+  "q": "The ++ancient++ temple attracts thousands of visitors.",
   "options": [
    "very famous",
    "very old",

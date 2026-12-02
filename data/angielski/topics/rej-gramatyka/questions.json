@@ -6549,7 +6549,8 @@
   "group": "g-en-rgram-13",
   "gap": 1,
   "answers": [
-   "of"
+   "of",
+   "about"
   ],
   "explain": "Dream of + forma -ing: marzyć o czymś."
  },
@@ -6587,7 +6588,8 @@
   "answers": [
    "while",
    "whereas",
-   "but"
+   "but",
+   "yet"
   ],
   "explain": "Spójnik przeciwstawny: some … while / whereas others …"
  },
@@ -6761,7 +6763,9 @@
   "keyword": "promised",
   "maxWords": 5,
   "answers": [
-   "promised to help"
+   "promised to help",
+   "promised he would help",
+   "promised that he would help"
   ],
   "explain": "Promise + bezokolicznik z to."
  },
@@ -6773,7 +6777,10 @@
   "keyword": "spent",
   "maxWords": 5,
   "answers": [
-   "spent three hours getting"
+   "spent three hours getting",
+   "spent three hours travelling",
+   "spent three hours going",
+   "spent three hours driving"
   ],
   "explain": "Spend + czas + forma -ing."
  },
@@ -6797,7 +6804,9 @@
   "keyword": "never",
   "maxWords": 5,
   "answers": [
-   "have never eaten"
+   "have never eaten",
+   "have never had",
+   "have never tried"
   ],
   "explain": "Present Perfect z never: doświadczenie."
  },
@@ -6846,7 +6855,8 @@
   "keyword": "being",
   "maxWords": 5,
   "answers": [
-   "is being looked for by"
+   "is being looked for by",
+   "is being searched for by"
   ],
   "explain": "Present Continuous Passive: is being looked for by."
  },
