@@ -2416,6 +2416,167 @@
      ]
     }
    ]
+  },
+  {
+   "id": "s-en-rej-12",
+   "format": "rejonowy",
+   "title": "Arkusz 12 – etap rejonowy",
+   "tasks": [
+    {
+     "kind": "choice-text",
+     "group": "g-en-rczyt-21",
+     "items": [
+      "q-en-rczyt-152",
+      "q-en-rczyt-153",
+      "q-en-rczyt-154",
+      "q-en-rczyt-155",
+      "q-en-rczyt-156",
+      "q-en-rczyt-157",
+      "q-en-rczyt-158",
+      "q-en-rczyt-159"
+     ]
+    },
+    {
+     "kind": "gapped-text",
+     "group": "g-en-rczyt-22",
+     "items": [
+      "q-en-rczyt-160",
+      "q-en-rczyt-161",
+      "q-en-rczyt-162",
+      "q-en-rczyt-163",
+      "q-en-rczyt-164",
+      "q-en-rczyt-165",
+      "q-en-rczyt-166"
+     ]
+    },
+    {
+     "kind": "open-cloze",
+     "group": "g-en-rgram-12",
+     "items": [
+      "q-en-rgram-453",
+      "q-en-rgram-454",
+      "q-en-rgram-455",
+      "q-en-rgram-456",
+      "q-en-rgram-457",
+      "q-en-rgram-458",
+      "q-en-rgram-459",
+      "q-en-rgram-460",
+      "q-en-rgram-461",
+      "q-en-rgram-462",
+      "q-en-rgram-463",
+      "q-en-rgram-464",
+      "q-en-rgram-465",
+      "q-en-rgram-466",
+      "q-en-rgram-467"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–15). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-rgram-468",
+      "q-en-rgram-469",
+      "q-en-rgram-470",
+      "q-en-rgram-471",
+      "q-en-rgram-472",
+      "q-en-rgram-473",
+      "q-en-rgram-474",
+      "q-en-rgram-475",
+      "q-en-rgram-476",
+      "q-en-rgram-477",
+      "q-en-rgram-478",
+      "q-en-rgram-479",
+      "q-en-rgram-480",
+      "q-en-rgram-481",
+      "q-en-rgram-482"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "instruction": "Uzupełnij luki odpowiednią formą wyrazu utworzonego od wyrazu podanego w nawiasie. Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-rslow-445",
+      "q-en-rslow-446",
+      "q-en-rslow-447",
+      "q-en-rslow-448",
+      "q-en-rslow-449",
+      "q-en-rslow-450",
+      "q-en-rslow-451",
+      "q-en-rslow-452",
+      "q-en-rslow-453",
+      "q-en-rslow-454",
+      "q-en-rslow-455",
+      "q-en-rslow-456",
+      "q-en-rslow-457",
+      "q-en-rslow-458",
+      "q-en-rslow-459"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Przeczytaj zdania. Z podanych odpowiedzi wybierz właściwą, tak aby otrzymać logiczne i gramatycznie poprawne zdania.",
+     "items": [
+      "q-en-rgram-483",
+      "q-en-rgram-484",
+      "q-en-rgram-485",
+      "q-en-rgram-486",
+      "q-en-rgram-487",
+      "q-en-rgram-488",
+      "q-en-rgram-489",
+      "q-en-rgram-490",
+      "q-en-rgram-491",
+      "q-en-rgram-492",
+      "q-en-rgram-493",
+      "q-en-rgram-494",
+      "q-en-rgram-495",
+      "q-en-rgram-496",
+      "q-en-rgram-497"
+     ]
+    },
+    {
+     "kind": "translation-choice",
+     "instruction": "Przeczytaj zdania (1–15). Wybierz tę z opcji A–D, która zawiera najwierniejsze tłumaczenie słowa lub wyrażenia w nawiasie.",
+     "items": [
+      "q-en-rslow-460",
+      "q-en-rslow-461",
+      "q-en-rslow-462",
+      "q-en-rslow-463",
+      "q-en-rslow-464",
+      "q-en-rslow-465",
+      "q-en-rslow-466",
+      "q-en-rslow-467",
+      "q-en-rslow-468",
+      "q-en-rslow-469",
+      "q-en-rslow-470",
+      "q-en-rslow-471",
+      "q-en-rslow-472",
+      "q-en-rslow-473",
+      "q-en-rslow-474"
+     ]
+    },
+    {
+     "kind": "culture",
+     "instruction": "Przeczytaj uważnie pytania, a następnie wybierz prawidłową odpowiedź A–D. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-rkult-146",
+      "q-en-rkult-147",
+      "q-en-rkult-148",
+      "q-en-rkult-149",
+      "q-en-rkult-150",
+      "q-en-rkult-151"
+     ]
+    },
+    {
+     "kind": "culture",
+     "instruction": "Na podstawie opisów świąt i ważnych dni uzupełnij ich nazwy. Podane są pierwsze litery wyrazów.",
+     "items": [
+      "q-en-rkult-152",
+      "q-en-rkult-153",
+      "q-en-rkult-154",
+      "q-en-rkult-155"
+     ]
+    }
+   ]
   }
  ]
 }

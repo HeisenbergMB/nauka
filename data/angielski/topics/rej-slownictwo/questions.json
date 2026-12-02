@@ -5401,5 +5401,366 @@
   ],
   "answer": 3,
   "explain": "Despite + rzeczownik: pomimo."
+ },
+ {
+  "id": "q-en-rslow-445",
+  "type": "write",
+  "level": 2,
+  "q": "Our teacher gave us a lot of useful ___ before the test. (ADVISE)",
+  "answers": [
+   "advice"
+  ],
+  "explain": "Rzeczownik od advise: advice (niepoliczalny)."
+ },
+ {
+  "id": "q-en-rslow-446",
+  "type": "write",
+  "level": 2,
+  "q": "The ___ of the old castle surprised all the tourists. (BEAUTIFUL)",
+  "answers": [
+   "beauty"
+  ],
+  "explain": "Rzeczownik od beautiful: beauty."
+ },
+ {
+  "id": "q-en-rslow-447",
+  "type": "write",
+  "level": 2,
+  "q": "It was a very ___ journey, and we arrived exhausted. (TIRE)",
+  "answers": [
+   "tiring"
+  ],
+  "explain": "Przymiotnik opisujący rzecz: tiring (męczący)."
+ },
+ {
+  "id": "q-en-rslow-448",
+  "type": "write",
+  "level": 1,
+  "q": "Be ___ when you cross the street. (CARE)",
+  "answers": [
+   "careful"
+  ],
+  "explain": "Przymiotnik: care + -ful."
+ },
+ {
+  "id": "q-en-rslow-449",
+  "type": "write",
+  "level": 3,
+  "q": "The shop offers a wide ___ of fresh fruit. (SELECT)",
+  "answers": [
+   "selection"
+  ],
+  "explain": "Rzeczownik: select → selection (wybór)."
+ },
+ {
+  "id": "q-en-rslow-450",
+  "type": "write",
+  "level": 3,
+  "q": "His ___ to learn made him the best student in the class. (WILLING)",
+  "answers": [
+   "willingness"
+  ],
+  "explain": "Rzeczownik: willing → willingness (chęć)."
+ },
+ {
+  "id": "q-en-rslow-451",
+  "type": "write",
+  "level": 3,
+  "q": "They had a serious ___ about money. (DISAGREE)",
+  "answers": [
+   "disagreement"
+  ],
+  "explain": "Rzeczownik: disagree → disagreement (spór)."
+ },
+ {
+  "id": "q-en-rslow-452",
+  "type": "write",
+  "level": 1,
+  "q": "She answered all the questions ___ . (CORRECT)",
+  "answers": [
+   "correctly"
+  ],
+  "explain": "Przysłówek: correct + -ly."
+ },
+ {
+  "id": "q-en-rslow-453",
+  "type": "write",
+  "level": 2,
+  "q": "The ___ of the film was changed because it was too sad. (END)",
+  "answers": [
+   "ending"
+  ],
+  "explain": "Rzeczownik: end → ending (zakończenie)."
+ },
+ {
+  "id": "q-en-rslow-454",
+  "type": "write",
+  "level": 3,
+  "q": "Unfortunately, his plan was completely ___ . (REAL)",
+  "answers": [
+   "unrealistic"
+  ],
+  "explain": "Przedrostek i przyrostek: un + real + -istic."
+ },
+ {
+  "id": "q-en-rslow-455",
+  "type": "write",
+  "level": 2,
+  "q": "We had a long ___ about the best way to solve the problem. (DISCUSS)",
+  "answers": [
+   "discussion"
+  ],
+  "explain": "Rzeczownik: discuss → discussion."
+ },
+ {
+  "id": "q-en-rslow-456",
+  "type": "write",
+  "level": 3,
+  "q": "This film is ___ for children under six. (SUIT)",
+  "answers": [
+   "unsuitable"
+  ],
+  "explain": "Przeciwieństwo: un + suit + -able."
+ },
+ {
+  "id": "q-en-rslow-457",
+  "type": "write",
+  "level": 2,
+  "q": "The ___ was very kind and brought us some water. (WAIT)",
+  "answers": [
+   "waiter",
+   "waitress"
+  ],
+  "explain": "Rzeczownik oznaczający osobę: waiter / waitress."
+ },
+ {
+  "id": "q-en-rslow-458",
+  "type": "write",
+  "level": 3,
+  "q": "He is the most ___ person I know and always sees the good side. (OPTIMIST)",
+  "answers": [
+   "optimistic"
+  ],
+  "explain": "Przymiotnik: optimist → optimistic."
+ },
+ {
+  "id": "q-en-rslow-459",
+  "type": "write",
+  "level": 3,
+  "q": "The ___ of cars has increased this year. (PRODUCE)",
+  "answers": [
+   "production"
+  ],
+  "explain": "Rzeczownik: produce → production."
+ },
+ {
+  "id": "q-en-rslow-460",
+  "type": "choice",
+  "level": 1,
+  "q": "She is (zainteresowana) in art.",
+  "options": [
+   "interests",
+   "interested",
+   "interesting",
+   "interest"
+  ],
+  "answer": 1,
+  "explain": "Be interested in – interesować się."
+ },
+ {
+  "id": "q-en-rslow-461",
+  "type": "choice",
+  "level": 1,
+  "q": "We (zgubiliśmy się) in the forest.",
+  "options": [
+   "got lost",
+   "have lost",
+   "lost ourselves",
+   "were losing"
+  ],
+  "answer": 0,
+  "explain": "Get lost – zgubić się."
+ },
+ {
+  "id": "q-en-rslow-462",
+  "type": "choice",
+  "level": 2,
+  "q": "He (ma nadzieję na) a better job.",
+  "options": [
+   "hopes for",
+   "hopes at",
+   "hopes of",
+   "hopes on"
+  ],
+  "answer": 0,
+  "explain": "Hope for – mieć nadzieję na."
+ },
+ {
+  "id": "q-en-rslow-463",
+  "type": "choice",
+  "level": 2,
+  "q": "Could you (zwrócić mi) the money tomorrow?",
+  "options": [
+   "return me",
+   "back me",
+   "get me back",
+   "give me back"
+  ],
+  "answer": 3,
+  "explain": "Give somebody back – oddać komuś."
+ },
+ {
+  "id": "q-en-rslow-464",
+  "type": "choice",
+  "level": 2,
+  "q": "(Zamiast) walking, we took a taxi.",
+  "options": [
+   "Rather",
+   "Instead",
+   "Despite",
+   "Instead of"
+  ],
+  "answer": 3,
+  "explain": "Instead of + forma -ing."
+ },
+ {
+  "id": "q-en-rslow-465",
+  "type": "choice",
+  "level": 2,
+  "q": "I can't (znieść) this noise.",
+  "options": [
+   "wear",
+   "carry",
+   "stand",
+   "hold"
+  ],
+  "answer": 2,
+  "explain": "Can't stand – nie znosić."
+ },
+ {
+  "id": "q-en-rslow-466",
+  "type": "choice",
+  "level": 1,
+  "q": "He is (dobry w) mathematics.",
+  "options": [
+   "good at",
+   "good in",
+   "good on",
+   "good for"
+  ],
+  "answer": 0,
+  "explain": "Good at – dobry w (dziedzinie)."
+ },
+ {
+  "id": "q-en-rslow-467",
+  "type": "choice",
+  "level": 2,
+  "q": "The film (był oparty na) a true story.",
+  "options": [
+   "was basing on",
+   "was based in",
+   "was based on",
+   "is based of"
+  ],
+  "answer": 2,
+  "explain": "Be based on – opierać się na."
+ },
+ {
+  "id": "q-en-rslow-468",
+  "type": "choice",
+  "level": 2,
+  "q": "I (wolę) tea to coffee.",
+  "options": [
+   "am preferring",
+   "prefer",
+   "like more",
+   "would rather"
+  ],
+  "answer": 1,
+  "explain": "Prefer A to B – woleć A niż B."
+ },
+ {
+  "id": "q-en-rslow-469",
+  "type": "choice",
+  "level": 2,
+  "q": "It's (zabronione) to park here.",
+  "options": [
+   "forbade",
+   "forbidden",
+   "forbid",
+   "forbidding"
+  ],
+  "answer": 1,
+  "explain": "Be forbidden – być zabronionym."
+ },
+ {
+  "id": "q-en-rslow-470",
+  "type": "choice",
+  "level": 3,
+  "q": "She (przeprosiła nas za) being late.",
+  "options": [
+   "apologised for us",
+   "excused us for",
+   "apologised to us for",
+   "apologised us for"
+  ],
+  "answer": 2,
+  "explain": "Apologise to somebody for something."
+ },
+ {
+  "id": "q-en-rslow-471",
+  "type": "choice",
+  "level": 1,
+  "q": "(Chociaż) it was cold, we went swimming.",
+  "options": [
+   "Because",
+   "Despite",
+   "Although",
+   "However"
+  ],
+  "answer": 2,
+  "explain": "Although + zdanie: chociaż."
+ },
+ {
+  "id": "q-en-rslow-472",
+  "type": "choice",
+  "level": 2,
+  "q": "We (zabrakło nam) milk, so I went to the shop.",
+  "options": [
+   "ran out of",
+   "ran out",
+   "ran over",
+   "run out of"
+  ],
+  "answer": 0,
+  "explain": "Run out of – wyczerpać zapasy."
+ },
+ {
+  "id": "q-en-rslow-473",
+  "type": "choice",
+  "level": 1,
+  "q": "We (musimy się pospieszyć); the film starts in five minutes.",
+  "options": [
+   "need hurry",
+   "have hurry up",
+   "have to hurry up",
+   "must to hurry"
+  ],
+  "answer": 2,
+  "explain": "Have to + bezokolicznik."
+ },
+ {
+  "id": "q-en-rslow-474",
+  "type": "choice",
+  "level": 1,
+  "q": "He (spóźnił się na) the last train.",
+  "options": [
+   "missed",
+   "late",
+   "lost",
+   "failed"
+  ],
+  "answer": 0,
+  "explain": "Miss the train – spóźnić się na pociąg."
  }
 ]

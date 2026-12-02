@@ -1940,5 +1940,195 @@
   ],
   "answer": 1,
   "explain": "Prawie dziewięciu na dziesięciu mieszkańców popiera zakaz."
+ },
+ {
+  "id": "q-en-rczyt-152",
+  "type": "choice",
+  "level": 1,
+  "q": "What is the main rule of the community fridge?",
+  "group": "g-en-rczyt-21",
+  "options": [
+   "Only people without money may take food.",
+   "Every person must pay a small fee.",
+   "People leave food they do not need and take food they need.",
+   "Food may be taken only in the morning."
+  ],
+  "answer": 2,
+  "explain": "Zasada: kto ma za dużo jedzenia – zostawia, kto potrzebuje – bierze."
+ },
+ {
+  "id": "q-en-rczyt-153",
+  "type": "choice",
+  "level": 1,
+  "q": "Why did Helen Marsh start the project?",
+  "group": "g-en-rczyt-21",
+  "options": [
+   "Her neighbours asked her to do it.",
+   "She wanted to open a new bakery.",
+   "She was shocked by how much good food was thrown away.",
+   "She had too much food at home."
+  ],
+  "answer": 2,
+  "explain": "Pracowała w supermarkecie i raził ją widok wyrzucanego jedzenia."
+ },
+ {
+  "id": "q-en-rczyt-154",
+  "type": "choice",
+  "level": 2,
+  "q": "How did Helen get a fridge for the street?",
+  "group": "g-en-rczyt-21",
+  "options": [
+   "Her neighbours bought it for her.",
+   "The bakery owner allowed her to put an old fridge outside.",
+   "The council gave her a new one.",
+   "A supermarket donated it to the school."
+  ],
+  "answer": 1,
+  "explain": "Przekonała właściciela piekarni, by pozwolił postawić starą lodówkę na zewnątrz."
+ },
+ {
+  "id": "q-en-rczyt-155",
+  "type": "choice",
+  "level": 2,
+  "q": "What do the volunteers do every morning?",
+  "group": "g-en-rczyt-21",
+  "options": [
+   "They cook soup for the neighbours.",
+   "They bring fruit from schools.",
+   "They check the fridge and remove unsafe food.",
+   "They count the people who take food."
+  ],
+  "answer": 2,
+  "explain": "Wolontariusze sprawdzają lodówkę i wyrzucają to, co nie nadaje się do jedzenia."
+ },
+ {
+  "id": "q-en-rczyt-156",
+  "type": "choice",
+  "level": 2,
+  "q": "How do local schools help?",
+  "group": "g-en-rczyt-21",
+  "options": [
+   "Pupils bring fruit left over from lunch.",
+   "They sell cakes in front of the fridge.",
+   "They give free lunches to Helen.",
+   "They clean the fridge every Friday."
+  ],
+  "answer": 0,
+  "explain": "Uczniowie przynoszą owoce, które zostały po obiedzie, w piątkowe popołudnia."
+ },
+ {
+  "id": "q-en-rczyt-157",
+  "type": "choice",
+  "level": 2,
+  "q": "Why did the health department ask for a sign?",
+  "group": "g-en-rczyt-21",
+  "options": [
+   "To warn shopkeepers about the project.",
+   "To show when the fridge is open.",
+   "To ask people to give money.",
+   "To list foods that must never be left in the fridge."
+  ],
+  "answer": 3,
+  "explain": "Tablica ma wymieniać produkty, których nie wolno zostawiać (np. surowa ryba)."
+ },
+ {
+  "id": "q-en-rczyt-158",
+  "type": "choice",
+  "level": 3,
+  "q": "What does Helen think about the fridge?",
+  "group": "g-en-rczyt-21",
+  "options": [
+   "It is too expensive to keep.",
+   "It is only for people who live in the street.",
+   "It supports people with little money and shows how much food we waste.",
+   "It will soon replace the shops."
+  ],
+  "answer": 2,
+  "explain": "Helen mówi, że lodówka pomaga osobom w trudnej sytuacji i uświadamia skalę marnowania jedzenia."
+ },
+ {
+  "id": "q-en-rczyt-159",
+  "type": "choice",
+  "level": 3,
+  "q": "In paragraph 2, the words 'whatever they could spare' mean ...",
+  "group": "g-en-rczyt-21",
+  "options": [
+   "anything they had more than they needed",
+   "only things that were old",
+   "food they wanted to throw away",
+   "everything they had bought that day"
+  ],
+  "answer": 0,
+  "explain": "Spare – mieć coś ponad własne potrzeby, móc się podzielić."
+ },
+ {
+  "id": "q-en-rczyt-160",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (1)",
+  "group": "g-en-rczyt-22",
+  "gap": 1,
+  "answer": 2,
+  "explain": "Zdanie opisuje brak pośpiechu i pasuje do „The boat moved at the speed of a person walking”."
+ },
+ {
+  "id": "q-en-rczyt-161",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (2)",
+  "group": "g-en-rczyt-22",
+  "gap": 2,
+  "answer": 5,
+  "explain": "„At first … By the afternoon, however” – pierwsze próby sterowania kontrastują z popołudniem."
+ },
+ {
+  "id": "q-en-rczyt-162",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (3)",
+  "group": "g-en-rczyt-22",
+  "gap": 3,
+  "answer": 1,
+  "explain": "Po opisie śluzy: „Each time we came to one” odnosi się do locks; dalej uczniowie kręcą korbą."
+ },
+ {
+  "id": "q-en-rczyt-163",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (4)",
+  "group": "g-en-rczyt-22",
+  "gap": 4,
+  "answer": 4,
+  "explain": "Brak telewizji i słaby zasięg; „Instead, we played cards” kontynuuje ten wątek."
+ },
+ {
+  "id": "q-en-rczyt-164",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (5)",
+  "group": "g-en-rczyt-22",
+  "gap": 5,
+  "answer": 8,
+  "explain": "Ciche wieczory; „Still, I did not miss my phone” – kontrast z początkowym dziwnym uczuciem."
+ },
+ {
+  "id": "q-en-rczyt-165",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (6)",
+  "group": "g-en-rczyt-22",
+  "gap": 6,
+  "answer": 7,
+  "explain": "„Even so” – ojciec nie narzekał mimo deszczu i wiatru; dalej: „He said…”."
+ },
+ {
+  "id": "q-en-rczyt-166",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (7)",
+  "group": "g-en-rczyt-22",
+  "gap": 7,
+  "answer": 3,
+  "explain": "Pożegnanie z łodzią prowadzi do planów na następne lato."
  }
 ]

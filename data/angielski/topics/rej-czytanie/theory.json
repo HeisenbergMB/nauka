@@ -237,6 +237,27 @@
    "id": "g-en-rczyt-20",
    "instruction": "Przeczytaj uważnie tekst, a następnie zdania pod tekstem (1–9) i zdecyduj, czy są prawdziwe (TRUE), czy fałszywe (FALSE). Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
    "text": "The town without plastic bags\n\nWhen the small coastal town of Seaford decided to ban plastic bags in 2018, many shopkeepers were afraid that customers would simply go to supermarkets in the next town. In fact, the opposite happened. Within a year, the number of shoppers in the high street had grown, and the beach, which used to be covered with torn bags after every storm, became much cleaner.\n\nThe idea came from a group of pupils at the local school. They counted the bags they found on the beach during one weekend: there were over four hundred. They sent the results to the council together with a short film, and the councillors were so impressed that they invited the pupils to speak at a meeting.\n\nThe new rules were not complicated. Shops could no longer give away plastic bags, but they could sell paper ones for a few pence, and most people quickly learnt to bring their own bags from home. A local factory also started making cloth bags, which gave work to six people.\n\nNot everything went smoothly. Some elderly residents complained that the cloth bags were too small for heavy shopping, and a few visitors were surprised when they were asked to pay for a paper bag. Nevertheless, a recent survey showed that nearly nine out of ten inhabitants support the ban, and other towns have now asked Seaford for advice.\n\n(Tekst został wymyślony na potrzeby ćwiczenia.)"
+  },
+  {
+   "id": "g-en-rczyt-21",
+   "instruction": "Przeczytaj uważnie tekst, a następnie pytania (1–8). Wybierz właściwą odpowiedź A–D. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+   "text": "The community fridge\n\nOn the corner of Mill Street, next to a bakery, stands a large white fridge that anybody can open. It is called a 'community fridge', and its rule is simple: if you have too much food, you leave it there; if you need food, you take it. Nobody asks questions and nobody has to pay.\n\nThe idea came from a woman named Helen Marsh, who worked in a supermarket and was shocked by the amount of food that was thrown away every evening. 'Most of it was perfectly good,' she says. 'It was only a day past the date on the label.' In 2019 she persuaded the owner of the bakery to let her put an old fridge outside, and she asked her neighbours to bring whatever they could spare.\n\nWithin a few weeks the fridge was full of vegetables from gardens, bread, jars of soup and even birthday cakes. A group of volunteers now checks it every morning and throws away anything that is no longer safe to eat. Local schools have joined in, too: pupils collect fruit that is left over from lunch and bring it on Friday afternoons.\n\nNot everybody likes the project. A few shopkeepers worry that people will stop buying food, and the health department asked for a sign listing foods that must never be left in the fridge, such as raw fish. Helen answers that the fridge is not a replacement for shops. 'It helps people who struggle at the end of the month,' she says, 'and it reminds the rest of us how much we waste.'\n\n(Tekst został wymyślony na potrzeby ćwiczenia.)"
+  },
+  {
+   "id": "g-en-rczyt-22",
+   "instruction": "Przeczytaj tekst, z którego usunięto 7 zdań. Dla każdej luki wybierz literę (A–I) oznaczającą brakujące zdanie tak, aby otrzymać spójny i logiczny tekst. Uwaga: 2 zdania zostały podane dodatkowo i nie pasują do żadnej luki.",
+   "text": "A holiday on a canal boat\n\nLast August, my family spent a week on a narrow canal boat, and it was the slowest holiday I have ever had. (1)___ The boat moved at the speed of a person walking, so we had plenty of time to look at the fields, the ducks and the old stone bridges.\n\nOn the first morning my father was in charge of steering. (2)___ By the afternoon, however, he had learnt to keep the boat in the middle of the water, and nobody screamed any more.\n\nThe most exciting parts were the locks. A lock is a kind of water lift that carries the boat up or down to the next level. (3)___ My sister and I had to turn a heavy handle, and it took almost ten minutes before the gates opened.\n\nIn the evenings we tied the boat to the bank and cooked dinner in the tiny kitchen. (4)___ Instead, we played cards by candlelight and listened to the frogs. (5)___ Still, I did not miss my phone as much as I had expected.\n\nOn the last day it rained heavily, and the cold wind made steering very unpleasant. (6)___ He said that it was the best holiday he had had for years. (7)___ Next summer we want to try a different canal in another part of the country.\n\n(Tekst został wymyślony na potrzeby ćwiczenia.)",
+   "bank": [
+    "Our neighbours have a much bigger boat than ours.",
+    "Each time we came to one, we had to stop and open the gates ourselves.",
+    "There were no motorways, no traffic jams and no timetables to follow.",
+    "When we returned the boat, we were almost sad to leave.",
+    "There was no television on board, and the signal for mobile phones was very weak.",
+    "At first, he kept hitting the bank, and my mother was afraid we would end up in a field.",
+    "My cousin, who lives in Canada, also loves boats.",
+    "Even so, my father, who usually hates bad weather, did not complain once.",
+    "The evenings were very quiet, and at first that felt strange."
+   ]
   }
  ]
 }

@@ -1923,5 +1923,133 @@
   ],
   "answer": 2,
   "explain": "Kongres USA zbiera się w Kapitolu w Waszyngtonie."
+ },
+ {
+  "id": "q-en-rkult-146",
+  "type": "choice",
+  "level": 2,
+  "q": "Stonehenge is a prehistoric monument in the south of ...",
+  "options": [
+   "Wales",
+   "Scotland",
+   "Ireland",
+   "England"
+  ],
+  "answer": 3,
+  "explain": "Stonehenge leży w południowej Anglii."
+ },
+ {
+  "id": "q-en-rkult-147",
+  "type": "choice",
+  "level": 3,
+  "q": "The American Declaration of Independence was signed in the city of ...",
+  "options": [
+   "Washington",
+   "Philadelphia",
+   "Boston",
+   "New York"
+  ],
+  "answer": 1,
+  "explain": "Deklarację niepodległości podpisano w Filadelfii w 1776 roku."
+ },
+ {
+  "id": "q-en-rkult-148",
+  "type": "choice",
+  "level": 3,
+  "q": "The oldest university in Britain is in ...",
+  "options": [
+   "Durham",
+   "Cambridge",
+   "Oxford",
+   "London"
+  ],
+  "answer": 2,
+  "explain": "Najstarszy uniwersytet w Wielkiej Brytanii znajduje się w Oksfordzie."
+ },
+ {
+  "id": "q-en-rkult-149",
+  "type": "choice",
+  "level": 2,
+  "q": "The national symbol of Wales is the ...",
+  "options": [
+   "rose",
+   "thistle",
+   "shamrock",
+   "daffodil"
+  ],
+  "answer": 3,
+  "explain": "Narcyz (daffodil) to symbol Walii."
+ },
+ {
+  "id": "q-en-rkult-150",
+  "type": "choice",
+  "level": 2,
+  "q": "Hollywood, the centre of American film, is part of the city of ...",
+  "options": [
+   "Miami",
+   "Las Vegas",
+   "Los Angeles",
+   "San Francisco"
+  ],
+  "answer": 2,
+  "explain": "Hollywood jest dzielnicą Los Angeles."
+ },
+ {
+  "id": "q-en-rkult-151",
+  "type": "choice",
+  "level": 3,
+  "q": "The guards in front of Buckingham Palace wear tall fur hats known as ...",
+  "options": [
+   "top hats",
+   "helmets",
+   "berets",
+   "bearskins"
+  ],
+  "answer": 3,
+  "explain": "Wysokie futrzane czapki gwardzistów to bearskins."
+ },
+ {
+  "id": "q-en-rkult-152",
+  "type": "write",
+  "level": 2,
+  "q": "G___________ F___________ N___________ – 5 November, when people in Britain light bonfires and watch fireworks",
+  "answers": [
+   "Guy Fawkes Night"
+  ],
+  "explain": "Guy Fawkes Night (Bonfire Night) – 5 listopada."
+ },
+ {
+  "id": "q-en-rkult-153",
+  "type": "write",
+  "level": 3,
+  "q": "M___________ L___________ K___________ D___________ – a January holiday in the USA that honours a famous civil rights leader",
+  "answers": [
+   "Martin Luther King Day",
+   "Martin Luther King Jr. Day",
+   "Martin Luther King Jr Day"
+  ],
+  "explain": "Martin Luther King Day – amerykańskie święto w styczniu."
+ },
+ {
+  "id": "q-en-rkult-154",
+  "type": "write",
+  "level": 2,
+  "q": "S___________ P___________ D___________ – 17 March, the day of the patron saint of Ireland",
+  "answers": [
+   "Saint Patrick's Day",
+   "St Patrick's Day",
+   "St. Patrick's Day"
+  ],
+  "explain": "Saint Patrick's Day – 17 marca, dzień patrona Irlandii."
+ },
+ {
+  "id": "q-en-rkult-155",
+  "type": "write",
+  "level": 1,
+  "q": "I___________ D___________ – 4 July, the American national holiday with parades and fireworks",
+  "answers": [
+   "Independence Day"
+  ],
+  "explain": "Independence Day – 4 lipca w USA."
  }
 ]
