@@ -1928,15 +1928,15 @@
   "id": "q-en-rkult-146",
   "type": "choice",
   "level": 2,
-  "q": "Stonehenge is a prehistoric monument in the south of ...",
+  "q": "Which of these cities is the capital of Northern Ireland?",
   "options": [
-   "Wales",
-   "Scotland",
-   "Ireland",
-   "England"
+   "Derry",
+   "Dublin",
+   "Belfast",
+   "Cork"
   ],
-  "answer": 3,
-  "explain": "Stonehenge leży w południowej Anglii."
+  "answer": 2,
+  "explain": "Stolicą Irlandii Północnej jest Belfast."
  },
  {
   "id": "q-en-rkult-147",
@@ -1970,7 +1970,7 @@
   "id": "q-en-rkult-149",
   "type": "choice",
   "level": 2,
-  "q": "The national symbol of Wales is the ...",
+  "q": "The national flower of Wales is the ...",
   "options": [
    "rose",
    "thistle",
@@ -1984,15 +1984,15 @@
   "id": "q-en-rkult-150",
   "type": "choice",
   "level": 2,
-  "q": "Hollywood, the centre of American film, is part of the city of ...",
+  "q": "The cable cars known for climbing steep hills run in the city of ...",
   "options": [
-   "Miami",
-   "Las Vegas",
+   "Seattle",
+   "San Diego",
    "Los Angeles",
    "San Francisco"
   ],
-  "answer": 2,
-  "explain": "Hollywood jest dzielnicą Los Angeles."
+  "answer": 3,
+  "explain": "Słynne tramwaje linowe kursują w San Francisco."
  },
  {
   "id": "q-en-rkult-151",
@@ -2051,5 +2051,145 @@
    "Independence Day"
   ],
   "explain": "Independence Day – 4 lipca w USA."
+ },
+ {
+  "id": "q-en-rkult-156",
+  "type": "choice",
+  "level": 3,
+  "q": "In the UK, Remembrance Day in November is held to remember ...",
+  "options": [
+   "a famous queen",
+   "the founding of the country",
+   "the end of winter",
+   "soldiers who died in wars"
+  ],
+  "answer": 3,
+  "explain": "Remembrance Day upamiętnia żołnierzy poległych w wojnach."
+ },
+ {
+  "id": "q-en-rkult-157",
+  "type": "choice",
+  "level": 3,
+  "q": "The American national anthem is called ...",
+  "options": [
+   "America the Beautiful",
+   "God Bless America",
+   "Yankee Doodle",
+   "The Star-Spangled Banner"
+  ],
+  "answer": 3,
+  "explain": "Hymn USA to „The Star-Spangled Banner”."
+ },
+ {
+  "id": "q-en-rkult-158",
+  "type": "choice",
+  "level": 2,
+  "q": "The English city that the Beatles came from is ...",
+  "options": [
+   "Bristol",
+   "Leeds",
+   "Liverpool",
+   "Manchester"
+  ],
+  "answer": 2,
+  "explain": "Beatlesi pochodzą z Liverpoolu."
+ },
+ {
+  "id": "q-en-rkult-159",
+  "type": "choice",
+  "level": 3,
+  "q": "Pancake Day (Shrove Tuesday) comes just before ...",
+  "options": [
+   "Halloween",
+   "Christmas",
+   "Easter Monday",
+   "Lent"
+  ],
+  "answer": 3,
+  "explain": "Shrove Tuesday poprzedza początek Wielkiego Postu (Lent)."
+ },
+ {
+  "id": "q-en-rkult-160",
+  "type": "choice",
+  "level": 3,
+  "q": "The Grand Canyon is in the state of ...",
+  "options": [
+   "Arizona",
+   "Texas",
+   "Colorado",
+   "Florida"
+  ],
+  "answer": 0,
+  "explain": "Wielki Kanion leży w stanie Arizona."
+ },
+ {
+  "id": "q-en-rkult-161",
+  "type": "choice",
+  "level": 2,
+  "q": "The UK Parliament is made up of the House of Commons and the House of ...",
+  "options": [
+   "Kings",
+   "Lords",
+   "Ministers",
+   "Judges"
+  ],
+  "answer": 1,
+  "explain": "Brytyjski parlament tworzą Izba Gmin i Izba Lordów."
+ },
+ {
+  "id": "q-en-rkult-162",
+  "type": "choice",
+  "level": 2,
+  "q": "Traditional British 'fish and chips' were often served wrapped in ...",
+  "options": [
+   "leaves",
+   "plastic bags",
+   "paper",
+   "foil"
+  ],
+  "answer": 2,
+  "explain": "Tradycyjnie fish and chips zawijano w papier."
+ },
+ {
+  "id": "q-en-rkult-163",
+  "type": "choice",
+  "level": 3,
+  "q": "The 'Pilgrim Fathers' sailed to America on a ship called the ...",
+  "options": [
+   "Endeavour",
+   "Mayflower",
+   "Titanic",
+   "Victory"
+  ],
+  "answer": 1,
+  "explain": "Ojcowie Pielgrzymi przypłynęli do Ameryki na statku Mayflower."
+ },
+ {
+  "id": "q-en-rkult-164",
+  "type": "choice",
+  "level": 3,
+  "q": "Haggis is traditionally eaten on Burns Night, which honours a Scottish ...",
+  "options": [
+   "king",
+   "footballer",
+   "painter",
+   "poet"
+  ],
+  "answer": 3,
+  "explain": "Burns Night upamiętnia szkockiego poetę Roberta Burnsa."
+ },
+ {
+  "id": "q-en-rkult-165",
+  "type": "choice",
+  "level": 2,
+  "q": "Mount Rushmore in South Dakota shows the faces of four American ...",
+  "options": [
+   "astronauts",
+   "generals",
+   "presidents",
+   "explorers"
+  ],
+  "answer": 2,
+  "explain": "Na górze Rushmore wyrzeźbiono twarze czterech prezydentów USA."
  }
 ]

@@ -256,7 +256,27 @@
     "At first, he kept hitting the bank, and my mother was afraid we would end up in a field.",
     "My cousin, who lives in Canada, also loves boats.",
     "Even so, my father, who usually hates bad weather, did not complain once.",
-    "The evenings were very quiet, and at first that felt strange."
+    "Without any screens to look at, the evenings were very quiet, and at first that felt strange."
+   ]
+  },
+  {
+   "id": "g-en-rczyt-23",
+   "instruction": "Przeczytaj uważnie tekst, a następnie zdania pod tekstem (1–8) i zdecyduj, czy są prawdziwe (TRUE), czy fałszywe (FALSE). Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+   "text": "Escape rooms\n\nAn escape room is a game in which a small group of players is locked in a room and has sixty minutes to find clues, solve puzzles and open the door. The first rooms appeared in Japan in 2007, and since then thousands have opened all over the world, from big cities to tiny villages.\n\nMost rooms have a story. In one, players are detectives who must find a stolen painting before the owner returns; in another, they are travellers trapped in an old submarine. Designers spend several months preparing each room, because every puzzle has to be difficult enough to be interesting but never so hard that the players give up. If a team is completely stuck, a game master watching on a screen can send a hint through a speaker.\n\nEscape rooms are popular with families, school classes and even companies, which send their employees to learn teamwork. Players say that the key to success is communication: people who work alone usually miss important clues, while teams who share everything find them quickly. On average, only about one group in three manages to leave in time.\n\nSome people, however, say that the games are too expensive, and a few parents worry about children spending an hour in a dark, locked room. Owners reply that the doors are never really locked and that anybody can leave whenever they want.\n\n(Tekst został wymyślony na potrzeby ćwiczenia.)"
+  },
+  {
+   "id": "g-en-rczyt-24",
+   "instruction": "Przeczytaj tekst, z którego usunięto 6 zdań. Dla każdej luki wybierz literę (A–H) oznaczającą brakujące zdanie tak, aby otrzymać spójny i logiczny tekst. Uwaga: 2 zdania zostały podane dodatkowo i nie pasują do żadnej luki.",
+   "text": "The photography club\n\nWhen our school started a photography club last September, I joined only because my best friend did. I had never taken a picture with anything better than a phone. (1)___ Our teacher, Mr Collins, did not seem to mind. 'Everybody starts somewhere,' he said, and gave each of us an old camera from the cupboard.\n\nIn the first lesson we learnt that taking a good photograph is not about expensive equipment. (2)___ Mr Collins told us to walk around the school and look for things that other people usually ignore: the shadows of the railings, a puddle in the car park, an old door with peeling paint.\n\nAt first I found the exercise silly. (3)___ After an hour, I had a dozen pictures that I actually liked, and I began to see the school with new eyes.\n\nEvery month the club chooses the best pictures and puts them on the wall in the main corridor. (4)___ Last month one of mine was among them, and I was very proud.\n\nIn March we are going to take part in a competition for young photographers. (5)___ The winner will get a real camera and a trip to an exhibition in London. I do not expect to win. (6)___ But whatever happens, I am glad that I joined the club, and not only because of my friend.\n\n(Tekst został wymyślony na potrzeby ćwiczenia.)",
+   "bank": [
+    "The club meets every Thursday after lessons in the art room.",
+    "Many of the other competitors are much older and have been taking pictures for years.",
+    "It is more important to notice interesting moments and to look at ordinary things in a different way.",
+    "Each competitor has to send in five pictures on the theme 'My town'.",
+    "Some of the other members, however, already knew how to use a proper camera, and I felt a little embarrassed.",
+    "My brother prefers painting to photography.",
+    "Anyone who walks past can see them, so it is a great honour to be chosen.",
+    "Nothing looked interesting, and I kept wondering why anyone would photograph a puddle."
    ]
   }
  ]

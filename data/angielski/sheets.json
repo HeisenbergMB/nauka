@@ -2577,6 +2577,167 @@
      ]
     }
    ]
+  },
+  {
+   "id": "s-en-rej-13",
+   "format": "rejonowy",
+   "title": "Arkusz 13 – etap rejonowy",
+   "tasks": [
+    {
+     "kind": "tf",
+     "group": "g-en-rczyt-23",
+     "items": [
+      "q-en-rczyt-167",
+      "q-en-rczyt-168",
+      "q-en-rczyt-169",
+      "q-en-rczyt-170",
+      "q-en-rczyt-171",
+      "q-en-rczyt-172",
+      "q-en-rczyt-173",
+      "q-en-rczyt-174"
+     ]
+    },
+    {
+     "kind": "gapped-text",
+     "group": "g-en-rczyt-24",
+     "items": [
+      "q-en-rczyt-175",
+      "q-en-rczyt-176",
+      "q-en-rczyt-177",
+      "q-en-rczyt-178",
+      "q-en-rczyt-179",
+      "q-en-rczyt-180"
+     ]
+    },
+    {
+     "kind": "open-cloze",
+     "group": "g-en-rgram-13",
+     "items": [
+      "q-en-rgram-498",
+      "q-en-rgram-499",
+      "q-en-rgram-500",
+      "q-en-rgram-501",
+      "q-en-rgram-502",
+      "q-en-rgram-503",
+      "q-en-rgram-504",
+      "q-en-rgram-505",
+      "q-en-rgram-506",
+      "q-en-rgram-507",
+      "q-en-rgram-508",
+      "q-en-rgram-509",
+      "q-en-rgram-510",
+      "q-en-rgram-511"
+     ]
+    },
+    {
+     "kind": "first-letter",
+     "instruction": "Uzupełnij każde zdanie jednym pasującym słowem. Wymagana jest całkowita poprawność pisowni wpisywanych słów. Liczba kresek odpowiada liczbie brakujących liter w słowie. Niektóre litery zostały już podane.",
+     "items": [
+      "q-en-rslow-475",
+      "q-en-rslow-476",
+      "q-en-rslow-477",
+      "q-en-rslow-478",
+      "q-en-rslow-479",
+      "q-en-rslow-480",
+      "q-en-rslow-481",
+      "q-en-rslow-482",
+      "q-en-rslow-483",
+      "q-en-rslow-484",
+      "q-en-rslow-485",
+      "q-en-rslow-486",
+      "q-en-rslow-487",
+      "q-en-rslow-488",
+      "q-en-rslow-489"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–15). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-rgram-512",
+      "q-en-rgram-513",
+      "q-en-rgram-514",
+      "q-en-rgram-515",
+      "q-en-rgram-516",
+      "q-en-rgram-517",
+      "q-en-rgram-518",
+      "q-en-rgram-519",
+      "q-en-rgram-520",
+      "q-en-rgram-521",
+      "q-en-rgram-522",
+      "q-en-rgram-523",
+      "q-en-rgram-524",
+      "q-en-rgram-525",
+      "q-en-rgram-526"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "instruction": "Przeczytaj zdania. Uzupełnij każdą lukę jednym wyrazem, przekształcając wyraz podany na końcu każdego zdania, tak aby powstało spójne i logiczne zdanie. Wymagana jest pełna poprawność gramatyczna i ortograficzna wpisywanych wyrazów.",
+     "items": [
+      "q-en-rslow-490",
+      "q-en-rslow-491",
+      "q-en-rslow-492",
+      "q-en-rslow-493",
+      "q-en-rslow-494",
+      "q-en-rslow-495",
+      "q-en-rslow-496",
+      "q-en-rslow-497",
+      "q-en-rslow-498",
+      "q-en-rslow-499"
+     ]
+    },
+    {
+     "kind": "synonym-replace",
+     "instruction": "Przeczytaj zdania (1–10). Wybierz tę z opcji A–D, której znaczenie jest najbardziej zbliżone do podkreślonego słowa.",
+     "items": [
+      "q-en-rslow-500",
+      "q-en-rslow-501",
+      "q-en-rslow-502",
+      "q-en-rslow-503",
+      "q-en-rslow-504",
+      "q-en-rslow-505",
+      "q-en-rslow-506",
+      "q-en-rslow-507",
+      "q-en-rslow-508",
+      "q-en-rslow-509"
+     ]
+    },
+    {
+     "kind": "translation-choice",
+     "instruction": "Z podanych wersji tłumaczenia wybierz właściwe, tak aby otrzymać logiczne i gramatycznie poprawne zdania.",
+     "items": [
+      "q-en-rslow-510",
+      "q-en-rslow-511",
+      "q-en-rslow-512",
+      "q-en-rslow-513",
+      "q-en-rslow-514",
+      "q-en-rslow-515",
+      "q-en-rslow-516",
+      "q-en-rslow-517",
+      "q-en-rslow-518",
+      "q-en-rslow-519",
+      "q-en-rslow-520",
+      "q-en-rslow-521"
+     ]
+    },
+    {
+     "kind": "culture",
+     "instruction": "Przeczytaj uważnie pytania, a następnie wybierz prawidłową odpowiedź A–D. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-rkult-156",
+      "q-en-rkult-157",
+      "q-en-rkult-158",
+      "q-en-rkult-159",
+      "q-en-rkult-160",
+      "q-en-rkult-161",
+      "q-en-rkult-162",
+      "q-en-rkult-163",
+      "q-en-rkult-164",
+      "q-en-rkult-165"
+     ]
+    }
+   ]
   }
  ]
 }

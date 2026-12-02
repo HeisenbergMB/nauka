@@ -1965,7 +1965,7 @@
   "options": [
    "Her neighbours asked her to do it.",
    "She wanted to open a new bakery.",
-   "She was shocked by how much good food was thrown away.",
+   "She was upset about the amount of perfectly good food that went to waste.",
    "She had too much food at home."
   ],
   "answer": 2,
@@ -1981,7 +1981,7 @@
    "Her neighbours bought it for her.",
    "The bakery owner allowed her to put an old fridge outside.",
    "The council gave her a new one.",
-   "A supermarket donated it to the school."
+   "A supermarket gave her an old one."
   ],
   "answer": 1,
   "explain": "Przekonała właściciela piekarni, by pozwolił postawić starą lodówkę na zewnątrz."
@@ -1994,8 +1994,8 @@
   "group": "g-en-rczyt-21",
   "options": [
    "They cook soup for the neighbours.",
-   "They bring fruit from schools.",
-   "They check the fridge and remove unsafe food.",
+   "They collect fruit from the local schools.",
+   "They look through the fridge and get rid of food that is no longer fit to eat.",
    "They count the people who take food."
   ],
   "answer": 2,
@@ -2008,9 +2008,9 @@
   "q": "How do local schools help?",
   "group": "g-en-rczyt-21",
   "options": [
-   "Pupils bring fruit left over from lunch.",
+   "Pupils bring the fruit that nobody ate at lunch.",
    "They sell cakes in front of the fridge.",
-   "They give free lunches to Helen.",
+   "Pupils bring cakes on Friday mornings.",
    "They clean the fridge every Friday."
   ],
   "answer": 0,
@@ -2026,7 +2026,7 @@
    "To warn shopkeepers about the project.",
    "To show when the fridge is open.",
    "To ask people to give money.",
-   "To list foods that must never be left in the fridge."
+   "To make clear which products are not allowed inside."
   ],
   "answer": 3,
   "explain": "Tablica ma wymieniać produkty, których nie wolno zostawiać (np. surowa ryba)."
@@ -2130,5 +2130,177 @@
   "gap": 7,
   "answer": 3,
   "explain": "Pożegnanie z łodzią prowadzi do planów na następne lato."
+ },
+ {
+  "id": "q-en-rczyt-167",
+  "type": "choice",
+  "level": 1,
+  "q": "The first escape rooms were opened in Japan.",
+  "group": "g-en-rczyt-23",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 0,
+  "explain": "Pierwsze pokoje powstały w Japonii w 2007 roku."
+ },
+ {
+  "id": "q-en-rczyt-168",
+  "type": "choice",
+  "level": 1,
+  "q": "Players can take as much time as they need to solve the puzzles.",
+  "group": "g-en-rczyt-23",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 1,
+  "explain": "Gracze mają na to sześćdziesiąt minut."
+ },
+ {
+  "id": "q-en-rczyt-169",
+  "type": "choice",
+  "level": 2,
+  "q": "Some rooms are based on a story, but most are not.",
+  "group": "g-en-rczyt-23",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 1,
+  "explain": "W tekście: większość pokoi ma fabułę."
+ },
+ {
+  "id": "q-en-rczyt-170",
+  "type": "choice",
+  "level": 2,
+  "q": "Designers try to make puzzles that are neither too easy nor impossible.",
+  "group": "g-en-rczyt-23",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 0,
+  "explain": "Zagadki mają być wystarczająco trudne, ale nie tak, by gracze się poddawali."
+ },
+ {
+  "id": "q-en-rczyt-171",
+  "type": "choice",
+  "level": 2,
+  "q": "A game master can help a team that cannot go on.",
+  "group": "g-en-rczyt-23",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 0,
+  "explain": "Mistrz gry może przesłać podpowiedź przez głośnik."
+ },
+ {
+  "id": "q-en-rczyt-172",
+  "type": "choice",
+  "level": 2,
+  "q": "Players who work on their own usually find the most clues.",
+  "group": "g-en-rczyt-23",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 1,
+  "explain": "Osoby działające samotnie zwykle przeoczają wskazówki."
+ },
+ {
+  "id": "q-en-rczyt-173",
+  "type": "choice",
+  "level": 3,
+  "q": "About a third of the teams manage to escape before the time is up.",
+  "group": "g-en-rczyt-23",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 0,
+  "explain": "„One group in three” to około jedna trzecia drużyn."
+ },
+ {
+  "id": "q-en-rczyt-174",
+  "type": "choice",
+  "level": 2,
+  "q": "The owners say that the doors cannot be opened from inside.",
+  "group": "g-en-rczyt-23",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 1,
+  "explain": "Właściciele zapewniają, że drzwi nigdy nie są naprawdę zamknięte."
+ },
+ {
+  "id": "q-en-rczyt-175",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (1)",
+  "group": "g-en-rczyt-24",
+  "gap": 1,
+  "answer": 4,
+  "explain": "Po „nigdy nie robiłem zdjęć lepszym aparatem” zdanie o bardziej zaawansowanych członkach tłumaczy zakłopotanie; „did not seem to mind” odnosi się do nauczyciela."
+ },
+ {
+  "id": "q-en-rczyt-176",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (2)",
+  "group": "g-en-rczyt-24",
+  "gap": 2,
+  "answer": 2,
+  "explain": "Zdanie o patrzeniu inaczej na zwykłe rzeczy uzasadnia zadanie z następnego zdania."
+ },
+ {
+  "id": "q-en-rczyt-177",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (3)",
+  "group": "g-en-rczyt-24",
+  "gap": 3,
+  "answer": 7,
+  "explain": "Opis początkowej niechęci; dalej „After an hour” pokazuje zmianę."
+ },
+ {
+  "id": "q-en-rczyt-178",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (4)",
+  "group": "g-en-rczyt-24",
+  "gap": 4,
+  "answer": 6,
+  "explain": "Zdjęcia wiszą na korytarzu, więc każdy może je zobaczyć; następne zdanie mówi o zdjęciu autora."
+ },
+ {
+  "id": "q-en-rczyt-179",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (5)",
+  "group": "g-en-rczyt-24",
+  "gap": 5,
+  "answer": 3,
+  "explain": "Zasady konkursu; kolejne zdanie opisuje nagrodę."
+ },
+ {
+  "id": "q-en-rczyt-180",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (6)",
+  "group": "g-en-rczyt-24",
+  "gap": 6,
+  "answer": 1,
+  "explain": "Starsi uczestnicy tłumaczą, dlaczego autor nie liczy na wygraną; „But” wprowadza kontrast."
  }
 ]

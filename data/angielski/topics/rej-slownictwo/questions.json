@@ -5496,7 +5496,7 @@
   "id": "q-en-rslow-454",
   "type": "write",
   "level": 3,
-  "q": "Unfortunately, his plan was completely ___ . (REAL)",
+  "q": "His plan was completely ___ ; it would have cost millions of pounds. (REAL)",
   "answers": [
    "unrealistic"
   ],
@@ -5516,7 +5516,7 @@
   "id": "q-en-rslow-456",
   "type": "write",
   "level": 3,
-  "q": "This film is ___ for children under six. (SUIT)",
+  "q": "Because of its violent scenes, this film is ___ for children under six. (SUIT)",
   "answers": [
    "unsuitable"
   ],
@@ -5601,7 +5601,7 @@
   "level": 2,
   "q": "Could you (zwrócić mi) the money tomorrow?",
   "options": [
-   "return me",
+   "return to me",
    "back me",
    "get me back",
    "give me back"
@@ -5725,15 +5725,15 @@
   "id": "q-en-rslow-472",
   "type": "choice",
   "level": 2,
-  "q": "We (zabrakło nam) milk, so I went to the shop.",
+  "q": "He (zrezygnował z) his job last month.",
   "options": [
-   "ran out of",
-   "ran out",
-   "ran over",
-   "run out of"
+   "gave out",
+   "gave up",
+   "gave in",
+   "gave off"
   ],
-  "answer": 0,
-  "explain": "Run out of – wyczerpać zapasy."
+  "answer": 1,
+  "explain": "Give up – zrezygnować z."
  },
  {
   "id": "q-en-rslow-473",
@@ -5762,5 +5762,563 @@
   ],
   "answer": 0,
   "explain": "Miss the train – spóźnić się na pociąg."
+ },
+ {
+  "id": "q-en-rslow-475",
+  "type": "write",
+  "level": 2,
+  "q": "The thief managed to e _ _ _ _ _ through the window.",
+  "answers": [
+   "escape"
+  ],
+  "explain": "Escape – uciec."
+ },
+ {
+  "id": "q-en-rslow-476",
+  "type": "write",
+  "level": 2,
+  "q": "Please speak up, I can't h _ _ _ you.",
+  "answers": [
+   "hear"
+  ],
+  "explain": "Hear – słyszeć."
+ },
+ {
+  "id": "q-en-rslow-477",
+  "type": "write",
+  "level": 3,
+  "q": "My sister is very c _ _ _ _ _ _ and always asks questions.",
+  "answers": [
+   "curious"
+  ],
+  "explain": "Curious – ciekawski."
+ },
+ {
+  "id": "q-en-rslow-478",
+  "type": "write",
+  "level": 2,
+  "q": "Don't forget to f _ _ _ the form in before Friday.",
+  "answers": [
+   "fill"
+  ],
+  "explain": "Fill in – wypełnić formularz."
+ },
+ {
+  "id": "q-en-rslow-479",
+  "type": "write",
+  "level": 2,
+  "q": "We had a lovely time at the p _ _ _ _ on Saturday.",
+  "answers": [
+   "party"
+  ],
+  "explain": "Party – przyjęcie."
+ },
+ {
+  "id": "q-en-rslow-480",
+  "type": "write",
+  "level": 2,
+  "q": "He was so n _ _ _ _ _ _ before the exam that he couldn't eat.",
+  "answers": [
+   "nervous"
+  ],
+  "explain": "Nervous – zdenerwowany."
+ },
+ {
+  "id": "q-en-rslow-481",
+  "type": "write",
+  "level": 2,
+  "q": "The towel was still w _ _ , so I hung it in the sun.",
+  "answers": [
+   "wet"
+  ],
+  "explain": "Wet – mokry; ręcznik był jeszcze mokry."
+ },
+ {
+  "id": "q-en-rslow-482",
+  "type": "write",
+  "level": 3,
+  "q": "Could you give me a l _ _ _ to the station? My car has broken down.",
+  "answers": [
+   "lift"
+  ],
+  "explain": "Give somebody a lift – podwieźć kogoś."
+ },
+ {
+  "id": "q-en-rslow-483",
+  "type": "write",
+  "level": 2,
+  "q": "I have no idea what the word means. Look it up in a d _ _ _ _ _ _ _ _ _ .",
+  "answers": [
+   "dictionary"
+  ],
+  "explain": "Dictionary – słownik."
+ },
+ {
+  "id": "q-en-rslow-484",
+  "type": "write",
+  "level": 2,
+  "q": "She wore a beautiful d _ _ _ _ to the wedding.",
+  "answers": [
+   "dress"
+  ],
+  "explain": "Dress – sukienka."
+ },
+ {
+  "id": "q-en-rslow-485",
+  "type": "write",
+  "level": 2,
+  "q": "The train was late, so we had to w _ _ _ for half an hour.",
+  "answers": [
+   "wait"
+  ],
+  "explain": "Wait – czekać; musieliśmy czekać pół godziny."
+ },
+ {
+  "id": "q-en-rslow-486",
+  "type": "write",
+  "level": 2,
+  "q": "Don't w _ _ _ _ about the test. You are well prepared.",
+  "answers": [
+   "worry"
+  ],
+  "explain": "Worry – martwić się."
+ },
+ {
+  "id": "q-en-rslow-487",
+  "type": "write",
+  "level": 2,
+  "q": "My grandmother knits a new s _ _ _ _ _ _ for me every winter.",
+  "answers": [
+   "sweater"
+  ],
+  "explain": "Sweater – sweter."
+ },
+ {
+  "id": "q-en-rslow-488",
+  "type": "write",
+  "level": 2,
+  "q": "He has a very good m _ _ _ _ _ and never forgets a name.",
+  "answers": [
+   "memory"
+  ],
+  "explain": "Memory – pamięć."
+ },
+ {
+  "id": "q-en-rslow-489",
+  "type": "write",
+  "level": 2,
+  "q": "It was so dark that I could hardly s _ _ anything.",
+  "answers": [
+   "see"
+  ],
+  "explain": "See – widzieć; ledwo cokolwiek widziałem."
+ },
+ {
+  "id": "q-en-rslow-490",
+  "type": "write",
+  "level": 3,
+  "q": "The ___ of this machine is very simple. (OPERATE)",
+  "answers": [
+   "operation"
+  ],
+  "explain": "Rzeczownik: operate → operation (obsługa)."
+ },
+ {
+  "id": "q-en-rslow-491",
+  "type": "write",
+  "level": 1,
+  "q": "Please don't be so ___ ; the baby is sleeping. (NOISE)",
+  "answers": [
+   "noisy"
+  ],
+  "explain": "Przymiotnik: noise → noisy."
+ },
+ {
+  "id": "q-en-rslow-492",
+  "type": "write",
+  "level": 3,
+  "q": "It was ___ of him to forget his sister's birthday. (THOUGHT)",
+  "answers": [
+   "thoughtless"
+  ],
+  "explain": "Przymiotnik: thought + -less = thoughtless (bezmyślny)."
+ },
+ {
+  "id": "q-en-rslow-493",
+  "type": "write",
+  "level": 2,
+  "q": "The ___ of the new shopping centre will take place on Monday. (OPEN)",
+  "answers": [
+   "opening"
+  ],
+  "explain": "Rzeczownik: open → opening (otwarcie)."
+ },
+ {
+  "id": "q-en-rslow-494",
+  "type": "write",
+  "level": 3,
+  "q": "She has made great ___ in her English this year. (IMPROVE)",
+  "answers": [
+   "improvement"
+  ],
+  "explain": "Rzeczownik: improve → improvement (postęp)."
+ },
+ {
+  "id": "q-en-rslow-495",
+  "type": "write",
+  "level": 2,
+  "q": "He was ___ injured in the accident. (SERIOUS)",
+  "answers": [
+   "seriously"
+  ],
+  "explain": "Przysłówek: serious + -ly."
+ },
+ {
+  "id": "q-en-rslow-496",
+  "type": "write",
+  "level": 2,
+  "q": "I have a ___ of old coins from many countries. (COLLECT)",
+  "answers": [
+   "collection"
+  ],
+  "explain": "Rzeczownik: collect → collection (kolekcja)."
+ },
+ {
+  "id": "q-en-rslow-497",
+  "type": "write",
+  "level": 1,
+  "q": "That was the most ___ film I have ever seen; I fell asleep. (BORE)",
+  "answers": [
+   "boring"
+  ],
+  "explain": "Przymiotnik opisujący rzecz: boring (nudny)."
+ },
+ {
+  "id": "q-en-rslow-498",
+  "type": "write",
+  "level": 2,
+  "q": "Dancing is a very ___ hobby; it is good for your body. (HEALTH)",
+  "answers": [
+   "healthy"
+  ],
+  "explain": "Przymiotnik: health → healthy."
+ },
+ {
+  "id": "q-en-rslow-499",
+  "type": "write",
+  "level": 3,
+  "q": "Her ___ made her many friends. (FRIEND)",
+  "answers": [
+   "friendliness"
+  ],
+  "explain": "Rzeczownik: friend → friendly → friendliness."
+ },
+ {
+  "id": "q-en-rslow-500",
+  "type": "choice",
+  "level": 2,
+  "q": "It was a ++dull++ afternoon.",
+  "options": [
+   "boring",
+   "exciting",
+   "warm",
+   "short"
+  ],
+  "answer": 0,
+  "explain": "Dull = boring (nudny, bezbarwny)."
+ },
+ {
+  "id": "q-en-rslow-501",
+  "type": "choice",
+  "level": 3,
+  "q": "He was ++reluctant++ to speak.",
+  "options": [
+   "ashamed",
+   "eager",
+   "unwilling",
+   "able"
+  ],
+  "answer": 2,
+  "explain": "Reluctant = unwilling (niechętny)."
+ },
+ {
+  "id": "q-en-rslow-502",
+  "type": "choice",
+  "level": 2,
+  "q": "She gave me a ++sincere++ apology.",
+  "options": [
+   "expensive",
+   "quick",
+   "honest",
+   "formal"
+  ],
+  "answer": 2,
+  "explain": "Sincere = honest (szczery)."
+ },
+ {
+  "id": "q-en-rslow-503",
+  "type": "choice",
+  "level": 3,
+  "q": "The new rules are ++compulsory++.",
+  "options": [
+   "complicated",
+   "strange",
+   "optional",
+   "obligatory"
+  ],
+  "answer": 3,
+  "explain": "Compulsory = obligatory (obowiązkowy)."
+ },
+ {
+  "id": "q-en-rslow-504",
+  "type": "choice",
+  "level": 2,
+  "q": "We had a ++terrific++ time.",
+  "options": [
+   "short",
+   "quiet",
+   "wonderful",
+   "terrible"
+  ],
+  "answer": 2,
+  "explain": "Terrific = wonderful (wspaniały)."
+ },
+ {
+  "id": "q-en-rslow-505",
+  "type": "choice",
+  "level": 3,
+  "q": "He ++glanced++ at his watch.",
+  "options": [
+   "stared for long",
+   "looked briefly",
+   "searched",
+   "studied"
+  ],
+  "answer": 1,
+  "explain": "Glance = look briefly (zerknąć)."
+ },
+ {
+  "id": "q-en-rslow-506",
+  "type": "choice",
+  "level": 2,
+  "q": "The ++ancient++ temple is in ruins.",
+  "options": [
+   "very famous",
+   "very old",
+   "very quiet",
+   "very big"
+  ],
+  "answer": 1,
+  "explain": "Ancient = very old (starożytny)."
+ },
+ {
+  "id": "q-en-rslow-507",
+  "type": "choice",
+  "level": 2,
+  "q": "He is ++determined++ to win.",
+  "options": [
+   "slightly afraid",
+   "quite sure",
+   "fully able",
+   "firmly decided"
+  ],
+  "answer": 3,
+  "explain": "Determined = firmly decided (zdeterminowany)."
+ },
+ {
+  "id": "q-en-rslow-508",
+  "type": "choice",
+  "level": 2,
+  "q": "The ++chilly++ wind made us go inside.",
+  "options": [
+   "dry",
+   "strong",
+   "cold",
+   "warm"
+  ],
+  "answer": 2,
+  "explain": "Chilly = cold (chłodny)."
+ },
+ {
+  "id": "q-en-rslow-509",
+  "type": "choice",
+  "level": 2,
+  "q": "She is very ++generous++.",
+  "options": [
+   "easy to please",
+   "quick to learn",
+   "hard to find",
+   "willing to give"
+  ],
+  "answer": 3,
+  "explain": "Generous = willing to give (hojny)."
+ },
+ {
+  "id": "q-en-rslow-510",
+  "type": "choice",
+  "level": 2,
+  "q": "He (poprosił mnie o) help.",
+  "options": [
+   "asked for me",
+   "asked me for",
+   "asked of me",
+   "asked me to"
+  ],
+  "answer": 1,
+  "explain": "Ask somebody for something – prosić kogoś o coś."
+ },
+ {
+  "id": "q-en-rslow-511",
+  "type": "choice",
+  "level": 2,
+  "q": "I'm not (przekonany) that he is right.",
+  "options": [
+   "convincing",
+   "convinces",
+   "convinced",
+   "convince"
+  ],
+  "answer": 2,
+  "explain": "Be convinced that – być przekonanym."
+ },
+ {
+  "id": "q-en-rslow-512",
+  "type": "choice",
+  "level": 2,
+  "q": "This book (należy do) my brother.",
+  "options": [
+   "belongs to",
+   "owns to",
+   "is belonging to",
+   "belongs at"
+  ],
+  "answer": 0,
+  "explain": "Belong to – należeć do."
+ },
+ {
+  "id": "q-en-rslow-513",
+  "type": "choice",
+  "level": 3,
+  "q": "She (jest uzależniona od) her phone.",
+  "options": [
+   "is addicted to",
+   "has addicted to",
+   "is addicted of",
+   "addicts to"
+  ],
+  "answer": 0,
+  "explain": "Be addicted to – być uzależnionym od."
+ },
+ {
+  "id": "q-en-rslow-514",
+  "type": "choice",
+  "level": 2,
+  "q": "(Chyba że) you hurry, you'll miss the bus.",
+  "options": [
+   "If",
+   "Although",
+   "Until",
+   "Unless"
+  ],
+  "answer": 3,
+  "explain": "Unless = if … not: chyba że."
+ },
+ {
+  "id": "q-en-rslow-515",
+  "type": "choice",
+  "level": 3,
+  "q": "I (przypominam sobie) meeting him last year.",
+  "options": [
+   "memorise",
+   "remember",
+   "recall to",
+   "remind"
+  ],
+  "answer": 1,
+  "explain": "Remember + forma -ing – pamiętać, że coś się zrobiło."
+ },
+ {
+  "id": "q-en-rslow-516",
+  "type": "choice",
+  "level": 1,
+  "q": "He (zdał) the exam easily.",
+  "options": [
+   "passed",
+   "did",
+   "took",
+   "spent"
+  ],
+  "answer": 0,
+  "explain": "Pass an exam – zdać egzamin."
+ },
+ {
+  "id": "q-en-rslow-517",
+  "type": "choice",
+  "level": 2,
+  "q": "The meeting (został odwołany).",
+  "options": [
+   "has cancel",
+   "cancelled",
+   "was cancelled",
+   "was cancelling"
+  ],
+  "answer": 2,
+  "explain": "Strona bierna: was cancelled."
+ },
+ {
+  "id": "q-en-rslow-518",
+  "type": "choice",
+  "level": 2,
+  "q": "We need to (zająć się) this problem at once.",
+  "options": [
+   "deal with",
+   "look after",
+   "deal at",
+   "take care to"
+  ],
+  "answer": 0,
+  "explain": "Deal with – zająć się, uporać się z."
+ },
+ {
+  "id": "q-en-rslow-519",
+  "type": "choice",
+  "level": 2,
+  "q": "She always (zachowuje się) like a child.",
+  "options": [
+   "behaves",
+   "behaviours",
+   "behaved",
+   "behaving"
+  ],
+  "answer": 0,
+  "explain": "Behave – zachowywać się (czasownik)."
+ },
+ {
+  "id": "q-en-rslow-520",
+  "type": "choice",
+  "level": 2,
+  "q": "I (nie mam pojęcia) what he wants.",
+  "options": [
+   "have not an idea",
+   "have no idea",
+   "don't have idea",
+   "haven't any idea of"
+  ],
+  "answer": 1,
+  "explain": "Have no idea – nie mieć pojęcia."
+ },
+ {
+  "id": "q-en-rslow-521",
+  "type": "choice",
+  "level": 3,
+  "q": "He (nalegał na) paying for the dinner.",
+  "options": [
+   "insisted to",
+   "insisted for",
+   "insisted at",
+   "insisted on"
+  ],
+  "answer": 3,
+  "explain": "Insist on + forma -ing."
  }
 ]

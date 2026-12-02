@@ -5992,7 +5992,9 @@
   "group": "g-en-rgram-12",
   "gap": 4,
   "answers": [
-   "that"
+   "that",
+   "whether",
+   "if"
   ],
   "explain": "Care that + zdanie: nikt nie przejmował się tym, że…"
  },
@@ -6016,7 +6018,9 @@
   "group": "g-en-rgram-12",
   "gap": 6,
   "answers": [
-   "could"
+   "could",
+   "would",
+   "might"
   ],
   "explain": "So … that: tak samotna, że mogłam się prawie rozpłakać (could)."
  },
@@ -6041,7 +6045,9 @@
   "gap": 8,
   "answers": [
    "came",
-   "went"
+   "went",
+   "turned",
+   "switched"
   ],
   "explain": "Lights came on / went on – światła się zapaliły."
  },
@@ -6077,7 +6083,8 @@
   "group": "g-en-rgram-12",
   "gap": 11,
   "answers": [
-   "would"
+   "would",
+   "might"
   ],
   "explain": "Third conditional: if + past perfect, would have + III forma."
  },
@@ -6318,7 +6325,9 @@
   "maxWords": 5,
   "answers": [
    "Despite the rain",
-   "Despite the rainy weather"
+   "Despite the rainy weather",
+   "Despite it raining",
+   "Despite it being rainy"
   ],
   "explain": "Despite + rzeczownik: mimo deszczu."
  },
@@ -6326,15 +6335,15 @@
   "id": "q-en-rgram-483",
   "type": "choice",
   "level": 1,
-  "q": "I haven't seen him ___ last summer.",
+  "q": "He ___ to live in London, but now he lives in Paris.",
   "options": [
-   "since",
-   "for",
-   "during",
-   "from"
+   "used",
+   "is used",
+   "was used",
+   "uses"
   ],
   "answer": 0,
-  "explain": "Since + punkt w czasie (last summer)."
+  "explain": "Used to + bezokolicznik: dawny stan, który się zmienił."
  },
  {
   "id": "q-en-rgram-484",
@@ -6494,15 +6503,15 @@
   "id": "q-en-rgram-495",
   "type": "choice",
   "level": 1,
-  "q": "There isn't ___ milk left in the fridge.",
+  "q": "She gave me ___ useful advice.",
   "options": [
-   "a",
-   "no",
    "some",
-   "any"
+   "a",
+   "many",
+   "an"
   ],
-  "answer": 3,
-  "explain": "Any w zdaniu przeczącym."
+  "answer": 0,
+  "explain": "Advice jest niepoliczalne; some w zdaniu twierdzącym."
  },
  {
   "id": "q-en-rgram-496",
@@ -6522,14 +6531,375 @@
   "id": "q-en-rgram-497",
   "type": "choice",
   "level": 1,
-  "q": "She is afraid ___ spiders.",
+  "q": "I had my bike ___ yesterday.",
   "options": [
-   "at",
-   "of",
-   "from",
+   "repaired",
+   "repair",
+   "repairing",
+   "to repair"
+  ],
+  "answer": 0,
+  "explain": "Have something + III forma: usługa wykonana przez kogoś."
+ },
+ {
+  "id": "q-en-rgram-498",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (1)",
+  "group": "g-en-rgram-13",
+  "gap": 1,
+  "answers": [
+   "of"
+  ],
+  "explain": "Dream of + forma -ing: marzyć o czymś."
+ },
+ {
+  "id": "q-en-rgram-499",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (2)",
+  "group": "g-en-rgram-13",
+  "gap": 2,
+  "answers": [
+   "at"
+  ],
+  "explain": "At once – natychmiast."
+ },
+ {
+  "id": "q-en-rgram-500",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (3)",
+  "group": "g-en-rgram-13",
+  "gap": 3,
+  "answers": [
+   "many"
+  ],
+  "explain": "So many + rzeczownik policzalny (visitors)."
+ },
+ {
+  "id": "q-en-rgram-501",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (4)",
+  "group": "g-en-rgram-13",
+  "gap": 4,
+  "answers": [
+   "while",
+   "whereas",
+   "but"
+  ],
+  "explain": "Spójnik przeciwstawny: some … while / whereas others …"
+ },
+ {
+  "id": "q-en-rgram-502",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (5)",
+  "group": "g-en-rgram-13",
+  "gap": 5,
+  "answers": [
+   "who"
+  ],
+  "explain": "Zaimek względny o osobach: doctors, who were working."
+ },
+ {
+  "id": "q-en-rgram-503",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (6)",
+  "group": "g-en-rgram-13",
+  "gap": 6,
+  "answers": [
+   "was",
+   "got"
+  ],
+  "explain": "Nobody was / got hurt – nikt nie został ranny."
+ },
+ {
+  "id": "q-en-rgram-504",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (7)",
+  "group": "g-en-rgram-13",
+  "gap": 7,
+  "answers": [
+   "did",
+   "do"
+  ],
+  "explain": "Czas teraźniejszy lub przeszły przeczenia: I did not regret."
+ },
+ {
+  "id": "q-en-rgram-505",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (8)",
+  "group": "g-en-rgram-13",
+  "gap": 8,
+  "answers": [
+   "had"
+  ],
+  "explain": "Third conditional: if + Past Perfect (had not applied)."
+ },
+ {
+  "id": "q-en-rgram-506",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (9)",
+  "group": "g-en-rgram-13",
+  "gap": 9,
+  "answers": [
+   "every",
+   "each"
+  ],
+  "explain": "Every / each + rzeczownik w liczbie pojedynczej."
+ },
+ {
+  "id": "q-en-rgram-507",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (10)",
+  "group": "g-en-rgram-13",
+  "gap": 10,
+  "answers": [
+   "looking"
+  ],
+  "explain": "Look forward to – nie móc się doczekać."
+ },
+ {
+  "id": "q-en-rgram-508",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (11)",
+  "group": "g-en-rgram-13",
+  "gap": 11,
+  "answers": [
    "with"
   ],
-  "answer": 1,
-  "explain": "Afraid of + rzeczownik: bać się pająków."
+  "explain": "Come with me – pójść ze mną."
+ },
+ {
+  "id": "q-en-rgram-509",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (12)",
+  "group": "g-en-rgram-13",
+  "gap": 12,
+  "answers": [
+   "to"
+  ],
+  "explain": "Plan + bezokolicznik z to."
+ },
+ {
+  "id": "q-en-rgram-510",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (13)",
+  "group": "g-en-rgram-13",
+  "gap": 13,
+  "answers": [
+   "had"
+  ],
+  "explain": "Wish + Past Simple: I wish I had more money."
+ },
+ {
+  "id": "q-en-rgram-511",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (14)",
+  "group": "g-en-rgram-13",
+  "gap": 14,
+  "answers": [
+   "of"
+  ],
+  "explain": "A lot of + rzeczownik niepoliczalny."
+ },
+ {
+  "id": "q-en-rgram-512",
+  "type": "write",
+  "level": 3,
+  "q": "'Why don't you ask your teacher?' my friend said to me. (SUGGESTED)\nMy friend ___ my teacher.",
+  "keyword": "suggested",
+  "maxWords": 5,
+  "answers": [
+   "suggested asking",
+   "suggested that I ask",
+   "suggested I ask",
+   "suggested I should ask"
+  ],
+  "explain": "Suggest + forma -ing lub that + zdanie."
+ },
+ {
+  "id": "q-en-rgram-513",
+  "type": "write",
+  "level": 3,
+  "q": "I'm sure she wasn't at home when we called. (CAN'T)\nShe ___ at home when we called.",
+  "keyword": "can't",
+  "maxWords": 5,
+  "answers": [
+   "can't have been"
+  ],
+  "explain": "Can't have + III forma: pewny wniosek, że coś nie miało miejsca."
+ },
+ {
+  "id": "q-en-rgram-514",
+  "type": "write",
+  "level": 3,
+  "q": "The bus was late, so we missed the beginning. (IF)\nWe wouldn't have missed the beginning ___ late.",
+  "keyword": "if",
+  "maxWords": 5,
+  "answers": [
+   "if the bus hadn't been"
+  ],
+  "explain": "Third conditional: if + Past Perfect."
+ },
+ {
+  "id": "q-en-rgram-515",
+  "type": "write",
+  "level": 2,
+  "q": "'I'll help you tomorrow,' said Tom. (PROMISED)\nTom ___ me the next day.",
+  "keyword": "promised",
+  "maxWords": 5,
+  "answers": [
+   "promised to help"
+  ],
+  "explain": "Promise + bezokolicznik z to."
+ },
+ {
+  "id": "q-en-rgram-516",
+  "type": "write",
+  "level": 2,
+  "q": "It took us three hours to get to Krakow. (SPENT)\nWe ___ to Krakow.",
+  "keyword": "spent",
+  "maxWords": 5,
+  "answers": [
+   "spent three hours getting"
+  ],
+  "explain": "Spend + czas + forma -ing."
+ },
+ {
+  "id": "q-en-rgram-517",
+  "type": "write",
+  "level": 2,
+  "q": "I don't have as many books as my sister. (MORE)\nMy sister ___ I do.",
+  "keyword": "more",
+  "maxWords": 5,
+  "answers": [
+   "has more books than"
+  ],
+  "explain": "Stopień wyższy: more books than."
+ },
+ {
+  "id": "q-en-rgram-518",
+  "type": "write",
+  "level": 1,
+  "q": "This is the first time I have eaten sushi. (NEVER)\nI ___ sushi before.",
+  "keyword": "never",
+  "maxWords": 5,
+  "answers": [
+   "have never eaten"
+  ],
+  "explain": "Present Perfect z never: doświadczenie."
+ },
+ {
+  "id": "q-en-rgram-519",
+  "type": "write",
+  "level": 3,
+  "q": "Do you mind if I open the window? (OPENING)\nDo you mind ___ the window?",
+  "keyword": "opening",
+  "maxWords": 5,
+  "answers": [
+   "my opening",
+   "me opening"
+  ],
+  "explain": "Mind + dopełniacz/dopełnienie + forma -ing."
+ },
+ {
+  "id": "q-en-rgram-520",
+  "type": "write",
+  "level": 3,
+  "q": "Without your help, I couldn't have finished. (BUT)\nI couldn't have finished ___ your help.",
+  "keyword": "but",
+  "maxWords": 5,
+  "answers": [
+   "but for"
+  ],
+  "explain": "But for + rzeczownik: gdyby nie."
+ },
+ {
+  "id": "q-en-rgram-521",
+  "type": "write",
+  "level": 3,
+  "q": "She is such a good singer that everybody admires her. (SO)\nShe ___ everybody admires her.",
+  "keyword": "so",
+  "maxWords": 5,
+  "answers": [
+   "sings so well that"
+  ],
+  "explain": "So + przysłówek + that."
+ },
+ {
+  "id": "q-en-rgram-522",
+  "type": "write",
+  "level": 3,
+  "q": "The police are looking for the thief. (BEING)\nThe thief ___ the police.",
+  "keyword": "being",
+  "maxWords": 5,
+  "answers": [
+   "is being looked for by"
+  ],
+  "explain": "Present Continuous Passive: is being looked for by."
+ },
+ {
+  "id": "q-en-rgram-523",
+  "type": "write",
+  "level": 2,
+  "q": "I would prefer to stay at home tonight. (RATHER)\nI ___ at home tonight.",
+  "keyword": "rather",
+  "maxWords": 5,
+  "answers": [
+   "would rather stay",
+   "'d rather stay"
+  ],
+  "explain": "Would rather + bezokolicznik bez to."
+ },
+ {
+  "id": "q-en-rgram-524",
+  "type": "write",
+  "level": 2,
+  "q": "They didn't allow us to take photos. (LET)\nThey ___ photos.",
+  "keyword": "let",
+  "maxWords": 5,
+  "answers": [
+   "didn't let us take",
+   "did not let us take"
+  ],
+  "explain": "Let + dopełnienie + bezokolicznik bez to."
+ },
+ {
+  "id": "q-en-rgram-525",
+  "type": "write",
+  "level": 3,
+  "q": "Everyone was surprised that she won. (SURPRISE)\nHer victory ___ everyone.",
+  "keyword": "surprise",
+  "maxWords": 5,
+  "answers": [
+   "was a surprise to",
+   "came as a surprise to"
+  ],
+  "explain": "Be a surprise to / come as a surprise to."
+ },
+ {
+  "id": "q-en-rgram-526",
+  "type": "write",
+  "level": 2,
+  "q": "The last time I went to the cinema was in May. (SINCE)\nI haven't ___ May.",
+  "keyword": "since",
+  "maxWords": 5,
+  "answers": [
+   "been to the cinema since",
+   "gone to the cinema since"
+  ],
+  "explain": "Since + punkt w czasie z Present Perfect w przeczeniu."
  }
 ]
