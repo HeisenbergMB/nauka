@@ -4907,5 +4907,499 @@
   ],
   "answer": 0,
   "explain": "Fire – zwolnić z pracy."
+ },
+ {
+  "id": "q-en-rslow-404",
+  "type": "write",
+  "level": 2,
+  "q": "My uncle works in a bank and he earns a very good s _ _ _ _ _ .",
+  "answers": [
+   "salary"
+  ],
+  "explain": "Salary – pensja."
+ },
+ {
+  "id": "q-en-rslow-405",
+  "type": "write",
+  "level": 2,
+  "q": "Please switch off your mobile phone during the l _ _ _ _ _ .",
+  "answers": [
+   "lesson"
+  ],
+  "explain": "Lesson – lekcja."
+ },
+ {
+  "id": "q-en-rslow-406",
+  "type": "write",
+  "level": 2,
+  "q": "We must find a way to protect the e n _ _ _ _ _ _ _ _ _ .",
+  "answers": [
+   "environment"
+  ],
+  "explain": "Environment – środowisko."
+ },
+ {
+  "id": "q-en-rslow-407",
+  "type": "write",
+  "level": 2,
+  "q": "The film was so boring that I fell a _ _ _ _ _ after twenty minutes.",
+  "answers": [
+   "asleep"
+  ],
+  "explain": "Fall asleep – zasnąć."
+ },
+ {
+  "id": "q-en-rslow-408",
+  "type": "write",
+  "level": 2,
+  "q": "Could you lend me your dictionary? I have forgotten to b _ _ _ _ mine.",
+  "answers": [
+   "bring"
+  ],
+  "explain": "Bring – przynieść ze sobą."
+ },
+ {
+  "id": "q-en-rslow-409",
+  "type": "write",
+  "level": 2,
+  "q": "After the long walk, we were all very t _ _ _ _ _ _ and tired.",
+  "answers": [
+   "thirsty"
+  ],
+  "explain": "Thirsty – spragniony."
+ },
+ {
+  "id": "q-en-rslow-410",
+  "type": "write",
+  "level": 2,
+  "q": "The doctor advised him to take more e _ _ _ _ _ _ _ and eat less sugar.",
+  "answers": [
+   "exercise"
+  ],
+  "explain": "Exercise (niepoliczalne) – ruch, ćwiczenia."
+ },
+ {
+  "id": "q-en-rslow-411",
+  "type": "write",
+  "level": 2,
+  "q": "I'm sorry, I can't hear you. The line is very b _ _ .",
+  "answers": [
+   "bad"
+  ],
+  "explain": "Bad line – kiepskie połączenie."
+ },
+ {
+  "id": "q-en-rslow-412",
+  "type": "write",
+  "level": 2,
+  "q": "She decided to c a _ _ _ _ the meeting because of the storm.",
+  "answers": [
+   "cancel"
+  ],
+  "explain": "Cancel – odwołać."
+ },
+ {
+  "id": "q-en-rslow-413",
+  "type": "write",
+  "level": 2,
+  "q": "His grandmother is very old, but she still lives a _ _ _ _ .",
+  "answers": [
+   "alone"
+  ],
+  "explain": "Alone – sama, bez nikogo (lives alone)."
+ },
+ {
+  "id": "q-en-rslow-414",
+  "type": "write",
+  "level": 2,
+  "q": "The ___ of the new library took almost two years. (CONSTRUCT)",
+  "answers": [
+   "construction"
+  ],
+  "explain": "Rzeczownik od construct: construction – budowa."
+ },
+ {
+  "id": "q-en-rslow-415",
+  "type": "write",
+  "level": 2,
+  "q": "She is very ___ and always forgets where she puts her keys. (FORGET)",
+  "answers": [
+   "forgetful"
+  ],
+  "explain": "Przymiotnik: forget + -ful = forgetful (roztargniony)."
+ },
+ {
+  "id": "q-en-rslow-416",
+  "type": "write",
+  "level": 2,
+  "q": "We were ___ to hear that the match had been cancelled. (DISAPPOINT)",
+  "answers": [
+   "disappointed"
+  ],
+  "explain": "Uczucie osoby: disappointed (rozczarowany)."
+ },
+ {
+  "id": "q-en-rslow-417",
+  "type": "write",
+  "level": 1,
+  "q": "It is ___ to cross the road without looking. (DANGER)",
+  "answers": [
+   "dangerous"
+  ],
+  "explain": "Przymiotnik: danger → dangerous."
+ },
+ {
+  "id": "q-en-rslow-418",
+  "type": "write",
+  "level": 3,
+  "q": "He passed the exam thanks to his ___ . (PERSIST)",
+  "answers": [
+   "persistence"
+  ],
+  "explain": "Rzeczownik: persist → persistence (wytrwałość)."
+ },
+ {
+  "id": "q-en-rslow-419",
+  "type": "write",
+  "level": 3,
+  "q": "The ___ at the concert was higher than last year. (ATTEND)",
+  "answers": [
+   "attendance"
+  ],
+  "explain": "Rzeczownik: attend → attendance (frekwencja)."
+ },
+ {
+  "id": "q-en-rslow-420",
+  "type": "write",
+  "level": 1,
+  "q": "This is the most ___ place I have ever visited. (PEACE)",
+  "answers": [
+   "peaceful"
+  ],
+  "explain": "Przymiotnik: peace + -ful = peaceful."
+ },
+ {
+  "id": "q-en-rslow-421",
+  "type": "write",
+  "level": 3,
+  "q": "He answered the question ___ , without thinking. (CARE)",
+  "answers": [
+   "carelessly"
+  ],
+  "explain": "Przysłówek: care + -less + -ly = carelessly."
+ },
+ {
+  "id": "q-en-rslow-422",
+  "type": "write",
+  "level": 2,
+  "q": "Your ___ to the project was very important. (CONTRIBUTE)",
+  "answers": [
+   "contribution"
+  ],
+  "explain": "Rzeczownik: contribute → contribution (wkład)."
+ },
+ {
+  "id": "q-en-rslow-423",
+  "type": "write",
+  "level": 3,
+  "q": "Her ___ speech made everyone laugh. (HUMOUR)",
+  "answers": [
+   "humorous"
+  ],
+  "explain": "Przymiotnik: humour → humorous (zabawny)."
+ },
+ {
+  "id": "q-en-rslow-424",
+  "type": "choice",
+  "level": 2,
+  "q": "The shop assistant was very ++polite++.",
+  "options": [
+   "well-mannered",
+   "impatient",
+   "clever",
+   "noisy"
+  ],
+  "answer": 0,
+  "explain": "Polite = well-mannered (uprzejmy, dobrze wychowany)."
+ },
+ {
+  "id": "q-en-rslow-425",
+  "type": "choice",
+  "level": 2,
+  "q": "We were ++thrilled++ with the results.",
+  "options": [
+   "delighted",
+   "bored",
+   "worried",
+   "confused"
+  ],
+  "answer": 0,
+  "explain": "Thrilled = delighted (zachwycony)."
+ },
+ {
+  "id": "q-en-rslow-426",
+  "type": "choice",
+  "level": 1,
+  "q": "He made an ++enormous++ mistake.",
+  "options": [
+   "rare",
+   "silly",
+   "huge",
+   "tiny"
+  ],
+  "answer": 2,
+  "explain": "Enormous = huge (ogromny)."
+ },
+ {
+  "id": "q-en-rslow-427",
+  "type": "choice",
+  "level": 3,
+  "q": "The old man ++whispered++ something to his wife.",
+  "options": [
+   "cried",
+   "shouted",
+   "sang",
+   "murmured"
+  ],
+  "answer": 3,
+  "explain": "Whisper = murmur – mówić bardzo cicho."
+ },
+ {
+  "id": "q-en-rslow-428",
+  "type": "choice",
+  "level": 1,
+  "q": "The weather was ++awful++ all week.",
+  "options": [
+   "terrible",
+   "unusual",
+   "mild",
+   "changeable"
+  ],
+  "answer": 0,
+  "explain": "Awful = terrible (okropny)."
+ },
+ {
+  "id": "q-en-rslow-429",
+  "type": "choice",
+  "level": 2,
+  "q": "She was ++furious++ when she saw the broken window.",
+  "options": [
+   "extremely angry",
+   "quite pleased",
+   "rather tired",
+   "slightly worried"
+  ],
+  "answer": 0,
+  "explain": "Furious = extremely angry (wściekła)."
+ },
+ {
+  "id": "q-en-rslow-430",
+  "type": "choice",
+  "level": 2,
+  "q": "I'll ++postpone++ the meeting until next week.",
+  "options": [
+   "attend",
+   "delay",
+   "organise",
+   "cancel"
+  ],
+  "answer": 1,
+  "explain": "Postpone = delay (odłożyć na później)."
+ },
+ {
+  "id": "q-en-rslow-431",
+  "type": "choice",
+  "level": 1,
+  "q": "It was only a ++brief++ visit.",
+  "options": [
+   "formal",
+   "boring",
+   "short",
+   "unexpected"
+  ],
+  "answer": 2,
+  "explain": "Brief = short (krótki)."
+ },
+ {
+  "id": "q-en-rslow-432",
+  "type": "choice",
+  "level": 2,
+  "q": "They ++purchased++ a flat near the sea.",
+  "options": [
+   "built",
+   "rented",
+   "sold",
+   "bought"
+  ],
+  "answer": 3,
+  "explain": "Purchase = buy (kupić)."
+ },
+ {
+  "id": "q-en-rslow-433",
+  "type": "choice",
+  "level": 2,
+  "q": "The boy was ++eager++ to start.",
+  "options": [
+   "keen",
+   "able",
+   "afraid",
+   "forced"
+  ],
+  "answer": 0,
+  "explain": "Eager = keen (chętny, zapalony)."
+ },
+ {
+  "id": "q-en-rslow-434",
+  "type": "choice",
+  "level": 2,
+  "q": "We (nie możemy się doczekać) the holidays.",
+  "options": [
+   "are looking forward to",
+   "are expecting for",
+   "are waiting to",
+   "hope to"
+  ],
+  "answer": 0,
+  "explain": "Look forward to + rzeczownik: nie móc się doczekać."
+ },
+ {
+  "id": "q-en-rslow-435",
+  "type": "choice",
+  "level": 1,
+  "q": "She (zrezygnowała z) smoking last year.",
+  "options": [
+   "gave off",
+   "gave up",
+   "gave away",
+   "gave in"
+  ],
+  "answer": 1,
+  "explain": "Give up – zrezygnować, rzucić (nawyk)."
+ },
+ {
+  "id": "q-en-rslow-436",
+  "type": "choice",
+  "level": 1,
+  "q": "Could you (pożyczyć mi) your pen?",
+  "options": [
+   "take me",
+   "rent me",
+   "borrow me",
+   "lend me"
+  ],
+  "answer": 3,
+  "explain": "Lend somebody something – pożyczyć komuś."
+ },
+ {
+  "id": "q-en-rslow-437",
+  "type": "choice",
+  "level": 2,
+  "q": "I quickly (przyzwyczaiłem się do) the noise.",
+  "options": [
+   "used to",
+   "got used to",
+   "have used to",
+   "was using to"
+  ],
+  "answer": 1,
+  "explain": "Get used to – przyzwyczaić się (proces)."
+ },
+ {
+  "id": "q-en-rslow-438",
+  "type": "choice",
+  "level": 2,
+  "q": "He is (odpowiedzialny za) the whole project.",
+  "options": [
+   "responsible for",
+   "responsible to",
+   "responsible of",
+   "guilty of"
+  ],
+  "answer": 0,
+  "explain": "Responsible for – odpowiedzialny za."
+ },
+ {
+  "id": "q-en-rslow-439",
+  "type": "choice",
+  "level": 1,
+  "q": "We missed the bus, (więc) we walked home.",
+  "options": [
+   "although",
+   "because",
+   "but",
+   "so"
+  ],
+  "answer": 3,
+  "explain": "So wprowadza skutek: więc."
+ },
+ {
+  "id": "q-en-rslow-440",
+  "type": "choice",
+  "level": 1,
+  "q": "The picnic (zależy od) the weather.",
+  "options": [
+   "depends on",
+   "depends of",
+   "depends from",
+   "depends at"
+  ],
+  "answer": 0,
+  "explain": "Depend on – zależeć od."
+ },
+ {
+  "id": "q-en-rslow-441",
+  "type": "choice",
+  "level": 2,
+  "q": "I don't (mam nic przeciwko) waiting a little.",
+  "options": [
+   "bother to",
+   "matter",
+   "care",
+   "mind"
+  ],
+  "answer": 3,
+  "explain": "I don't mind + -ing: nie mam nic przeciwko."
+ },
+ {
+  "id": "q-en-rslow-442",
+  "type": "choice",
+  "level": 1,
+  "q": "She (ma rację) about the date.",
+  "options": [
+   "has right",
+   "is right",
+   "does right",
+   "makes right"
+  ],
+  "answer": 1,
+  "explain": "Be right – mieć rację."
+ },
+ {
+  "id": "q-en-rslow-443",
+  "type": "choice",
+  "level": 2,
+  "q": "They (rozmawiali o) the problem for hours.",
+  "options": [
+   "spoke at",
+   "talked on",
+   "told about",
+   "talked about"
+  ],
+  "answer": 3,
+  "explain": "Talk about – rozmawiać o."
+ },
+ {
+  "id": "q-en-rslow-444",
+  "type": "choice",
+  "level": 2,
+  "q": "(Pomimo) the rain, we went for a walk.",
+  "options": [
+   "Although",
+   "Because of",
+   "However",
+   "Despite"
+  ],
+  "answer": 3,
+  "explain": "Despite + rzeczownik: pomimo."
  }
 ]

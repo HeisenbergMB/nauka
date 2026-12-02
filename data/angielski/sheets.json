@@ -2255,6 +2255,167 @@
      ]
     }
    ]
+  },
+  {
+   "id": "s-en-rej-11",
+   "format": "rejonowy",
+   "title": "Arkusz 11 – etap rejonowy",
+   "tasks": [
+    {
+     "kind": "tf",
+     "group": "g-en-rczyt-20",
+     "items": [
+      "q-en-rczyt-143",
+      "q-en-rczyt-144",
+      "q-en-rczyt-145",
+      "q-en-rczyt-146",
+      "q-en-rczyt-147",
+      "q-en-rczyt-148",
+      "q-en-rczyt-149",
+      "q-en-rczyt-150",
+      "q-en-rczyt-151"
+     ]
+    },
+    {
+     "kind": "open-cloze",
+     "group": "g-en-rgram-11",
+     "items": [
+      "q-en-rgram-413",
+      "q-en-rgram-414",
+      "q-en-rgram-415",
+      "q-en-rgram-416",
+      "q-en-rgram-417",
+      "q-en-rgram-418",
+      "q-en-rgram-419",
+      "q-en-rgram-420",
+      "q-en-rgram-421",
+      "q-en-rgram-422",
+      "q-en-rgram-423",
+      "q-en-rgram-424",
+      "q-en-rgram-425",
+      "q-en-rgram-426",
+      "q-en-rgram-427"
+     ]
+    },
+    {
+     "kind": "first-letter",
+     "instruction": "Uzupełnij każde zdanie jednym pasującym słowem. Wymagana jest całkowita poprawność pisowni wpisywanych słów. Liczba kresek odpowiada liczbie brakujących liter w słowie. Niektóre litery zostały już podane.",
+     "items": [
+      "q-en-rslow-404",
+      "q-en-rslow-405",
+      "q-en-rslow-406",
+      "q-en-rslow-407",
+      "q-en-rslow-408",
+      "q-en-rslow-409",
+      "q-en-rslow-410",
+      "q-en-rslow-411",
+      "q-en-rslow-412",
+      "q-en-rslow-413"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–15). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-rgram-428",
+      "q-en-rgram-429",
+      "q-en-rgram-430",
+      "q-en-rgram-431",
+      "q-en-rgram-432",
+      "q-en-rgram-433",
+      "q-en-rgram-434",
+      "q-en-rgram-435",
+      "q-en-rgram-436",
+      "q-en-rgram-437",
+      "q-en-rgram-438",
+      "q-en-rgram-439",
+      "q-en-rgram-440",
+      "q-en-rgram-441",
+      "q-en-rgram-442"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "instruction": "Uzupełnij luki odpowiednią formą wyrazu utworzonego od wyrazu podanego w nawiasie. Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-rslow-414",
+      "q-en-rslow-415",
+      "q-en-rslow-416",
+      "q-en-rslow-417",
+      "q-en-rslow-418",
+      "q-en-rslow-419",
+      "q-en-rslow-420",
+      "q-en-rslow-421",
+      "q-en-rslow-422",
+      "q-en-rslow-423"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Przeczytaj zdania. Z podanych odpowiedzi wybierz właściwą, tak aby otrzymać logiczne i gramatycznie poprawne zdania.",
+     "items": [
+      "q-en-rgram-443",
+      "q-en-rgram-444",
+      "q-en-rgram-445",
+      "q-en-rgram-446",
+      "q-en-rgram-447",
+      "q-en-rgram-448",
+      "q-en-rgram-449",
+      "q-en-rgram-450",
+      "q-en-rgram-451",
+      "q-en-rgram-452"
+     ]
+    },
+    {
+     "kind": "synonym-replace",
+     "instruction": "Przeczytaj zdania (1–10). Wybierz tę z opcji A–D, której znaczenie jest najbardziej zbliżone do podkreślonego słowa.",
+     "items": [
+      "q-en-rslow-424",
+      "q-en-rslow-425",
+      "q-en-rslow-426",
+      "q-en-rslow-427",
+      "q-en-rslow-428",
+      "q-en-rslow-429",
+      "q-en-rslow-430",
+      "q-en-rslow-431",
+      "q-en-rslow-432",
+      "q-en-rslow-433"
+     ]
+    },
+    {
+     "kind": "translation-choice",
+     "instruction": "Z podanych wersji tłumaczenia wybierz właściwe, tak aby otrzymać logiczne i gramatycznie poprawne zdania.",
+     "items": [
+      "q-en-rslow-434",
+      "q-en-rslow-435",
+      "q-en-rslow-436",
+      "q-en-rslow-437",
+      "q-en-rslow-438",
+      "q-en-rslow-439",
+      "q-en-rslow-440",
+      "q-en-rslow-441",
+      "q-en-rslow-442",
+      "q-en-rslow-443",
+      "q-en-rslow-444"
+     ]
+    },
+    {
+     "kind": "culture",
+     "instruction": "Przeczytaj uważnie pytania, a następnie wybierz prawidłową odpowiedź A–D. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-rkult-136",
+      "q-en-rkult-137",
+      "q-en-rkult-138",
+      "q-en-rkult-139",
+      "q-en-rkult-140",
+      "q-en-rkult-141",
+      "q-en-rkult-142",
+      "q-en-rkult-143",
+      "q-en-rkult-144",
+      "q-en-rkult-145"
+     ]
+    }
+   ]
   }
  ]
 }

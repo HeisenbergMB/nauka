@@ -5403,5 +5403,540 @@
   ],
   "answer": 0,
   "explain": "Both + liczba mnoga."
+ },
+ {
+  "id": "q-en-rgram-413",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (1)",
+  "group": "g-en-rgram-11",
+  "gap": 1,
+  "answers": [
+   "if",
+   "whether"
+  ],
+  "explain": "Pytanie zależne (tak/nie): asked me if / whether."
+ },
+ {
+  "id": "q-en-rgram-414",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (2)",
+  "group": "g-en-rgram-11",
+  "gap": 2,
+  "answers": [
+   "skated",
+   "stood"
+  ],
+  "explain": "Past Perfect: had never + III forma (skated / stood)."
+ },
+ {
+  "id": "q-en-rgram-415",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (3)",
+  "group": "g-en-rgram-11",
+  "gap": 3,
+  "answers": [
+   "which"
+  ],
+  "explain": "Zdanie względne o rzeczy (the ice rink): which."
+ },
+ {
+  "id": "q-en-rgram-416",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (4)",
+  "group": "g-en-rgram-11",
+  "gap": 4,
+  "answers": [
+   "who"
+  ],
+  "explain": "Zdanie względne o osobie (Kasia): who."
+ },
+ {
+  "id": "q-en-rgram-417",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (5)",
+  "group": "g-en-rgram-11",
+  "gap": 5,
+  "answers": [
+   "will",
+   "would",
+   "might",
+   "may"
+  ],
+  "explain": "Okres warunkowy: 'or you will fall over' – ostrzeżenie o skutku."
+ },
+ {
+  "id": "q-en-rgram-418",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (6)",
+  "group": "g-en-rgram-11",
+  "gap": 6,
+  "answers": [
+   "on",
+   "onto"
+  ],
+  "explain": "Fall on the ice – upaść na lód."
+ },
+ {
+  "id": "q-en-rgram-419",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (7)",
+  "group": "g-en-rgram-11",
+  "gap": 7,
+  "answers": [
+   "was"
+  ],
+  "explain": "Past Simple: I was able to… – umiałam / byłam w stanie."
+ },
+ {
+  "id": "q-en-rgram-420",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (8)",
+  "group": "g-en-rgram-11",
+  "gap": 8,
+  "answers": [
+   "at",
+   "on",
+   "near",
+   "by"
+  ],
+  "explain": "Stand at / on / near the edge – przy brzegu."
+ },
+ {
+  "id": "q-en-rgram-421",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (9)",
+  "group": "g-en-rgram-11",
+  "gap": 9,
+  "answers": [
+   "that"
+  ],
+  "explain": "So happy that – skutek: tak szczęśliwy, że zapomniałam."
+ },
+ {
+  "id": "q-en-rgram-422",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (10)",
+  "group": "g-en-rgram-11",
+  "gap": 10,
+  "answers": [
+   "does"
+  ],
+  "explain": "First conditional: if it does not rain – podmiot it → does."
+ },
+ {
+  "id": "q-en-rgram-423",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (11)",
+  "group": "g-en-rgram-11",
+  "gap": 11,
+  "answers": [
+   "will",
+   "can",
+   "could",
+   "would"
+  ],
+  "explain": "Przewidywanie: I will / can become as good as she is."
+ },
+ {
+  "id": "q-en-rgram-424",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (12)",
+  "group": "g-en-rgram-11",
+  "gap": 12,
+  "answers": [
+   "want",
+   "intend",
+   "plan",
+   "hope",
+   "mean",
+   "wish",
+   "like",
+   "have",
+   "need"
+  ],
+  "explain": "I want / intend / plan to try – czasownik z bezokolicznikiem."
+ },
+ {
+  "id": "q-en-rgram-425",
+  "type": "write",
+  "level": 3,
+  "q": "Luka (13)",
+  "group": "g-en-rgram-11",
+  "gap": 13,
+  "answers": [
+   "had"
+  ],
+  "explain": "Wish + Past Perfect: żal za przeszłością – I wish I had started earlier."
+ },
+ {
+  "id": "q-en-rgram-426",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (14)",
+  "group": "g-en-rgram-11",
+  "gap": 14,
+  "answers": [
+   "many"
+  ],
+  "explain": "Tricks są policzalne, więc so many tricks."
+ },
+ {
+  "id": "q-en-rgram-427",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (15)",
+  "group": "g-en-rgram-11",
+  "gap": 15,
+  "answers": [
+   "in"
+  ],
+  "explain": "Take part in a competition – wziąć udział w zawodach."
+ },
+ {
+  "id": "q-en-rgram-428",
+  "type": "write",
+  "level": 3,
+  "q": "It was a mistake to leave the window open. (SHOULD)\nWe ___ the window open.",
+  "keyword": "should",
+  "maxWords": 5,
+  "answers": [
+   "should not have left",
+   "shouldn't have left"
+  ],
+  "explain": "Should not have + III forma: krytyka przeszłego zachowania."
+ },
+ {
+  "id": "q-en-rgram-429",
+  "type": "write",
+  "level": 3,
+  "q": "They are repairing the old road in our town. (BEING)\nThe old road ___ in our town.",
+  "keyword": "being",
+  "maxWords": 5,
+  "answers": [
+   "is being repaired"
+  ],
+  "explain": "Present Continuous Passive: is being repaired."
+ },
+ {
+  "id": "q-en-rgram-430",
+  "type": "write",
+  "level": 2,
+  "q": "I started learning German three years ago. (FOR)\nI ___ three years.",
+  "keyword": "for",
+  "maxWords": 5,
+  "answers": [
+   "have been learning German for",
+   "have learned German for"
+  ],
+  "explain": "Present Perfect (Continuous) + for: czynność trwa do teraz."
+ },
+ {
+  "id": "q-en-rgram-431",
+  "type": "write",
+  "level": 2,
+  "q": "'Where do you live?' the boy asked me. (WHERE)\nThe boy asked me ___ .",
+  "keyword": "where",
+  "maxWords": 5,
+  "answers": [
+   "where I lived"
+  ],
+  "explain": "Mowa zależna: szyk twierdzący i cofnięcie czasu (lived)."
+ },
+ {
+  "id": "q-en-rgram-432",
+  "type": "write",
+  "level": 2,
+  "q": "My brother is taller than I am. (AS)\nI ___ my brother.",
+  "keyword": "as",
+  "maxWords": 5,
+  "answers": [
+   "am not as tall as",
+   "'m not as tall as",
+   "am not so tall as"
+  ],
+  "explain": "Not as + przymiotnik + as: porównanie 'nie tak … jak'."
+ },
+ {
+  "id": "q-en-rgram-433",
+  "type": "write",
+  "level": 2,
+  "q": "It is not necessary to bring any food. (NEED)\nYou ___ any food.",
+  "keyword": "need",
+  "maxWords": 5,
+  "answers": [
+   "don't need to bring",
+   "do not need to bring",
+   "need not bring",
+   "needn't bring"
+  ],
+  "explain": "Don't need to / needn't – brak konieczności."
+ },
+ {
+  "id": "q-en-rgram-434",
+  "type": "write",
+  "level": 3,
+  "q": "She spoke so quietly that nobody could hear her. (SUCH)\nShe spoke in ___ nobody could hear her.",
+  "keyword": "such",
+  "maxWords": 5,
+  "answers": [
+   "such a quiet voice that",
+   "such a low voice that",
+   "such a soft voice that"
+  ],
+  "explain": "Such a + przymiotnik + rzeczownik + that."
+ },
+ {
+  "id": "q-en-rgram-435",
+  "type": "write",
+  "level": 3,
+  "q": "I'm sure that he forgot about our meeting. (MUST)\nHe ___ about our meeting.",
+  "keyword": "must",
+  "maxWords": 5,
+  "answers": [
+   "must have forgotten"
+  ],
+  "explain": "Must have + III forma: pewny wniosek o przeszłości."
+ },
+ {
+  "id": "q-en-rgram-436",
+  "type": "write",
+  "level": 3,
+  "q": "Peter is the best player in our team. (BETTER)\nNo other player in our team ___ Peter.",
+  "keyword": "better",
+  "maxWords": 5,
+  "answers": [
+   "is better than"
+  ],
+  "explain": "No other … is better than – najwyższy stopień opisany porównaniem."
+ },
+ {
+  "id": "q-en-rgram-437",
+  "type": "write",
+  "level": 3,
+  "q": "I didn't go out because it rained all day. (IF)\nI would have gone out ___ all day.",
+  "keyword": "if",
+  "maxWords": 5,
+  "answers": [
+   "if it had not rained",
+   "if it hadn't rained"
+  ],
+  "explain": "Third conditional: if + past perfect."
+ },
+ {
+  "id": "q-en-rgram-438",
+  "type": "write",
+  "level": 3,
+  "q": "People say that this restaurant is very expensive. (SAID)\nThis restaurant ___ very expensive.",
+  "keyword": "said",
+  "maxWords": 5,
+  "answers": [
+   "is said to be"
+  ],
+  "explain": "It is said / is said to be – konstrukcja bezosobowa."
+ },
+ {
+  "id": "q-en-rgram-439",
+  "type": "write",
+  "level": 2,
+  "q": "Anna moved to Gdańsk in 2019 and she still lives there. (SINCE)\nAnna ___ 2019.",
+  "keyword": "since",
+  "maxWords": 5,
+  "answers": [
+   "has lived in Gdańsk since",
+   "has lived there since"
+  ],
+  "explain": "Since + punkt w czasie: Present Perfect (Continuous)."
+ },
+ {
+  "id": "q-en-rgram-440",
+  "type": "write",
+  "level": 1,
+  "q": "Lucy can't drive a car. (ABLE)\nLucy ___ drive a car.",
+  "keyword": "able",
+  "maxWords": 5,
+  "answers": [
+   "is not able to",
+   "isn't able to"
+  ],
+  "explain": "Be able to = can; is not able to."
+ },
+ {
+  "id": "q-en-rgram-441",
+  "type": "write",
+  "level": 1,
+  "q": "Walking in the rain is not my favourite activity. (LIKE)\nI ___ in the rain.",
+  "keyword": "like",
+  "maxWords": 5,
+  "answers": [
+   "don't like walking",
+   "do not like walking",
+   "don't like to walk",
+   "do not like to walk"
+  ],
+  "explain": "Don't like + -ing / to: wyrażenie niechęci."
+ },
+ {
+  "id": "q-en-rgram-442",
+  "type": "write",
+  "level": 2,
+  "q": "Our teacher allowed us to leave early. (LET)\nOur teacher ___ early.",
+  "keyword": "let",
+  "maxWords": 5,
+  "answers": [
+   "let us leave"
+  ],
+  "explain": "Let + dopełnienie + bezokolicznik bez to."
+ },
+ {
+  "id": "q-en-rgram-443",
+  "type": "choice",
+  "level": 2,
+  "q": "If I ___ more money, I would buy a new bike.",
+  "options": [
+   "have",
+   "had",
+   "will have",
+   "would have"
+  ],
+  "answer": 1,
+  "explain": "Second conditional: if + Past Simple, would + bezokolicznik."
+ },
+ {
+  "id": "q-en-rgram-444",
+  "type": "choice",
+  "level": 2,
+  "q": "She asked me ___ I had seen her keys.",
+  "options": [
+   "which",
+   "if",
+   "that",
+   "what"
+  ],
+  "answer": 1,
+  "explain": "Pytanie zależne typu tak/nie: asked me if…"
+ },
+ {
+  "id": "q-en-rgram-445",
+  "type": "choice",
+  "level": 1,
+  "q": "This is the house ___ my grandfather was born.",
+  "options": [
+   "which",
+   "who",
+   "whose",
+   "where"
+  ],
+  "answer": 3,
+  "explain": "Where odnosi się do miejsca: the house where…"
+ },
+ {
+  "id": "q-en-rgram-446",
+  "type": "choice",
+  "level": 3,
+  "q": "We ___ for an hour when the bus finally came.",
+  "options": [
+   "had been waiting",
+   "waited",
+   "have been waiting",
+   "are waiting"
+  ],
+  "answer": 0,
+  "explain": "Past Perfect Continuous: czynność trwająca przed innym zdarzeniem w przeszłości."
+ },
+ {
+  "id": "q-en-rgram-447",
+  "type": "choice",
+  "level": 2,
+  "q": "He is not used to ___ up early.",
+  "options": [
+   "get",
+   "getting",
+   "got",
+   "be getting"
+  ],
+  "answer": 1,
+  "explain": "Be used to + forma -ing."
+ },
+ {
+  "id": "q-en-rgram-448",
+  "type": "choice",
+  "level": 3,
+  "q": "I'd rather you ___ me the truth yesterday.",
+  "options": [
+   "had told",
+   "would tell",
+   "told",
+   "have told"
+  ],
+  "answer": 0,
+  "explain": "I'd rather + Past Perfect: żal dotyczący przeszłości."
+ },
+ {
+  "id": "q-en-rgram-449",
+  "type": "choice",
+  "level": 2,
+  "q": "The film was so ___ that everybody was crying.",
+  "options": [
+   "moving",
+   "move",
+   "moved",
+   "moves"
+  ],
+  "answer": 0,
+  "explain": "Przymiotnik z -ing opisuje rzecz wywołującą uczucie: moving (wzruszający)."
+ },
+ {
+  "id": "q-en-rgram-450",
+  "type": "choice",
+  "level": 2,
+  "q": "Each of the students ___ a different book to read.",
+  "options": [
+   "are having",
+   "has",
+   "have",
+   "were having"
+  ],
+  "answer": 1,
+  "explain": "Each + liczba pojedyncza: each of the students has."
+ },
+ {
+  "id": "q-en-rgram-451",
+  "type": "choice",
+  "level": 1,
+  "q": "We stayed at home ___ it was raining.",
+  "options": [
+   "but",
+   "although",
+   "because",
+   "so"
+  ],
+  "answer": 2,
+  "explain": "Because wprowadza przyczynę pozostania w domu."
+ },
+ {
+  "id": "q-en-rgram-452",
+  "type": "choice",
+  "level": 3,
+  "q": "By next June, they ___ married for twenty years.",
+  "options": [
+   "had been",
+   "will have been",
+   "will be",
+   "have been"
+  ],
+  "answer": 1,
+  "explain": "Future Perfect: by next June + will have been."
  }
 ]

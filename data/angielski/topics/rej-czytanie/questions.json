@@ -1814,5 +1814,131 @@
   "gap": 6,
   "answer": 6,
   "explain": "Pytanie o miejsce w planie lekcji zamyka akapit o przyszłości przedmiotu przed cytatem."
+ },
+ {
+  "id": "q-en-rczyt-143",
+  "type": "choice",
+  "level": 1,
+  "q": "The ban on plastic bags in Seaford began in 2018.",
+  "group": "g-en-rczyt-20",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 0,
+  "explain": "W tekście: „decided to ban plastic bags in 2018”."
+ },
+ {
+  "id": "q-en-rczyt-144",
+  "type": "choice",
+  "level": 1,
+  "q": "After the ban, fewer customers came to the shops in the high street.",
+  "group": "g-en-rczyt-20",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 1,
+  "explain": "Liczba kupujących wzrosła, a nie spadła."
+ },
+ {
+  "id": "q-en-rczyt-145",
+  "type": "choice",
+  "level": 1,
+  "q": "The pupils counted the bags they found on the beach during one weekend.",
+  "group": "g-en-rczyt-20",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 0,
+  "explain": "Uczniowie liczyli torby przez jeden weekend."
+ },
+ {
+  "id": "q-en-rczyt-146",
+  "type": "choice",
+  "level": 2,
+  "q": "The pupils sent a letter to the council but nothing else.",
+  "group": "g-en-rczyt-20",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 1,
+  "explain": "Wysłali wyniki wraz z krótkim filmem."
+ },
+ {
+  "id": "q-en-rczyt-147",
+  "type": "choice",
+  "level": 2,
+  "q": "The councillors asked the pupils to talk at a meeting.",
+  "group": "g-en-rczyt-20",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 0,
+  "explain": "Radni zaprosili uczniów, by wystąpili na zebraniu."
+ },
+ {
+  "id": "q-en-rczyt-148",
+  "type": "choice",
+  "level": 1,
+  "q": "Shops in Seaford can still give plastic bags to customers free of charge.",
+  "group": "g-en-rczyt-20",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 1,
+  "explain": "Sklepy nie mogą już rozdawać plastikowych toreb."
+ },
+ {
+  "id": "q-en-rczyt-149",
+  "type": "choice",
+  "level": 2,
+  "q": "A local factory employs six people to make cloth bags.",
+  "group": "g-en-rczyt-20",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 0,
+  "explain": "Fabryka zaczęła szyć torby i dała pracę sześciu osobom."
+ },
+ {
+  "id": "q-en-rczyt-150",
+  "type": "choice",
+  "level": 2,
+  "q": "Some older people think the cloth bags are too big for shopping.",
+  "group": "g-en-rczyt-20",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 1,
+  "explain": "Skarżyli się, że torby są za małe, nie za duże."
+ },
+ {
+  "id": "q-en-rczyt-151",
+  "type": "choice",
+  "level": 2,
+  "q": "Most inhabitants of Seaford are against the ban today.",
+  "group": "g-en-rczyt-20",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 1,
+  "explain": "Prawie dziewięciu na dziesięciu mieszkańców popiera zakaz."
  }
 ]

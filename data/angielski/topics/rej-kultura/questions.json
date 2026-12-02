@@ -1783,5 +1783,145 @@
   ],
   "answer": 1,
   "explain": "Stolicą USA jest Waszyngton (District of Columbia)."
+ },
+ {
+  "id": "q-en-rkult-136",
+  "type": "choice",
+  "level": 1,
+  "q": "Which famous New York monument was a present from France?",
+  "options": [
+   "The Statue of Liberty",
+   "Mount Rushmore",
+   "The Golden Gate Bridge",
+   "The Lincoln Memorial"
+  ],
+  "answer": 0,
+  "explain": "Statua Wolności była darem Francji dla USA."
+ },
+ {
+  "id": "q-en-rkult-137",
+  "type": "choice",
+  "level": 1,
+  "q": "Holyrood Palace, the monarch's official residence in Scotland, stands in the city of ...",
+  "options": [
+   "Edinburgh",
+   "Glasgow",
+   "Aberdeen",
+   "Dundee"
+  ],
+  "answer": 0,
+  "explain": "Pałac Holyroodhouse stoi w Edynburgu – stolicy Szkocji."
+ },
+ {
+  "id": "q-en-rkult-138",
+  "type": "choice",
+  "level": 1,
+  "q": "In Britain, cars drive on the ... side of the road.",
+  "options": [
+   "opposite",
+   "middle",
+   "left",
+   "right"
+  ],
+  "answer": 2,
+  "explain": "W Wielkiej Brytanii obowiązuje ruch lewostronny."
+ },
+ {
+  "id": "q-en-rkult-139",
+  "type": "choice",
+  "level": 2,
+  "q": "Thanksgiving in the USA is celebrated in ...",
+  "options": [
+   "December",
+   "November",
+   "October",
+   "July"
+  ],
+  "answer": 1,
+  "explain": "Święto Dziękczynienia w USA przypada w listopadzie."
+ },
+ {
+  "id": "q-en-rkult-140",
+  "type": "choice",
+  "level": 2,
+  "q": "The Union Jack is the flag of ...",
+  "options": [
+   "Wales",
+   "the United Kingdom",
+   "England only",
+   "Ireland"
+  ],
+  "answer": 1,
+  "explain": "Union Jack to flaga Zjednoczonego Królestwa."
+ },
+ {
+  "id": "q-en-rkult-141",
+  "type": "choice",
+  "level": 1,
+  "q": "The President of the USA lives and works in the ...",
+  "options": [
+   "Pentagon",
+   "Buckingham Palace",
+   "White House",
+   "Capitol"
+  ],
+  "answer": 2,
+  "explain": "Prezydent USA mieszka i pracuje w Białym Domu."
+ },
+ {
+  "id": "q-en-rkult-142",
+  "type": "choice",
+  "level": 1,
+  "q": "The British Museum is in ...",
+  "options": [
+   "Cambridge",
+   "Manchester",
+   "Oxford",
+   "London"
+  ],
+  "answer": 3,
+  "explain": "Muzeum Brytyjskie znajduje się w Londynie."
+ },
+ {
+  "id": "q-en-rkult-143",
+  "type": "choice",
+  "level": 1,
+  "q": "Halloween is celebrated on 31 ...",
+  "options": [
+   "September",
+   "December",
+   "October",
+   "November"
+  ],
+  "answer": 2,
+  "explain": "Halloween obchodzi się 31 października."
+ },
+ {
+  "id": "q-en-rkult-144",
+  "type": "choice",
+  "level": 1,
+  "q": "The currency of the United Kingdom is the ...",
+  "options": [
+   "pound",
+   "euro",
+   "crown",
+   "dollar"
+  ],
+  "answer": 0,
+  "explain": "Walutą Wielkiej Brytanii jest funt szterling."
+ },
+ {
+  "id": "q-en-rkult-145",
+  "type": "choice",
+  "level": 2,
+  "q": "New York is often called ...",
+  "options": [
+   "the Golden Gate",
+   "the Big Apple",
+   "the Windy City",
+   "the Sunshine State"
+  ],
+  "answer": 1,
+  "explain": "Nowy Jork nazywa się „Big Apple”."
  }
 ]
