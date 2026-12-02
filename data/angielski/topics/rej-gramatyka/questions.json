@@ -3911,5 +3911,1477 @@
   ],
   "answer": 0,
   "explain": "Pretend + to + bezokolicznik."
+ },
+ {
+  "id": "q-en-rgram-299",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (1)",
+  "group": "g-en-rgram-08",
+  "gap": 1,
+  "answers": [
+   "at"
+  ],
+  "explain": "At six o'clock – o godzinie szóstej."
+ },
+ {
+  "id": "q-en-rgram-300",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (2)",
+  "group": "g-en-rgram-08",
+  "gap": 2,
+  "answers": [
+   "since"
+  ],
+  "explain": "Present Perfect Continuous z punktem w czasie: since last summer."
+ },
+ {
+  "id": "q-en-rgram-301",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (3)",
+  "group": "g-en-rgram-08",
+  "gap": 3,
+  "answers": [
+   "would",
+   "might",
+   "could"
+  ],
+  "explain": "Czasownik modalny w mowie zależnej: they would not accept me."
+ },
+ {
+  "id": "q-en-rgram-302",
+  "type": "write",
+  "level": 3,
+  "q": "Luka (4)",
+  "group": "g-en-rgram-08",
+  "gap": 4,
+  "answers": [
+   "all"
+  ],
+  "explain": "All the help it could get – cała pomoc, jaką mogła dostać."
+ },
+ {
+  "id": "q-en-rgram-303",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (5)",
+  "group": "g-en-rgram-08",
+  "gap": 5,
+  "answers": [
+   "them"
+  ],
+  "explain": "Dopełnienie odnoszące się do the dogs: taking them for walks."
+ },
+ {
+  "id": "q-en-rgram-304",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (6)",
+  "group": "g-en-rgram-08",
+  "gap": 6,
+  "answers": [
+   "had"
+  ],
+  "explain": "Strona bierna w Past Perfect: had been abandoned."
+ },
+ {
+  "id": "q-en-rgram-305",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (7)",
+  "group": "g-en-rgram-08",
+  "gap": 7,
+  "answers": [
+   "had"
+  ],
+  "explain": "III okres warunkowy: If I had not been so patient, he would have stayed hungry."
+ },
+ {
+  "id": "q-en-rgram-306",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (8)",
+  "group": "g-en-rgram-08",
+  "gap": 8,
+  "answers": [
+   "while",
+   "whereas",
+   "and",
+   "but"
+  ],
+  "explain": "Spójnik zestawiający: Some animals are ill, while others have been badly treated."
+ },
+ {
+  "id": "q-en-rgram-307",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (9)",
+  "group": "g-en-rgram-08",
+  "gap": 9,
+  "answers": [
+   "has",
+   "had"
+  ],
+  "explain": "Present Perfect (lub Past Perfect) po admits: has cried several times."
+ },
+ {
+  "id": "q-en-rgram-308",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (10)",
+  "group": "g-en-rgram-08",
+  "gap": 10,
+  "answers": [
+   "up"
+  ],
+  "explain": "Give up – poddać się."
+ },
+ {
+  "id": "q-en-rgram-309",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (11)",
+  "group": "g-en-rgram-08",
+  "gap": 11,
+  "answers": [
+   "had"
+  ],
+  "explain": "Wish + Past Simple: życzenie o teraźniejszości."
+ },
+ {
+  "id": "q-en-rgram-310",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (12)",
+  "group": "g-en-rgram-08",
+  "gap": 12,
+  "answers": [
+   "that",
+   "whether",
+   "if"
+  ],
+  "explain": "Worried that – zmartwieni, że."
+ },
+ {
+  "id": "q-en-rgram-311",
+  "type": "write",
+  "level": 3,
+  "q": "Luka (13)",
+  "group": "g-en-rgram-08",
+  "gap": 13,
+  "answers": [
+   "also",
+   "already",
+   "just",
+   "often",
+   "always",
+   "never",
+   "even"
+  ],
+  "explain": "Przysłówek w Present Perfect: has also said / has already said."
+ },
+ {
+  "id": "q-en-rgram-312",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (14)",
+  "group": "g-en-rgram-08",
+  "gap": 14,
+  "answers": [
+   "just",
+   "only",
+   "merely",
+   "simply",
+   "all"
+  ],
+  "explain": "It is not just/only about ... – nie chodzi tylko o ..."
+ },
+ {
+  "id": "q-en-rgram-313",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (15)",
+  "group": "g-en-rgram-08",
+  "gap": 15,
+  "answers": [
+   "of",
+   "about"
+  ],
+  "explain": "Think of / about others – myśleć o innych."
+ },
+ {
+  "id": "q-en-rgram-314",
+  "type": "write",
+  "level": 2,
+  "q": "She advised me to see a lawyer. (SHOULD)\nShe told me that I ___ a lawyer.",
+  "keyword": "should",
+  "maxWords": 5,
+  "answers": [
+   "should see"
+  ],
+  "explain": "Should + bezokolicznik w radzie."
+ },
+ {
+  "id": "q-en-rgram-315",
+  "type": "write",
+  "level": 2,
+  "q": "Perhaps he didn't get my message. (MIGHT)\nHe ___ my message.",
+  "keyword": "might",
+  "maxWords": 5,
+  "answers": [
+   "might not have got",
+   "might not have received",
+   "might not have gotten"
+  ],
+  "explain": "Might not have + imiesłów – możliwość o przeszłości."
+ },
+ {
+  "id": "q-en-rgram-316",
+  "type": "write",
+  "level": 2,
+  "q": "We haven't been to the cinema for months. (LAST)\nThe ___ went to the cinema was months ago.",
+  "keyword": "last",
+  "maxWords": 5,
+  "answers": [
+   "last time we"
+  ],
+  "explain": "The last time we + Past Simple."
+ },
+ {
+  "id": "q-en-rgram-317",
+  "type": "write",
+  "level": 2,
+  "q": "I wasn't expecting to see you here. (EXPECT)\nI didn't ___ you here.",
+  "keyword": "expect",
+  "maxWords": 5,
+  "answers": [
+   "expect to see"
+  ],
+  "explain": "Expect + to + bezokolicznik."
+ },
+ {
+  "id": "q-en-rgram-318",
+  "type": "write",
+  "level": 3,
+  "q": "My sister doesn't like it when people interrupt her. (STAND)\nMy sister ___ interrupted.",
+  "keyword": "stand",
+  "maxWords": 5,
+  "answers": [
+   "can't stand being",
+   "cannot stand being"
+  ],
+  "explain": "Can't stand + being + imiesłów."
+ },
+ {
+  "id": "q-en-rgram-319",
+  "type": "write",
+  "level": 2,
+  "q": "You don't need to bring any food. (HAVE)\nYou ___ bring any food.",
+  "keyword": "have",
+  "maxWords": 5,
+  "answers": [
+   "don't have to",
+   "do not have to"
+  ],
+  "explain": "Don't have to – nie musisz."
+ },
+ {
+  "id": "q-en-rgram-320",
+  "type": "write",
+  "level": 3,
+  "q": "'I'm going to Paris,' she said to me. (TOLD)\nShe ___ going to Paris.",
+  "keyword": "told",
+  "maxWords": 5,
+  "answers": [
+   "told me she was",
+   "told me that she was"
+  ],
+  "explain": "Mowa zależna: told me (that) she was."
+ },
+ {
+  "id": "q-en-rgram-321",
+  "type": "write",
+  "level": 1,
+  "q": "He is not as tall as his father. (TALLER)\nHis father ___ him.",
+  "keyword": "taller",
+  "maxWords": 5,
+  "answers": [
+   "is taller than"
+  ],
+  "explain": "Stopień wyższy + than."
+ },
+ {
+  "id": "q-en-rgram-322",
+  "type": "write",
+  "level": 2,
+  "q": "Nobody in the class is cleverer than Anna. (CLEVEREST)\nAnna is ___ in the class.",
+  "keyword": "cleverest",
+  "maxWords": 5,
+  "answers": [
+   "the cleverest"
+  ],
+  "explain": "Stopień najwyższy z the."
+ },
+ {
+  "id": "q-en-rgram-323",
+  "type": "write",
+  "level": 2,
+  "q": "The soup is too hot to eat. (ENOUGH)\nThe soup isn't ___ to eat.",
+  "keyword": "enough",
+  "maxWords": 5,
+  "answers": [
+   "cool enough"
+  ],
+  "explain": "Przymiotnik + enough."
+ },
+ {
+  "id": "q-en-rgram-324",
+  "type": "write",
+  "level": 2,
+  "q": "They sold all the tickets in one hour. (SOLD)\nAll the tickets ___ in one hour.",
+  "keyword": "sold",
+  "maxWords": 5,
+  "answers": [
+   "were sold"
+  ],
+  "explain": "Strona bierna Past Simple: were sold."
+ },
+ {
+  "id": "q-en-rgram-325",
+  "type": "write",
+  "level": 2,
+  "q": "I regret that I didn't apply for the job. (APPLIED)\nI wish I ___ for the job.",
+  "keyword": "applied",
+  "maxWords": 5,
+  "answers": [
+   "had applied"
+  ],
+  "explain": "Wish + Past Perfect – żal o przeszłość."
+ },
+ {
+  "id": "q-en-rgram-326",
+  "type": "write",
+  "level": 2,
+  "q": "It's becoming colder every day. (GETTING)\nIt ___ every day.",
+  "keyword": "getting",
+  "maxWords": 5,
+  "answers": [
+   "is getting colder"
+  ],
+  "explain": "Present Continuous dla zmiany: is getting colder."
+ },
+ {
+  "id": "q-en-rgram-327",
+  "type": "write",
+  "level": 3,
+  "q": "You can borrow my bike if you promise to be careful. (PROVIDED)\nYou can borrow my bike ___ careful.",
+  "keyword": "provided",
+  "maxWords": 5,
+  "answers": [
+   "provided you are",
+   "provided that you are"
+  ],
+  "explain": "Provided (that) = pod warunkiem, że."
+ },
+ {
+  "id": "q-en-rgram-328",
+  "type": "write",
+  "level": 3,
+  "q": "'Did you enjoy the party?' she asked us. (ENJOYED)\nShe asked us ___ the party.",
+  "keyword": "enjoyed",
+  "maxWords": 5,
+  "answers": [
+   "if we had enjoyed",
+   "whether we had enjoyed",
+   "if we enjoyed",
+   "whether we enjoyed"
+  ],
+  "explain": "Pytanie ogólne w mowie zależnej: if/whether + Past Perfect lub Past Simple."
+ },
+ {
+  "id": "q-en-rgram-329",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (1)",
+  "group": "g-en-rgram-09",
+  "gap": 1,
+  "answers": [
+   "a"
+  ],
+  "explain": "Rodzajnik nieokreślony przed rzeczownikiem w l. poj.: a job."
+ },
+ {
+  "id": "q-en-rgram-330",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (2)",
+  "group": "g-en-rgram-09",
+  "gap": 2,
+  "answers": [
+   "was",
+   "felt",
+   "seemed",
+   "looked",
+   "got"
+  ],
+  "explain": "Czasownik łączący przed przymiotnikiem: he was / felt nervous."
+ },
+ {
+  "id": "q-en-rgram-331",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (3)",
+  "group": "g-en-rgram-09",
+  "gap": 3,
+  "answers": [
+   "to"
+  ],
+  "explain": "What he had to do – co miał robić."
+ },
+ {
+  "id": "q-en-rgram-332",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (4)",
+  "group": "g-en-rgram-09",
+  "gap": 4,
+  "answers": [
+   "let",
+   "make"
+  ],
+  "explain": "Let/make + dopełnienie + bezokolicznik bez to."
+ },
+ {
+  "id": "q-en-rgram-333",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (5)",
+  "group": "g-en-rgram-09",
+  "gap": 5,
+  "answers": [
+   "the"
+  ],
+  "explain": "Rodzajnik określony: the wrong coffee."
+ },
+ {
+  "id": "q-en-rgram-334",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (6)",
+  "group": "g-en-rgram-09",
+  "gap": 6,
+  "answers": [
+   "who"
+  ],
+  "explain": "Zaimek względny w zdaniu nieograniczającym: a customer, who was an elderly man."
+ },
+ {
+  "id": "q-en-rgram-335",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (7)",
+  "group": "g-en-rgram-09",
+  "gap": 7,
+  "answers": [
+   "used"
+  ],
+  "explain": "Used to + bezokolicznik – dawny nawyk."
+ },
+ {
+  "id": "q-en-rgram-336",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (8)",
+  "group": "g-en-rgram-09",
+  "gap": 8,
+  "answers": [
+   "had"
+  ],
+  "explain": "Past Perfect: by the end of the week he had got used to the work."
+ },
+ {
+  "id": "q-en-rgram-337",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (9)",
+  "group": "g-en-rgram-09",
+  "gap": 9,
+  "answers": [
+   "than"
+  ],
+  "explain": "Stopień wyższy: better than he had thought."
+ },
+ {
+  "id": "q-en-rgram-338",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (10)",
+  "group": "g-en-rgram-09",
+  "gap": 10,
+  "answers": [
+   "would",
+   "could"
+  ],
+  "explain": "III okres warunkowy: I would have started earlier."
+ },
+ {
+  "id": "q-en-rgram-339",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (11)",
+  "group": "g-en-rgram-09",
+  "gap": 11,
+  "answers": [
+   "although",
+   "though",
+   "while",
+   "whilst"
+  ],
+  "explain": "Spójnik przeciwstawny: Although Piotr was tired."
+ },
+ {
+  "id": "q-en-rgram-340",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (12)",
+  "group": "g-en-rgram-09",
+  "gap": 12,
+  "answers": [
+   "to"
+  ],
+  "explain": "Look forward to + forma -ing."
+ },
+ {
+  "id": "q-en-rgram-341",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (13)",
+  "group": "g-en-rgram-09",
+  "gap": 13,
+  "answers": [
+   "will",
+   "would"
+  ],
+  "explain": "Will have to – będzie musiał."
+ },
+ {
+  "id": "q-en-rgram-342",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (14)",
+  "group": "g-en-rgram-09",
+  "gap": 14,
+  "answers": [
+   "to"
+  ],
+  "explain": "The best way to + bezokolicznik."
+ },
+ {
+  "id": "q-en-rgram-343",
+  "type": "write",
+  "level": 2,
+  "q": "She didn't go to school because she was ill. (ABSENT)\nShe was ___ school because of illness.",
+  "keyword": "absent",
+  "maxWords": 5,
+  "answers": [
+   "absent from"
+  ],
+  "explain": "Be absent from – być nieobecnym w."
+ },
+ {
+  "id": "q-en-rgram-344",
+  "type": "write",
+  "level": 2,
+  "q": "The exam was easier than I had thought. (NOT)\nThe exam ___ difficult as I had thought.",
+  "keyword": "not",
+  "maxWords": 5,
+  "answers": [
+   "was not as"
+  ],
+  "explain": "Not as ... as – nie tak ... jak."
+ },
+ {
+  "id": "q-en-rgram-345",
+  "type": "write",
+  "level": 1,
+  "q": "He earns more than his wife. (LESS)\nHis wife earns ___ him.",
+  "keyword": "less",
+  "maxWords": 5,
+  "answers": [
+   "less than"
+  ],
+  "explain": "Less than – mniej niż."
+ },
+ {
+  "id": "q-en-rgram-346",
+  "type": "write",
+  "level": 3,
+  "q": "'Don't touch that wire!' the electrician said to us. (WARNED)\nThe electrician ___ that wire.",
+  "keyword": "warned",
+  "maxWords": 5,
+  "answers": [
+   "warned us not to touch"
+  ],
+  "explain": "Warn someone not to do something."
+ },
+ {
+  "id": "q-en-rgram-347",
+  "type": "write",
+  "level": 2,
+  "q": "The concert began before we arrived. (ALREADY)\nWhen we arrived, the concert ___.",
+  "keyword": "already",
+  "maxWords": 5,
+  "answers": [
+   "had already begun",
+   "had already started"
+  ],
+  "explain": "Past Perfect z already."
+ },
+ {
+  "id": "q-en-rgram-348",
+  "type": "write",
+  "level": 2,
+  "q": "My parents won't let me stay out late. (ALLOWED)\nI'm not ___ out late.",
+  "keyword": "allowed",
+  "maxWords": 5,
+  "answers": [
+   "allowed to stay"
+  ],
+  "explain": "Be allowed to + bezokolicznik."
+ },
+ {
+  "id": "q-en-rgram-349",
+  "type": "write",
+  "level": 2,
+  "q": "Hardly anybody came to the match. (FEW)\nVery ___ came to the match.",
+  "keyword": "few",
+  "maxWords": 5,
+  "answers": [
+   "few people"
+  ],
+  "explain": "Few + rzeczownik policzalny."
+ },
+ {
+  "id": "q-en-rgram-350",
+  "type": "write",
+  "level": 1,
+  "q": "My advice is to apologise to her. (SHOULD)\nYou ___ to her.",
+  "keyword": "should",
+  "maxWords": 5,
+  "answers": [
+   "should apologise"
+  ],
+  "explain": "Should + bezokolicznik w radzie."
+ },
+ {
+  "id": "q-en-rgram-351",
+  "type": "write",
+  "level": 2,
+  "q": "Jack doesn't enjoy swimming. (KEEN)\nJack ___ on swimming.",
+  "keyword": "keen",
+  "maxWords": 5,
+  "answers": [
+   "isn't keen",
+   "is not keen"
+  ],
+  "explain": "Be keen on – lubić, przepadać za."
+ },
+ {
+  "id": "q-en-rgram-352",
+  "type": "write",
+  "level": 3,
+  "q": "The match was cancelled because of the rain. (OFF)\nThey called ___ because of the rain.",
+  "keyword": "off",
+  "maxWords": 5,
+  "answers": [
+   "the match off",
+   "off the match"
+  ],
+  "explain": "Call off – odwołać."
+ },
+ {
+  "id": "q-en-rgram-353",
+  "type": "write",
+  "level": 3,
+  "q": "Could I open the window? (MIND)\nWould you ___ the window?",
+  "keyword": "mind",
+  "maxWords": 5,
+  "answers": [
+   "mind if I open",
+   "mind my opening"
+  ],
+  "explain": "Would you mind if I + Present Simple."
+ },
+ {
+  "id": "q-en-rgram-354",
+  "type": "write",
+  "level": 1,
+  "q": "She's been to Italy three times. (VISITED)\nShe ___ Italy three times.",
+  "keyword": "visited",
+  "maxWords": 5,
+  "answers": [
+   "has visited"
+  ],
+  "explain": "Present Perfect: has visited."
+ },
+ {
+  "id": "q-en-rgram-355",
+  "type": "write",
+  "level": 2,
+  "q": "The storm made us stay at home. (FORCED)\nWe ___ at home by the storm.",
+  "keyword": "forced",
+  "maxWords": 5,
+  "answers": [
+   "were forced to stay"
+  ],
+  "explain": "Be forced to + bezokolicznik."
+ },
+ {
+  "id": "q-en-rgram-356",
+  "type": "write",
+  "level": 2,
+  "q": "I hope to see you again soon. (FORWARD)\nI'm looking ___ you again soon.",
+  "keyword": "forward",
+  "maxWords": 5,
+  "answers": [
+   "forward to seeing"
+  ],
+  "explain": "Look forward to + forma -ing."
+ },
+ {
+  "id": "q-en-rgram-357",
+  "type": "write",
+  "level": 2,
+  "q": "I don't know if he will come. (WHETHER)\nI don't know ___ come.",
+  "keyword": "whether",
+  "maxWords": 5,
+  "answers": [
+   "whether he will"
+  ],
+  "explain": "Whether + zdanie – czy."
+ },
+ {
+  "id": "q-en-rgram-358",
+  "type": "choice",
+  "level": 2,
+  "q": "If you ___ me, I would help you.",
+  "options": [
+   "will ask",
+   "ask",
+   "had asked",
+   "asked"
+  ],
+  "answer": 3,
+  "explain": "II okres warunkowy: if + Past Simple."
+ },
+ {
+  "id": "q-en-rgram-359",
+  "type": "choice",
+  "level": 3,
+  "q": "She is the only one of my friends ___ a car.",
+  "options": [
+   "who have",
+   "whose has",
+   "who has",
+   "which has"
+  ],
+  "answer": 2,
+  "explain": "Zaimek who + czasownik w liczbie pojedynczej."
+ },
+ {
+  "id": "q-en-rgram-360",
+  "type": "choice",
+  "level": 2,
+  "q": "I'd like to know how much ___.",
+  "options": [
+   "does it cost",
+   "it costs",
+   "it is costing",
+   "costs it"
+  ],
+  "answer": 1,
+  "explain": "Pytanie zależne ma szyk twierdzący."
+ },
+ {
+  "id": "q-en-rgram-361",
+  "type": "choice",
+  "level": 1,
+  "q": "They have lived here ___ they were children.",
+  "options": [
+   "during",
+   "since",
+   "from",
+   "for"
+  ],
+  "answer": 1,
+  "explain": "Since + zdanie w Past Simple."
+ },
+ {
+  "id": "q-en-rgram-362",
+  "type": "choice",
+  "level": 2,
+  "q": "She avoided ___ at me.",
+  "options": [
+   "looking",
+   "to look",
+   "look",
+   "looked"
+  ],
+  "answer": 0,
+  "explain": "Avoid + forma -ing."
+ },
+ {
+  "id": "q-en-rgram-363",
+  "type": "choice",
+  "level": 2,
+  "q": "You ___ lock the door; there are no thieves here.",
+  "options": [
+   "shouldn't",
+   "can't",
+   "mustn't",
+   "needn't"
+  ],
+  "answer": 3,
+  "explain": "Needn't – nie ma potrzeby."
+ },
+ {
+  "id": "q-en-rgram-364",
+  "type": "choice",
+  "level": 3,
+  "q": "I didn't see anyone, so I ___ have been alone.",
+  "options": [
+   "shouldn't",
+   "can't",
+   "mustn't",
+   "must"
+  ],
+  "answer": 3,
+  "explain": "Must have been – wniosek o przeszłości."
+ },
+ {
+  "id": "q-en-rgram-365",
+  "type": "choice",
+  "level": 2,
+  "q": "We ___ to the cinema when it started to rain.",
+  "options": [
+   "had walked",
+   "were walking",
+   "have walked",
+   "walked"
+  ],
+  "answer": 1,
+  "explain": "Past Continuous przerwany przez krótszą czynność."
+ },
+ {
+  "id": "q-en-rgram-366",
+  "type": "choice",
+  "level": 1,
+  "q": "My bike ___ yesterday.",
+  "options": [
+   "stole",
+   "has stolen",
+   "was stolen",
+   "is stolen"
+  ],
+  "answer": 2,
+  "explain": "Strona bierna Past Simple: was stolen."
+ },
+ {
+  "id": "q-en-rgram-367",
+  "type": "choice",
+  "level": 2,
+  "q": "The film ___ I saw last night was boring.",
+  "options": [
+   "whose",
+   "which",
+   "who",
+   "what"
+  ],
+  "answer": 1,
+  "explain": "Zaimek względny dla rzeczy: which."
+ },
+ {
+  "id": "q-en-rgram-368",
+  "type": "choice",
+  "level": 1,
+  "q": "She asked him ___ he was doing there.",
+  "options": [
+   "that",
+   "which",
+   "what",
+   "whom"
+  ],
+  "answer": 2,
+  "explain": "Pytanie zależne z what."
+ },
+ {
+  "id": "q-en-rgram-369",
+  "type": "choice",
+  "level": 2,
+  "q": "Our teacher made us ___ the poem by heart.",
+  "options": [
+   "learning",
+   "learn",
+   "learned",
+   "to learn"
+  ],
+  "answer": 1,
+  "explain": "Make + dopełnienie + bezokolicznik bez to."
+ },
+ {
+  "id": "q-en-rgram-370",
+  "type": "choice",
+  "level": 3,
+  "q": "He is ___ the best student in the school.",
+  "options": [
+   "by far",
+   "most",
+   "very",
+   "much more"
+  ],
+  "answer": 0,
+  "explain": "By far wzmacnia stopień najwyższy."
+ },
+ {
+  "id": "q-en-rgram-371",
+  "type": "choice",
+  "level": 3,
+  "q": "There's ___ milk in the fridge, so I'll go shopping.",
+  "options": [
+   "not any one",
+   "hardly any",
+   "hardly no",
+   "hard any"
+  ],
+  "answer": 1,
+  "explain": "Hardly any – prawie wcale."
+ },
+ {
+  "id": "q-en-rgram-372",
+  "type": "choice",
+  "level": 2,
+  "q": "I'm used to ___ in a big city.",
+  "options": [
+   "live",
+   "lived",
+   "living",
+   "have lived"
+  ],
+  "answer": 2,
+  "explain": "Be used to + forma -ing."
+ },
+ {
+  "id": "q-en-rgram-373",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (1)",
+  "group": "g-en-rgram-10",
+  "gap": 1,
+  "answers": [
+   "near",
+   "by",
+   "at",
+   "beside"
+  ],
+  "explain": "Przyimek miejsca: near / by the bus stop."
+ },
+ {
+  "id": "q-en-rgram-374",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (2)",
+  "group": "g-en-rgram-10",
+  "gap": 2,
+  "answers": [
+   "it"
+  ],
+  "explain": "Zaimek w drugim zdaniu złożonym: ... and it contained forty pounds."
+ },
+ {
+  "id": "q-en-rgram-375",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (3)",
+  "group": "g-en-rgram-10",
+  "gap": 3,
+  "answers": [
+   "in",
+   "within"
+  ],
+  "explain": "In sight – w zasięgu wzroku."
+ },
+ {
+  "id": "q-en-rgram-376",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (4)",
+  "group": "g-en-rgram-10",
+  "gap": 4,
+  "answers": [
+   "would"
+  ],
+  "explain": "I okres warunkowy w przeszłości: nobody would ever know."
+ },
+ {
+  "id": "q-en-rgram-377",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (5)",
+  "group": "g-en-rgram-10",
+  "gap": 5,
+  "answers": [
+   "would"
+  ],
+  "explain": "Would not be fair – nie byłoby uczciwe."
+ },
+ {
+  "id": "q-en-rgram-378",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (6)",
+  "group": "g-en-rgram-10",
+  "gap": 6,
+  "answers": [
+   "had"
+  ],
+  "explain": "Imagine if + Past Perfect: gdyby ktoś ukradł."
+ },
+ {
+  "id": "q-en-rgram-379",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (7)",
+  "group": "g-en-rgram-10",
+  "gap": 7,
+  "answers": [
+   "where"
+  ],
+  "explain": "Where odnosi się do miejsca (posterunku): where a friendly officer thanked me."
+ },
+ {
+  "id": "q-en-rgram-380",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (8)",
+  "group": "g-en-rgram-10",
+  "gap": 8,
+  "answers": [
+   "had"
+  ],
+  "explain": "Past Perfect: the owner had already phoned."
+ },
+ {
+  "id": "q-en-rgram-381",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (9)",
+  "group": "g-en-rgram-10",
+  "gap": 9,
+  "answers": [
+   "while",
+   "when",
+   "as"
+  ],
+  "explain": "Spójnik czasowy: lost it while she was going to the doctor."
+ },
+ {
+  "id": "q-en-rgram-382",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (10)",
+  "group": "g-en-rgram-10",
+  "gap": 10,
+  "answers": [
+   "told"
+  ],
+  "explain": "Tell someone that – powiedzieć komuś, że."
+ },
+ {
+  "id": "q-en-rgram-383",
+  "type": "write",
+  "level": 1,
+  "q": "Luka (11)",
+  "group": "g-en-rgram-10",
+  "gap": 11,
+  "answers": [
+   "but"
+  ],
+  "explain": "But also – lecz także."
+ },
+ {
+  "id": "q-en-rgram-384",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (12)",
+  "group": "g-en-rgram-10",
+  "gap": 12,
+  "answers": [
+   "to"
+  ],
+  "explain": "Be kind to – być życzliwym dla."
+ },
+ {
+  "id": "q-en-rgram-385",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (13)",
+  "group": "g-en-rgram-10",
+  "gap": 13,
+  "answers": [
+   "if"
+  ],
+  "explain": "III okres warunkowy: If I had not returned the wallet, I would have felt guilty."
+ },
+ {
+  "id": "q-en-rgram-386",
+  "type": "write",
+  "level": 3,
+  "q": "Luka (14)",
+  "group": "g-en-rgram-10",
+  "gap": 14,
+  "answers": [
+   "would",
+   "could"
+  ],
+  "explain": "Wish + would – życzenie o zachowaniu innych."
+ },
+ {
+  "id": "q-en-rgram-387",
+  "type": "write",
+  "level": 2,
+  "q": "Luka (15)",
+  "group": "g-en-rgram-10",
+  "gap": 15,
+  "answers": [
+   "both",
+   "all"
+  ],
+  "explain": "Both people – obie osoby."
+ },
+ {
+  "id": "q-en-rgram-388",
+  "type": "write",
+  "level": 2,
+  "q": "You should say sorry to her. (OUGHT)\nYou ___ say sorry to her.",
+  "keyword": "ought",
+  "maxWords": 5,
+  "answers": [
+   "ought to"
+  ],
+  "explain": "Ought to + bezokolicznik w radzie."
+ },
+ {
+  "id": "q-en-rgram-389",
+  "type": "write",
+  "level": 2,
+  "q": "Jim is too young to drive a car. (OLD)\nJim isn't ___ to drive a car.",
+  "keyword": "old",
+  "maxWords": 5,
+  "answers": [
+   "old enough"
+  ],
+  "explain": "Not old enough – za młody."
+ },
+ {
+  "id": "q-en-rgram-390",
+  "type": "write",
+  "level": 3,
+  "q": "'Have you finished your homework?' Mum asked me. (WHETHER)\nMum asked me ___ my homework.",
+  "keyword": "whether",
+  "maxWords": 5,
+  "answers": [
+   "whether I had finished"
+  ],
+  "explain": "Pytanie ogólne w mowie zależnej: whether + Past Perfect."
+ },
+ {
+  "id": "q-en-rgram-391",
+  "type": "write",
+  "level": 3,
+  "q": "Joe asked, 'Do you know where the station is?' (KNEW)\nJoe asked me ___ where the station was.",
+  "keyword": "knew",
+  "maxWords": 5,
+  "answers": [
+   "if I knew",
+   "whether I knew"
+  ],
+  "explain": "Pytanie w mowie zależnej: if/whether + Past Simple."
+ },
+ {
+  "id": "q-en-rgram-392",
+  "type": "write",
+  "level": 2,
+  "q": "They will finish the bridge next year. (BE)\nThe bridge ___ next year.",
+  "keyword": "be",
+  "maxWords": 5,
+  "answers": [
+   "will be finished"
+  ],
+  "explain": "Strona bierna Future Simple: will be finished."
+ },
+ {
+  "id": "q-en-rgram-393",
+  "type": "write",
+  "level": 3,
+  "q": "We should leave now. (HIGH)\nIt's ___ we left.",
+  "keyword": "high",
+  "maxWords": 5,
+  "answers": [
+   "high time"
+  ],
+  "explain": "It's high time + Past Simple – najwyższy czas."
+ },
+ {
+  "id": "q-en-rgram-394",
+  "type": "write",
+  "level": 2,
+  "q": "I haven't seen her for a very long time. (AGES)\nI haven't seen her ___.",
+  "keyword": "ages",
+  "maxWords": 5,
+  "answers": [
+   "for ages"
+  ],
+  "explain": "For ages – od wieków."
+ },
+ {
+  "id": "q-en-rgram-395",
+  "type": "write",
+  "level": 2,
+  "q": "He can't swim. (ABLE)\nHe ___ swim.",
+  "keyword": "able",
+  "maxWords": 5,
+  "answers": [
+   "is not able to",
+   "isn't able to"
+  ],
+  "explain": "Be able to – umieć, móc."
+ },
+ {
+  "id": "q-en-rgram-396",
+  "type": "write",
+  "level": 2,
+  "q": "She said to the waiter, 'Please bring me the menu.' (ASKED)\nShe ___ her the menu.",
+  "keyword": "asked",
+  "maxWords": 5,
+  "answers": [
+   "asked the waiter to bring"
+  ],
+  "explain": "Ask someone to do something."
+ },
+ {
+  "id": "q-en-rgram-397",
+  "type": "write",
+  "level": 2,
+  "q": "I'd like to go for a walk. (FEEL)\nI ___ going for a walk.",
+  "keyword": "feel",
+  "maxWords": 5,
+  "answers": [
+   "feel like"
+  ],
+  "explain": "Feel like + -ing – mieć ochotę."
+ },
+ {
+  "id": "q-en-rgram-398",
+  "type": "write",
+  "level": 3,
+  "q": "He said it was my fault. (BLAMED)\nHe ___ the accident.",
+  "keyword": "blamed",
+  "maxWords": 5,
+  "answers": [
+   "blamed me for"
+  ],
+  "explain": "Blame someone for – obwiniać za."
+ },
+ {
+  "id": "q-en-rgram-399",
+  "type": "write",
+  "level": 2,
+  "q": "There was almost no food left. (HARDLY)\nThere was ___ food left.",
+  "keyword": "hardly",
+  "maxWords": 5,
+  "answers": [
+   "hardly any"
+  ],
+  "explain": "Hardly any – prawie wcale."
+ },
+ {
+  "id": "q-en-rgram-400",
+  "type": "write",
+  "level": 2,
+  "q": "If you don't hurry, you'll miss the bus. (OR)\nHurry up, ___ miss the bus.",
+  "keyword": "or",
+  "maxWords": 5,
+  "answers": [
+   "or you will",
+   "or you'll"
+  ],
+  "explain": "Rozkaz + or + zdanie – w przeciwnym razie."
+ },
+ {
+  "id": "q-en-rgram-401",
+  "type": "write",
+  "level": 2,
+  "q": "The book that I'm reading is very long. (WHICH)\nThe book ___ reading is very long.",
+  "keyword": "which",
+  "maxWords": 5,
+  "answers": [
+   "which I am",
+   "which I'm"
+  ],
+  "explain": "Zaimek względny which + podmiot."
+ },
+ {
+  "id": "q-en-rgram-402",
+  "type": "write",
+  "level": 2,
+  "q": "I was surprised to see her there. (SURPRISE)\nIt came as ___ to see her there.",
+  "keyword": "surprise",
+  "maxWords": 5,
+  "answers": [
+   "a surprise"
+  ],
+  "explain": "Come as a surprise – być niespodzianką."
+ },
+ {
+  "id": "q-en-rgram-403",
+  "type": "choice",
+  "level": 3,
+  "q": "By the time you read this, I ___ in Rome.",
+  "options": [
+   "am arriving",
+   "arrive",
+   "will have arrived",
+   "have arrived"
+  ],
+  "answer": 2,
+  "explain": "Future Perfect: czynność zakończona przed momentem w przyszłości."
+ },
+ {
+  "id": "q-en-rgram-404",
+  "type": "choice",
+  "level": 2,
+  "q": "We ___ here for hours; let's go home.",
+  "options": [
+   "wait",
+   "waited",
+   "are waiting",
+   "have been waiting"
+  ],
+  "answer": 3,
+  "explain": "Present Perfect Continuous: czynność trwająca do teraz."
+ },
+ {
+  "id": "q-en-rgram-405",
+  "type": "choice",
+  "level": 1,
+  "q": "He's afraid ___ flying.",
+  "options": [
+   "to",
+   "of",
+   "from",
+   "at"
+  ],
+  "answer": 1,
+  "explain": "Be afraid of + forma -ing."
+ },
+ {
+  "id": "q-en-rgram-406",
+  "type": "choice",
+  "level": 3,
+  "q": "The more he thought about it, ___ he liked the idea.",
+  "options": [
+   "the less",
+   "less",
+   "the least",
+   "least"
+  ],
+  "answer": 0,
+  "explain": "Podwójny stopień: the more ..., the less ..."
+ },
+ {
+  "id": "q-en-rgram-407",
+  "type": "choice",
+  "level": 2,
+  "q": "I was about ___ the house when the phone rang.",
+  "options": [
+   "leave",
+   "leaving",
+   "to leave",
+   "left"
+  ],
+  "answer": 2,
+  "explain": "Be about to + bezokolicznik."
+ },
+ {
+  "id": "q-en-rgram-408",
+  "type": "choice",
+  "level": 2,
+  "q": "She looks tired. She ___ have slept well.",
+  "options": [
+   "can't",
+   "needn't",
+   "mustn't",
+   "shouldn't"
+  ],
+  "answer": 0,
+  "explain": "Can't have – pewny wniosek negatywny."
+ },
+ {
+  "id": "q-en-rgram-409",
+  "type": "choice",
+  "level": 1,
+  "q": "He is interested ___ becoming a pilot.",
+  "options": [
+   "in",
+   "for",
+   "at",
+   "on"
+  ],
+  "answer": 0,
+  "explain": "Be interested in + forma -ing."
+ },
+ {
+  "id": "q-en-rgram-410",
+  "type": "choice",
+  "level": 3,
+  "q": "I'd rather you ___ smoke here.",
+  "options": [
+   "hadn't",
+   "wouldn't",
+   "didn't",
+   "don't"
+  ],
+  "answer": 2,
+  "explain": "Would rather + podmiot + Past Simple."
+ },
+ {
+  "id": "q-en-rgram-411",
+  "type": "choice",
+  "level": 2,
+  "q": "The girl ___ I sat next to was very friendly.",
+  "options": [
+   "where",
+   "whose",
+   "who",
+   "which"
+  ],
+  "answer": 2,
+  "explain": "Zaimek względny dla osób: who."
+ },
+ {
+  "id": "q-en-rgram-412",
+  "type": "choice",
+  "level": 1,
+  "q": "Both my parents ___ teachers.",
+  "options": [
+   "are",
+   "was",
+   "is",
+   "has"
+  ],
+  "answer": 0,
+  "explain": "Both + liczba mnoga."
  }
 ]

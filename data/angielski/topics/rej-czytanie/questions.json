@@ -1326,5 +1326,493 @@
   "gap": 7,
   "answer": 7,
   "explain": "Zdanie o nagrodzie domyka akapit przed cytatem o hobby i szkole odpowiedzialności."
+ },
+ {
+  "id": "q-en-rczyt-105",
+  "type": "choice",
+  "level": 1,
+  "q": "The loud bells have been replaced by a short piece of music.",
+  "group": "g-en-rczyt-15",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 0,
+  "explain": "Zamiast głośnego dzwonka na kilka sekund włączana jest cicha muzyka."
+ },
+ {
+  "id": "q-en-rczyt-106",
+  "type": "choice",
+  "level": 2,
+  "q": "Teachers thought that the change would cause problems.",
+  "group": "g-en-rczyt-15",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 0,
+  "explain": "Tekst: „Teachers expected chaos”, ale dyrektorka mówi, że stało się odwrotnie."
+ },
+ {
+  "id": "q-en-rczyt-107",
+  "type": "choice",
+  "level": 1,
+  "q": "The idea came from the headteacher's own experience.",
+  "group": "g-en-rczyt-15",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 1,
+  "explain": "Pomysł wyszedł z ankiety, w której uczniowie opisali dzwonek jako stresujący."
+ },
+ {
+  "id": "q-en-rczyt-108",
+  "type": "choice",
+  "level": 2,
+  "q": "The number of pupils arriving late fell by almost a quarter.",
+  "group": "g-en-rczyt-15",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 0,
+  "explain": "Po miesiącu liczba spóźnień spadła o prawie jedną czwartą."
+ },
+ {
+  "id": "q-en-rczyt-109",
+  "type": "choice",
+  "level": 3,
+  "q": "Researchers are sure that the music is the only reason for the improvement.",
+  "group": "g-en-rczyt-15",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 1,
+  "explain": "Badacze tylko „suggest” i przyznają, że wprowadzono też inne zmiany, np. nowy plan lekcji."
+ },
+ {
+  "id": "q-en-rczyt-110",
+  "type": "choice",
+  "level": 2,
+  "q": "All the teachers are pleased with the new system.",
+  "group": "g-en-rczyt-15",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 1,
+  "explain": "Część nauczycieli narzeka, że musi uważniej patrzeć na zegar."
+ },
+ {
+  "id": "q-en-rczyt-111",
+  "type": "choice",
+  "level": 1,
+  "q": "Every classroom now has a large clock.",
+  "group": "g-en-rczyt-15",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 0,
+  "explain": "Szkoła kupiła duże zegary do każdej klasy."
+ },
+ {
+  "id": "q-en-rczyt-112",
+  "type": "choice",
+  "level": 3,
+  "q": "The headteacher thinks that schools everywhere should stop using bells.",
+  "group": "g-en-rczyt-15",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 1,
+  "explain": "Dyrektorka zastrzega, że to, co działa w jednym budynku, może nie zadziałać w innym."
+ },
+ {
+  "id": "q-en-rczyt-113",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (1)",
+  "group": "g-en-rczyt-16",
+  "gap": 1,
+  "answer": 3,
+  "explain": "Zdanie przygotowuje informację o tym, jak szybko szkolony pies przeszukuje teren."
+ },
+ {
+  "id": "q-en-rczyt-114",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (2)",
+  "group": "g-en-rczyt-16",
+  "gap": 2,
+  "answer": 7,
+  "explain": "Po stwierdzeniu, że talent nie wystarcza, pada informacja o długim przygotowaniu, a potem o szczeniętach."
+ },
+ {
+  "id": "q-en-rczyt-115",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (3)",
+  "group": "g-en-rczyt-16",
+  "gap": 3,
+  "answer": 1,
+  "explain": "Nagroda w zabawie w chowanego prowadzi do wniosku, czego uczy się pies."
+ },
+ {
+  "id": "q-en-rczyt-116",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (4)",
+  "group": "g-en-rczyt-16",
+  "gap": 4,
+  "answer": 2,
+  "explain": "„For that reason” uzasadnia ćwiczenia w hałaśliwych miejscach wymienione w następnym zdaniu."
+ },
+ {
+  "id": "q-en-rczyt-117",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (5)",
+  "group": "g-en-rczyt-16",
+  "gap": 5,
+  "answer": 4,
+  "explain": "Zdanie o psie, który panikuje, prowadzi do warunku dopuszczenia do dalszego szkolenia."
+ },
+ {
+  "id": "q-en-rczyt-118",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (6)",
+  "group": "g-en-rczyt-16",
+  "gap": 6,
+  "answer": 8,
+  "explain": "„In fact” w następnym zdaniu rozwija myśl o relacji, której nie da się zbudować w kilka tygodni."
+ },
+ {
+  "id": "q-en-rczyt-119",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (7)",
+  "group": "g-en-rczyt-16",
+  "gap": 7,
+  "answer": 6,
+  "explain": "Codzienna bliskość jest wyjaśnieniem sukcesu, o którym mówi cytat przewodnika."
+ },
+ {
+  "id": "q-en-rczyt-120",
+  "type": "choice",
+  "level": 1,
+  "q": "What is the 'walking bus'?",
+  "group": "g-en-rczyt-17",
+  "options": [
+   "A bus for children who live far away.",
+   "A bus that moves very slowly.",
+   "A game played during the break.",
+   "A group of children who walk to school with adults."
+  ],
+  "answer": 3,
+  "explain": "„Walking bus” to grupa uczniów idących razem do szkoły z dorosłymi opiekunami."
+ },
+ {
+  "id": "q-en-rczyt-121",
+  "type": "choice",
+  "level": 1,
+  "q": "How many stops does the route have?",
+  "group": "g-en-rczyt-17",
+  "options": [
+   "Two.",
+   "Six.",
+   "Ten.",
+   "Nine."
+  ],
+  "answer": 1,
+  "explain": "Trasa ma sześć przystanków, na których dołączają kolejne dzieci."
+ },
+ {
+  "id": "q-en-rczyt-122",
+  "type": "choice",
+  "level": 2,
+  "q": "Why was the road outside the school dangerous?",
+  "group": "g-en-rczyt-17",
+  "options": [
+   "Many cars stopped on the pavement.",
+   "There was no pavement at all.",
+   "Children ran across it.",
+   "The road was very narrow."
+  ],
+  "answer": 0,
+  "explain": "Dziesiątki samochodów zatrzymywały się na chodniku, więc dzieci szły między nimi."
+ },
+ {
+  "id": "q-en-rczyt-123",
+  "type": "choice",
+  "level": 3,
+  "q": "What does the mother mean by 'quite ridiculous'?",
+  "group": "g-en-rczyt-17",
+  "options": [
+   "The school was too small.",
+   "There were too few volunteers.",
+   "The cars were too old.",
+   "Most families lived close to the school."
+  ],
+  "answer": 3,
+  "explain": "Większość rodzin mieszkała mniej niż dziesięć minut od szkoły, więc jazda była absurdalna."
+ },
+ {
+  "id": "q-en-rczyt-124",
+  "type": "choice",
+  "level": 2,
+  "q": "What changed within one term?",
+  "group": "g-en-rczyt-17",
+  "options": [
+   "The number of cars near the school fell by almost half.",
+   "The route became longer.",
+   "The school bought a new bus.",
+   "All the parents joined the volunteers."
+  ],
+  "answer": 0,
+  "explain": "W ciągu semestru liczba aut przy szkole spadła prawie o połowę."
+ },
+ {
+  "id": "q-en-rczyt-125",
+  "type": "choice",
+  "level": 2,
+  "q": "What do teachers say about pupils from the walking bus?",
+  "group": "g-en-rczyt-17",
+  "options": [
+   "They get better marks in every subject.",
+   "They are often the first to answer questions.",
+   "They are usually late.",
+   "They are quieter than other pupils."
+  ],
+  "answer": 1,
+  "explain": "Nauczyciele zauważają, że dzieci z pieszego autobusu najczęściej pierwsze odpowiadają na pytania."
+ },
+ {
+  "id": "q-en-rczyt-126",
+  "type": "choice",
+  "level": 2,
+  "q": "Which problem is mentioned in the text?",
+  "group": "g-en-rczyt-17",
+  "options": [
+   "The route is too long.",
+   "The volunteers refuse to work.",
+   "Children dislike the yellow jackets.",
+   "Some parents drive when it rains heavily."
+  ],
+  "answer": 3,
+  "explain": "Przy ulewie część rodziców woli podwozić dzieci samochodem."
+ },
+ {
+  "id": "q-en-rczyt-127",
+  "type": "choice",
+  "level": 2,
+  "q": "What does the headteacher hope?",
+  "group": "g-en-rczyt-17",
+  "options": [
+   "That the school will buy a bus.",
+   "That the route will become shorter.",
+   "That the walking bus will become normal.",
+   "That cars will be banned."
+  ],
+  "answer": 2,
+  "explain": "Dyrektor ma nadzieję, że pieszy autobus stanie się czymś tak zwyczajnym jak dzwonek."
+ },
+ {
+  "id": "q-en-rczyt-128",
+  "type": "choice",
+  "level": 2,
+  "q": "The first little free library was built in 2009 by a teacher.",
+  "group": "g-en-rczyt-18",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 1,
+  "explain": "Pierwszą skrzynkę zbudował mężczyzna, którego mama była nauczycielką."
+ },
+ {
+  "id": "q-en-rczyt-129",
+  "type": "choice",
+  "level": 1,
+  "q": "A little free library looks like a large birdhouse.",
+  "group": "g-en-rczyt-18",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 0,
+  "explain": "Tekst porównuje drewnianą skrzynkę do dużej budki dla ptaków."
+ },
+ {
+  "id": "q-en-rczyt-130",
+  "type": "choice",
+  "level": 2,
+  "q": "It is impossible to register a new box.",
+  "group": "g-en-rczyt-18",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 1,
+  "explain": "Każdy może zarejestrować nową skrzynkę online i zaznaczyć ją na mapie."
+ },
+ {
+  "id": "q-en-rczyt-131",
+  "type": "choice",
+  "level": 1,
+  "q": "People are expected to take a book and leave a book.",
+  "group": "g-en-rczyt-18",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 0,
+  "explain": "Napis na skrzynce brzmi: Take a book, leave a book."
+ },
+ {
+  "id": "q-en-rczyt-132",
+  "type": "choice",
+  "level": 2,
+  "q": "Neighbours began to leave their own books in the first box.",
+  "group": "g-en-rczyt-18",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 0,
+  "explain": "Sąsiedzi zaczęli zostawiać własne książki, co zaskoczyło założyciela."
+ },
+ {
+  "id": "q-en-rczyt-133",
+  "type": "choice",
+  "level": 2,
+  "q": "Cookbooks are the most popular books in little libraries.",
+  "group": "g-en-rczyt-18",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 1,
+  "explain": "Najpopularniejsza jest fikcja, a książki kucharskie to specjalizacja niektórych skrzynek."
+ },
+ {
+  "id": "q-en-rczyt-134",
+  "type": "choice",
+  "level": 2,
+  "q": "Volunteers remove damaged books from the boxes.",
+  "group": "g-en-rczyt-18",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 0,
+  "explain": "Wolontariusze regularnie sprawdzają książki i usuwają zniszczone."
+ },
+ {
+  "id": "q-en-rczyt-135",
+  "type": "choice",
+  "level": 3,
+  "q": "All town councils refuse to allow the boxes.",
+  "group": "g-en-rczyt-18",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 1,
+  "explain": "Niektóre rady się martwią, ale wiele obecnie wspiera pomysł."
+ },
+ {
+  "id": "q-en-rczyt-136",
+  "type": "choice",
+  "level": 2,
+  "q": "Organisers say that the boxes are useful in places far from bookshops.",
+  "group": "g-en-rczyt-18",
+  "fixed": true,
+  "options": [
+   "TRUE",
+   "FALSE"
+  ],
+  "answer": 0,
+  "explain": "Skrzynki są szczególnie cenne tam, gdzie najbliższa księgarnia jest daleko."
+ },
+ {
+  "id": "q-en-rczyt-137",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (1)",
+  "group": "g-en-rczyt-19",
+  "gap": 1,
+  "answer": 3,
+  "explain": "Zdanie wyjaśnia, dlaczego programowania nie uczono, a „Today, however” je przeciwstawia."
+ },
+ {
+  "id": "q-en-rczyt-138",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (2)",
+  "group": "g-en-rczyt-19",
+  "gap": 2,
+  "answer": 1,
+  "explain": "Przykład osób korzystających z programów pasuje do zdania o pracodawcach i komputerach."
+ },
+ {
+  "id": "q-en-rczyt-139",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (3)",
+  "group": "g-en-rczyt-19",
+  "gap": 3,
+  "answer": 7,
+  "explain": "Klocki na ekranie prowadzą do wniosku, że dzieci poznają podstawy bez błędów pisowni; potem „Only later”."
+ },
+ {
+  "id": "q-en-rczyt-140",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (4)",
+  "group": "g-en-rczyt-19",
+  "gap": 4,
+  "answer": 5,
+  "explain": "Obawa o czas przed ekranami kontynuuje listę zastrzeżeń ekspertów; „Others worry” dodaje kolejne."
+ },
+ {
+  "id": "q-en-rczyt-141",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (5)",
+  "group": "g-en-rczyt-19",
+  "gap": 5,
+  "answer": 2,
+  "explain": "Zdanie o biedniejszych szkołach rozwija obawę o sprzęt; następne mówi o odpowiedzi nauczycieli."
+ },
+ {
+  "id": "q-en-rczyt-142",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (6)",
+  "group": "g-en-rczyt-19",
+  "gap": 6,
+  "answer": 6,
+  "explain": "Pytanie o miejsce w planie lekcji zamyka akapit o przyszłości przedmiotu przed cytatem."
  }
 ]

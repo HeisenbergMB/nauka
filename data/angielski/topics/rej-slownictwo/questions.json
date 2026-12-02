@@ -3600,5 +3600,1311 @@
   ],
   "answer": 1,
   "explain": "Win a competition – wygrać konkurs."
+ },
+ {
+  "id": "q-en-rslow-295",
+  "type": "write",
+  "level": 2,
+  "q": "The ___ of the new law surprised many people. (ANNOUNCE)",
+  "answers": [
+   "announcement"
+  ],
+  "explain": "Rzeczownik od announce: announcement."
+ },
+ {
+  "id": "q-en-rslow-296",
+  "type": "write",
+  "level": 2,
+  "q": "He was ___ at the news and could not say a word. (SHOCK)",
+  "answers": [
+   "shocked"
+  ],
+  "explain": "Imiesłów bierny: shocked."
+ },
+ {
+  "id": "q-en-rslow-297",
+  "type": "write",
+  "level": 2,
+  "q": "She was ___ when she saw the snake. (TERRIFY)",
+  "answers": [
+   "terrified"
+  ],
+  "explain": "Imiesłów bierny: terrified."
+ },
+ {
+  "id": "q-en-rslow-298",
+  "type": "write",
+  "level": 3,
+  "q": "There was a ___ increase in prices last year. (DRAMA)",
+  "answers": [
+   "dramatic"
+  ],
+  "explain": "Przymiotnik od drama: dramatic."
+ },
+ {
+  "id": "q-en-rslow-299",
+  "type": "write",
+  "level": 2,
+  "q": "The teacher gave us a clear ___ of the rules. (EXPLAIN)",
+  "answers": [
+   "explanation"
+  ],
+  "explain": "Rzeczownik od explain: explanation."
+ },
+ {
+  "id": "q-en-rslow-300",
+  "type": "write",
+  "level": 1,
+  "q": "It is ___ to walk alone in that area at night. (SAFE)",
+  "answers": [
+   "unsafe"
+  ],
+  "explain": "Przeczący przedrostek un-: unsafe."
+ },
+ {
+  "id": "q-en-rslow-301",
+  "type": "write",
+  "level": 3,
+  "q": "She drove ___ and caused an accident. (CARE)",
+  "answers": [
+   "carelessly"
+  ],
+  "explain": "Przysłówek od care z -less: carelessly."
+ },
+ {
+  "id": "q-en-rslow-302",
+  "type": "write",
+  "level": 2,
+  "q": "The ___ in the restaurant was very friendly. (SERVE)",
+  "answers": [
+   "service"
+  ],
+  "explain": "Rzeczownik od serve: service."
+ },
+ {
+  "id": "q-en-rslow-303",
+  "type": "write",
+  "level": 2,
+  "q": "I was ___ by his honesty. (IMPRESS)",
+  "answers": [
+   "impressed"
+  ],
+  "explain": "Imiesłów bierny: impressed."
+ },
+ {
+  "id": "q-en-rslow-304",
+  "type": "write",
+  "level": 2,
+  "q": "We need more ___ about the accident. (INFORM)",
+  "answers": [
+   "information"
+  ],
+  "explain": "Rzeczownik od inform: information."
+ },
+ {
+  "id": "q-en-rslow-305",
+  "type": "write",
+  "level": 3,
+  "q": "Learning to swim is ___ for everybody. (BENEFIT)",
+  "answers": [
+   "beneficial"
+  ],
+  "explain": "Przymiotnik od benefit: beneficial."
+ },
+ {
+  "id": "q-en-rslow-306",
+  "type": "write",
+  "level": 2,
+  "q": "He felt very ___ before the interview. (COMFORT)",
+  "answers": [
+   "uncomfortable"
+  ],
+  "explain": "Przymiotnik z przeczeniem: uncomfortable."
+ },
+ {
+  "id": "q-en-rslow-307",
+  "type": "write",
+  "level": 2,
+  "q": "The ___ of cars has fallen this year. (PRODUCE)",
+  "answers": [
+   "production"
+  ],
+  "explain": "Rzeczownik od produce: production."
+ },
+ {
+  "id": "q-en-rslow-308",
+  "type": "write",
+  "level": 2,
+  "q": "Children are often more ___ than adults. (CREATE)",
+  "answers": [
+   "creative"
+  ],
+  "explain": "Przymiotnik od create: creative."
+ },
+ {
+  "id": "q-en-rslow-309",
+  "type": "write",
+  "level": 1,
+  "q": "The ___ was very happy about the exam results. (STUDY)",
+  "answers": [
+   "student"
+  ],
+  "explain": "Rzeczownik oznaczający osobę: student."
+ },
+ {
+  "id": "q-en-rslow-310",
+  "type": "choice",
+  "level": 3,
+  "q": "The soup was ++tasteless++.",
+  "options": [
+   "cold",
+   "bland",
+   "spicy",
+   "salty"
+  ],
+  "answer": 1,
+  "explain": "Tasteless (zupa) = bland, bez smaku."
+ },
+ {
+  "id": "q-en-rslow-311",
+  "type": "choice",
+  "level": 3,
+  "q": "He is a ++stubborn++ boy.",
+  "options": [
+   "polite",
+   "lazy",
+   "obstinate",
+   "shy"
+  ],
+  "answer": 2,
+  "explain": "Stubborn = uparty, czyli obstinate."
+ },
+ {
+  "id": "q-en-rslow-312",
+  "type": "choice",
+  "level": 2,
+  "q": "She ++noticed++ a mistake in the text.",
+  "options": [
+   "spotted",
+   "ignored",
+   "wrote",
+   "repaired"
+  ],
+  "answer": 0,
+  "explain": "Notice = zauważyć, czyli spot."
+ },
+ {
+  "id": "q-en-rslow-313",
+  "type": "choice",
+  "level": 2,
+  "q": "It was an ++unforgettable++ trip.",
+  "options": [
+   "short",
+   "tiring",
+   "memorable",
+   "boring"
+  ],
+  "answer": 2,
+  "explain": "Unforgettable = niezapomniany, memorable."
+ },
+ {
+  "id": "q-en-rslow-314",
+  "type": "choice",
+  "level": 2,
+  "q": "We ++recently++ moved house.",
+  "options": [
+   "never",
+   "often",
+   "soon",
+   "lately"
+  ],
+  "answer": 3,
+  "explain": "Recently = niedawno, lately."
+ },
+ {
+  "id": "q-en-rslow-315",
+  "type": "choice",
+  "level": 3,
+  "q": "He ++murmured++ a few words.",
+  "options": [
+   "shouted",
+   "muttered",
+   "sang",
+   "printed"
+  ],
+  "answer": 1,
+  "explain": "Murmur = mruczeć, mamrotać, czyli mutter."
+ },
+ {
+  "id": "q-en-rslow-316",
+  "type": "choice",
+  "level": 1,
+  "q": "The ++huge++ waves frightened us.",
+  "options": [
+   "enormous",
+   "small",
+   "quiet",
+   "cold"
+  ],
+  "answer": 0,
+  "explain": "Huge = ogromny, enormous."
+ },
+ {
+  "id": "q-en-rslow-317",
+  "type": "choice",
+  "level": 2,
+  "q": "The two cars ++collided++ at the crossing.",
+  "options": [
+   "turned",
+   "passed",
+   "stopped",
+   "crashed"
+  ],
+  "answer": 3,
+  "explain": "Collide = zderzyć się, crash."
+ },
+ {
+  "id": "q-en-rslow-318",
+  "type": "choice",
+  "level": 2,
+  "q": "He ++admitted++ his mistake.",
+  "options": [
+   "hid",
+   "repeated",
+   "confessed",
+   "forgot"
+  ],
+  "answer": 2,
+  "explain": "Admit = przyznać, confess."
+ },
+ {
+  "id": "q-en-rslow-319",
+  "type": "choice",
+  "level": 2,
+  "q": "The film was ++hilarious++.",
+  "options": [
+   "very sad",
+   "rather long",
+   "quite scary",
+   "very funny"
+  ],
+  "answer": 3,
+  "explain": "Hilarious = przezabawny, very funny."
+ },
+ {
+  "id": "q-en-rslow-320",
+  "type": "choice",
+  "level": 2,
+  "q": "She (jest zazdrosna o) her sister.",
+  "options": [
+   "is jealous about",
+   "has jealous of",
+   "is envy of",
+   "is jealous of"
+  ],
+  "answer": 3,
+  "explain": "Be jealous of – być zazdrosnym o."
+ },
+ {
+  "id": "q-en-rslow-321",
+  "type": "choice",
+  "level": 1,
+  "q": "We (spóźniliśmy się na) the bus.",
+  "options": [
+   "missed",
+   "lost",
+   "left",
+   "failed"
+  ],
+  "answer": 0,
+  "explain": "Miss the bus – spóźnić się na autobus."
+ },
+ {
+  "id": "q-en-rslow-322",
+  "type": "choice",
+  "level": 2,
+  "q": "She (przepadała za) classical music.",
+  "options": [
+   "was fond to",
+   "kept on",
+   "was keen of",
+   "was keen on"
+  ],
+  "answer": 3,
+  "explain": "Be keen on – przepadać za."
+ },
+ {
+  "id": "q-en-rslow-323",
+  "type": "choice",
+  "level": 2,
+  "q": "He (dostał się na) university.",
+  "options": [
+   "came into",
+   "made into",
+   "got into",
+   "went into"
+  ],
+  "answer": 2,
+  "explain": "Get into university – dostać się na uczelnię."
+ },
+ {
+  "id": "q-en-rslow-324",
+  "type": "choice",
+  "level": 2,
+  "q": "Let's (wymienić się) phone numbers.",
+  "options": [
+   "trade",
+   "switch",
+   "exchange",
+   "change"
+  ],
+  "answer": 2,
+  "explain": "Exchange numbers – wymienić się numerami."
+ },
+ {
+  "id": "q-en-rslow-325",
+  "type": "choice",
+  "level": 2,
+  "q": "I (nie mam nic przeciwko) waiting.",
+  "options": [
+   "don't mind",
+   "don't care",
+   "am not mind",
+   "don't against"
+  ],
+  "answer": 0,
+  "explain": "Don't mind + -ing – nie mieć nic przeciwko."
+ },
+ {
+  "id": "q-en-rslow-326",
+  "type": "choice",
+  "level": 3,
+  "q": "He (oskarżył ją o) lying.",
+  "options": [
+   "accused her for",
+   "said her of",
+   "accused her of",
+   "blamed her of"
+  ],
+  "answer": 2,
+  "explain": "Accuse someone of – oskarżać o."
+ },
+ {
+  "id": "q-en-rslow-327",
+  "type": "choice",
+  "level": 2,
+  "q": "I (przyzwyczaiłem się do) the noise.",
+  "options": [
+   "became use to",
+   "used to",
+   "got used to",
+   "got use to"
+  ],
+  "answer": 2,
+  "explain": "Get used to – przyzwyczaić się."
+ },
+ {
+  "id": "q-en-rslow-328",
+  "type": "choice",
+  "level": 3,
+  "q": "He (został wydalony z) school for cheating.",
+  "options": [
+   "was expelled at",
+   "was expelled from",
+   "was expel from",
+   "was expelled of"
+  ],
+  "answer": 1,
+  "explain": "Be expelled from – zostać wydalonym z."
+ },
+ {
+  "id": "q-en-rslow-329",
+  "type": "choice",
+  "level": 3,
+  "q": "The new rules (wchodzą w życie) on Monday.",
+  "options": [
+   "come into effect",
+   "come to effect",
+   "go in effect",
+   "come in effects"
+  ],
+  "answer": 0,
+  "explain": "Come into effect – wchodzić w życie."
+ },
+ {
+  "id": "q-en-rslow-330",
+  "type": "choice",
+  "level": 2,
+  "q": "Please (zadzwoń do mnie) later.",
+  "options": [
+   "back call me",
+   "call back me",
+   "ring back to me",
+   "call me back"
+  ],
+  "answer": 3,
+  "explain": "Call someone back – oddzwonić."
+ },
+ {
+  "id": "q-en-rslow-331",
+  "type": "choice",
+  "level": 2,
+  "q": "I (nie mogę sobie pozwolić na) a holiday this year.",
+  "options": [
+   "can't pay",
+   "can't buy up",
+   "can't bring",
+   "can't afford"
+  ],
+  "answer": 3,
+  "explain": "Can't afford – nie stać na."
+ },
+ {
+  "id": "q-en-rslow-332",
+  "type": "choice",
+  "level": 3,
+  "q": "He (wyrósł z) his old shoes.",
+  "options": [
+   "has become out of",
+   "has grown out of",
+   "has grown from",
+   "has grown up of"
+  ],
+  "answer": 1,
+  "explain": "Grow out of – wyrosnąć z."
+ },
+ {
+  "id": "q-en-rslow-333",
+  "type": "choice",
+  "level": 3,
+  "q": "The firm (zbankrutowała) last year.",
+  "options": [
+   "made bankrupt",
+   "got bankrupt",
+   "fell bankrupt",
+   "went bankrupt"
+  ],
+  "answer": 3,
+  "explain": "Go bankrupt – zbankrutować."
+ },
+ {
+  "id": "q-en-rslow-334",
+  "type": "choice",
+  "level": 2,
+  "q": "She (przeprosiła mnie) for the mistake.",
+  "options": [
+   "apologised me",
+   "sorry me",
+   "excused me",
+   "apologised to me"
+  ],
+  "answer": 3,
+  "explain": "Apologise to someone for – przeprosić kogoś za."
+ },
+ {
+  "id": "q-en-rslow-335",
+  "type": "write",
+  "level": 2,
+  "q": "He made an a _ _ e _ _ t to climb the wall.",
+  "answers": [
+   "attempt"
+  ],
+  "explain": "Attempt – próba."
+ },
+ {
+  "id": "q-en-rslow-336",
+  "type": "write",
+  "level": 2,
+  "q": "The police offered a r _ _ a _ d of £1,000.",
+  "answers": [
+   "reward"
+  ],
+  "explain": "Reward – nagroda (za pomoc)."
+ },
+ {
+  "id": "q-en-rslow-337",
+  "type": "write",
+  "level": 2,
+  "q": "Doctors are looking for a cure for the d _ _ e _ _ e .",
+  "answers": [
+   "disease"
+  ],
+  "explain": "Disease – choroba."
+ },
+ {
+  "id": "q-en-rslow-338",
+  "type": "write",
+  "level": 1,
+  "q": "The shop assistant asked the c _ _ t _ _ _ r if she needed help.",
+  "answers": [
+   "customer"
+  ],
+  "explain": "Customer – klient."
+ },
+ {
+  "id": "q-en-rslow-339",
+  "type": "write",
+  "level": 2,
+  "q": "Trees p _ _ t _ _ t the soil from the wind.",
+  "answers": [
+   "protect"
+  ],
+  "explain": "Protect – chronić."
+ },
+ {
+  "id": "q-en-rslow-340",
+  "type": "write",
+  "level": 2,
+  "q": "One a _ _ a _ _ _ _ e of living in a city is good public transport.",
+  "answers": [
+   "advantage"
+  ],
+  "explain": "Advantage – zaleta."
+ },
+ {
+  "id": "q-en-rslow-341",
+  "type": "write",
+  "level": 2,
+  "q": "Many countries c _ _ p _ _ e in the Olympic Games.",
+  "answers": [
+   "compete"
+  ],
+  "explain": "Compete – rywalizować."
+ },
+ {
+  "id": "q-en-rslow-342",
+  "type": "write",
+  "level": 2,
+  "q": "A big p _ _ k _ _ e arrived this morning.",
+  "answers": [
+   "package"
+  ],
+  "explain": "Package – paczka."
+ },
+ {
+  "id": "q-en-rslow-343",
+  "type": "write",
+  "level": 2,
+  "q": "She made a r _ _ u _ _ t for a day off.",
+  "answers": [
+   "request"
+  ],
+  "explain": "Request – prośba."
+ },
+ {
+  "id": "q-en-rslow-344",
+  "type": "write",
+  "level": 2,
+  "q": "The storm caused serious d _ _ a _ e .",
+  "answers": [
+   "damage"
+  ],
+  "explain": "Damage – szkody."
+ },
+ {
+  "id": "q-en-rslow-345",
+  "type": "write",
+  "level": 1,
+  "q": "He spoke ___ so as not to wake the baby. (SOFT)",
+  "answers": [
+   "softly"
+  ],
+  "explain": "Przysłówek od soft: softly."
+ },
+ {
+  "id": "q-en-rslow-346",
+  "type": "write",
+  "level": 3,
+  "q": "The ___ of the village by the flood was terrible. (DESTROY)",
+  "answers": [
+   "destruction"
+  ],
+  "explain": "Rzeczownik od destroy: destruction."
+ },
+ {
+  "id": "q-en-rslow-347",
+  "type": "write",
+  "level": 2,
+  "q": "It is ___ to swim in the sea after a storm. (WISE)",
+  "answers": [
+   "unwise"
+  ],
+  "explain": "Przeczący przedrostek un-: unwise."
+ },
+ {
+  "id": "q-en-rslow-348",
+  "type": "write",
+  "level": 3,
+  "q": "She is a famous ___. (POLITICS)",
+  "answers": [
+   "politician"
+  ],
+  "explain": "Rzeczownik oznaczający osobę: politician."
+ },
+ {
+  "id": "q-en-rslow-349",
+  "type": "write",
+  "level": 1,
+  "q": "We had a ___ conversation about music. (FRIEND)",
+  "answers": [
+   "friendly"
+  ],
+  "explain": "Przymiotnik od friend: friendly."
+ },
+ {
+  "id": "q-en-rslow-350",
+  "type": "write",
+  "level": 3,
+  "q": "The doctor was ___ about the results. (OPTIMISM)",
+  "answers": [
+   "optimistic"
+  ],
+  "explain": "Przymiotnik od optimism: optimistic."
+ },
+ {
+  "id": "q-en-rslow-351",
+  "type": "write",
+  "level": 1,
+  "q": "It was a very ___ street, full of cars and shouting people. (NOISE)",
+  "answers": [
+   "noisy"
+  ],
+  "explain": "Przymiotnik od noise: noisy."
+ },
+ {
+  "id": "q-en-rslow-352",
+  "type": "write",
+  "level": 3,
+  "q": "The ___ were angry about the delay. (PASS)",
+  "answers": [
+   "passengers"
+  ],
+  "explain": "Rzeczownik oznaczający osoby: passengers."
+ },
+ {
+  "id": "q-en-rslow-353",
+  "type": "write",
+  "level": 3,
+  "q": "He couldn't hide his ___. (JEALOUS)",
+  "answers": [
+   "jealousy"
+  ],
+  "explain": "Rzeczownik od jealous: jealousy."
+ },
+ {
+  "id": "q-en-rslow-354",
+  "type": "write",
+  "level": 3,
+  "q": "The price of the flat is ___ low. (BELIEVE)",
+  "answers": [
+   "unbelievably"
+  ],
+  "explain": "Przysłówek z przedrostkiem un-: unbelievably."
+ },
+ {
+  "id": "q-en-rslow-355",
+  "type": "choice",
+  "level": 1,
+  "q": "She (spojrzała na) the clock and ran.",
+  "options": [
+   "looked for",
+   "looked at",
+   "looked up",
+   "looked after"
+  ],
+  "answer": 1,
+  "explain": "Look at – patrzeć na."
+ },
+ {
+  "id": "q-en-rslow-356",
+  "type": "choice",
+  "level": 2,
+  "q": "We (jesteśmy zadowoleni z) the results.",
+  "options": [
+   "are pleasing by",
+   "are please with",
+   "are pleased with",
+   "are pleased of"
+  ],
+  "answer": 2,
+  "explain": "Be pleased with – być zadowolonym z."
+ },
+ {
+  "id": "q-en-rslow-357",
+  "type": "choice",
+  "level": 2,
+  "q": "My brother (uczy się) for his exams every evening.",
+  "options": [
+   "is training",
+   "is studying",
+   "is teaching",
+   "is learning of"
+  ],
+  "answer": 1,
+  "explain": "Study for an exam – uczyć się do egzaminu."
+ },
+ {
+  "id": "q-en-rslow-358",
+  "type": "choice",
+  "level": 2,
+  "q": "She (zwróciła mi) the book yesterday.",
+  "options": [
+   "gave out",
+   "gave in",
+   "gave up",
+   "gave back"
+  ],
+  "answer": 3,
+  "explain": "Give back – oddać."
+ },
+ {
+  "id": "q-en-rslow-359",
+  "type": "choice",
+  "level": 2,
+  "q": "She (spodziewa się) a letter.",
+  "options": [
+   "is hoping",
+   "is looking",
+   "is waiting",
+   "is expecting"
+  ],
+  "answer": 3,
+  "explain": "Expect – spodziewać się."
+ },
+ {
+  "id": "q-en-rslow-360",
+  "type": "choice",
+  "level": 2,
+  "q": "(Zamiast) staying at home, we went out.",
+  "options": [
+   "Instead of",
+   "Rather",
+   "Instead",
+   "In place"
+  ],
+  "answer": 0,
+  "explain": "Instead of + forma -ing."
+ },
+ {
+  "id": "q-en-rslow-361",
+  "type": "choice",
+  "level": 2,
+  "q": "(Wydaje mi się), that it's going to rain.",
+  "options": [
+   "It looks like to",
+   "It seems",
+   "I seem",
+   "I think to"
+  ],
+  "answer": 1,
+  "explain": "It seems that – wydaje się, że."
+ },
+ {
+  "id": "q-en-rslow-362",
+  "type": "choice",
+  "level": 2,
+  "q": "The film (opiera się na) a true story.",
+  "options": [
+   "is base on",
+   "is based on",
+   "is basing on",
+   "bases on"
+  ],
+  "answer": 1,
+  "explain": "Be based on – opierać się na."
+ },
+ {
+  "id": "q-en-rslow-363",
+  "type": "choice",
+  "level": 3,
+  "q": "He (oddał) all his money to charity.",
+  "options": [
+   "gave away",
+   "gave out of",
+   "gave off",
+   "gave on"
+  ],
+  "answer": 0,
+  "explain": "Give away – rozdać, oddać."
+ },
+ {
+  "id": "q-en-rslow-364",
+  "type": "choice",
+  "level": 1,
+  "q": "We (przegraliśmy) the match 2–1.",
+  "options": [
+   "gave",
+   "lost",
+   "failed",
+   "missed"
+  ],
+  "answer": 1,
+  "explain": "Lose a match – przegrać mecz."
+ },
+ {
+  "id": "q-en-rslow-365",
+  "type": "choice",
+  "level": 2,
+  "q": "I'm (wdzięczny za) your help.",
+  "options": [
+   "thanks for",
+   "grateful for",
+   "thankful of",
+   "grateful of"
+  ],
+  "answer": 1,
+  "explain": "Be grateful for – być wdzięcznym za."
+ },
+ {
+  "id": "q-en-rslow-366",
+  "type": "choice",
+  "level": 2,
+  "q": "She (tęskni za) her family.",
+  "options": [
+   "lacks",
+   "loses",
+   "wants",
+   "misses"
+  ],
+  "answer": 3,
+  "explain": "Miss – tęsknić."
+ },
+ {
+  "id": "q-en-rslow-367",
+  "type": "choice",
+  "level": 2,
+  "q": "He (został aresztowany) yesterday.",
+  "options": [
+   "was arrest",
+   "was arrested",
+   "arrested",
+   "has arrested"
+  ],
+  "answer": 1,
+  "explain": "Strona bierna: was arrested."
+ },
+ {
+  "id": "q-en-rslow-368",
+  "type": "choice",
+  "level": 2,
+  "q": "(Na szczęście) nobody was hurt.",
+  "options": [
+   "Fortunately",
+   "Fortunate",
+   "Lucky",
+   "Luck"
+  ],
+  "answer": 0,
+  "explain": "Fortunately – na szczęście."
+ },
+ {
+  "id": "q-en-rslow-369",
+  "type": "write",
+  "level": 2,
+  "q": "I got a real b _ _ g _ _ n at the market.",
+  "answers": [
+   "bargain"
+  ],
+  "explain": "Bargain – okazja."
+ },
+ {
+  "id": "q-en-rslow-370",
+  "type": "write",
+  "level": 2,
+  "q": "Eating turkey is a Christmas t _ _ d _ _ _ _ n .",
+  "answers": [
+   "tradition"
+  ],
+  "explain": "Tradition – tradycja."
+ },
+ {
+  "id": "q-en-rslow-371",
+  "type": "write",
+  "level": 3,
+  "q": "Please keep the two groups s _ _ a _ _ _ e .",
+  "answers": [
+   "separate"
+  ],
+  "explain": "Separate – oddzielnie."
+ },
+ {
+  "id": "q-en-rslow-372",
+  "type": "write",
+  "level": 3,
+  "q": "Your answer is not r _ _ e _ _ _ t to the question.",
+  "answers": [
+   "relevant"
+  ],
+  "explain": "Relevant – istotny, związany z tematem."
+ },
+ {
+  "id": "q-en-rslow-373",
+  "type": "write",
+  "level": 3,
+  "q": "My parents didn't a _ _ r _ _ e of my plan.",
+  "answers": [
+   "approve"
+  ],
+  "explain": "Approve of – pochwalać."
+ },
+ {
+  "id": "q-en-rslow-374",
+  "type": "write",
+  "level": 2,
+  "q": "Write an e _ _ a _ about your last holiday.",
+  "answers": [
+   "essay"
+  ],
+  "explain": "Essay – wypracowanie."
+ },
+ {
+  "id": "q-en-rslow-375",
+  "type": "write",
+  "level": 2,
+  "q": "Cars cause a lot of p _ _ l _ _ _ _ n in cities.",
+  "answers": [
+   "pollution"
+  ],
+  "explain": "Pollution – zanieczyszczenie."
+ },
+ {
+  "id": "q-en-rslow-376",
+  "type": "write",
+  "level": 1,
+  "q": "Please keep your room t _ _ y .",
+  "answers": [
+   "tidy"
+  ],
+  "explain": "Tidy – schludny."
+ },
+ {
+  "id": "q-en-rslow-377",
+  "type": "write",
+  "level": 2,
+  "q": "It is interesting to c _ _ p _ _ e the two cities.",
+  "answers": [
+   "compare"
+  ],
+  "explain": "Compare – porównywać."
+ },
+ {
+  "id": "q-en-rslow-378",
+  "type": "write",
+  "level": 1,
+  "q": "The w _ _ t _ _ r was awful all week.",
+  "answers": [
+   "weather"
+  ],
+  "explain": "Weather – pogoda."
+ },
+ {
+  "id": "q-en-rslow-379",
+  "type": "write",
+  "level": 3,
+  "q": "She is a very ___ person and never stops speaking. (TALK)",
+  "answers": [
+   "talkative"
+  ],
+  "explain": "Przymiotnik od talk: talkative."
+ },
+ {
+  "id": "q-en-rslow-380",
+  "type": "write",
+  "level": 2,
+  "q": "The ___ of the bridge is planned for May. (OPEN)",
+  "answers": [
+   "opening"
+  ],
+  "explain": "Rzeczownik od open: opening."
+ },
+ {
+  "id": "q-en-rslow-381",
+  "type": "write",
+  "level": 2,
+  "q": "She told us the ___ about the accident. (TRUE)",
+  "answers": [
+   "truth"
+  ],
+  "explain": "Rzeczownik od true: truth."
+ },
+ {
+  "id": "q-en-rslow-382",
+  "type": "write",
+  "level": 3,
+  "q": "You can't be ___ on others all your life. (DEPEND)",
+  "answers": [
+   "dependent"
+  ],
+  "explain": "Przymiotnik od depend: dependent."
+ },
+ {
+  "id": "q-en-rslow-383",
+  "type": "write",
+  "level": 2,
+  "q": "The ___ ended in a draw. (COMPETE)",
+  "answers": [
+   "competition"
+  ],
+  "explain": "Rzeczownik od compete: competition."
+ },
+ {
+  "id": "q-en-rslow-384",
+  "type": "write",
+  "level": 2,
+  "q": "They live in a very ___ part of the city. (WEALTH)",
+  "answers": [
+   "wealthy"
+  ],
+  "explain": "Przymiotnik od wealth: wealthy."
+ },
+ {
+  "id": "q-en-rslow-385",
+  "type": "write",
+  "level": 2,
+  "q": "It was ___ cold last night. (EXTREME)",
+  "answers": [
+   "extremely"
+  ],
+  "explain": "Przysłówek od extreme: extremely."
+ },
+ {
+  "id": "q-en-rslow-386",
+  "type": "write",
+  "level": 3,
+  "q": "She is very ___ about animals. (PASSION)",
+  "answers": [
+   "passionate"
+  ],
+  "explain": "Przymiotnik od passion: passionate."
+ },
+ {
+  "id": "q-en-rslow-387",
+  "type": "write",
+  "level": 2,
+  "q": "Many ___ were waiting outside the stadium. (SUPPORT)",
+  "answers": [
+   "supporters"
+  ],
+  "explain": "Rzeczownik oznaczający osoby: supporters."
+ },
+ {
+  "id": "q-en-rslow-388",
+  "type": "write",
+  "level": 1,
+  "q": "His ___ story made everybody laugh. (FUN)",
+  "answers": [
+   "funny"
+  ],
+  "explain": "Przymiotnik od fun: funny."
+ },
+ {
+  "id": "q-en-rslow-389",
+  "type": "choice",
+  "level": 2,
+  "q": "He (zaprosił mnie na) dinner.",
+  "options": [
+   "called me to",
+   "invited me to",
+   "invited me on",
+   "asked me at"
+  ],
+  "answer": 1,
+  "explain": "Invite someone to dinner."
+ },
+ {
+  "id": "q-en-rslow-390",
+  "type": "choice",
+  "level": 2,
+  "q": "I (wybieram się na) a walk.",
+  "options": [
+   "am going to for",
+   "am going at",
+   "am going for",
+   "go to"
+  ],
+  "answer": 2,
+  "explain": "Go for a walk – iść na spacer."
+ },
+ {
+  "id": "q-en-rslow-391",
+  "type": "choice",
+  "level": 3,
+  "q": "He (odziedziczył) a lot of money.",
+  "options": [
+   "succeeded",
+   "inherited",
+   "got over",
+   "heired"
+  ],
+  "answer": 1,
+  "explain": "Inherit – odziedziczyć."
+ },
+ {
+  "id": "q-en-rslow-392",
+  "type": "choice",
+  "level": 2,
+  "q": "(Zgodnie z) the weather forecast, it will rain.",
+  "options": [
+   "According to",
+   "According with",
+   "Following to",
+   "By"
+  ],
+  "answer": 0,
+  "explain": "According to – zgodnie z."
+ },
+ {
+  "id": "q-en-rslow-393",
+  "type": "choice",
+  "level": 2,
+  "q": "The bag (należy do) my sister.",
+  "options": [
+   "is belong to",
+   "belongs to",
+   "belongs for",
+   "is belonging to"
+  ],
+  "answer": 1,
+  "explain": "Belong to – należeć do (bez czasu ciągłego)."
+ },
+ {
+  "id": "q-en-rslow-394",
+  "type": "choice",
+  "level": 2,
+  "q": "He (przeszedł na emeryturę) at sixty.",
+  "options": [
+   "resigned",
+   "gave out",
+   "left out",
+   "retired"
+  ],
+  "answer": 3,
+  "explain": "Retire – przejść na emeryturę."
+ },
+ {
+  "id": "q-en-rslow-395",
+  "type": "choice",
+  "level": 2,
+  "q": "She (wzięła udział w) the competition.",
+  "options": [
+   "took a part to",
+   "took part in",
+   "took part at",
+   "took place in"
+  ],
+  "answer": 1,
+  "explain": "Take part in – brać udział w."
+ },
+ {
+  "id": "q-en-rslow-396",
+  "type": "choice",
+  "level": 2,
+  "q": "They (stoją w korku).",
+  "options": [
+   "are standing in traffic",
+   "are stuck in traffic",
+   "are stuck on traffic",
+   "stand in traffic jam"
+  ],
+  "answer": 1,
+  "explain": "Be stuck in traffic – stać w korku."
+ },
+ {
+  "id": "q-en-rslow-397",
+  "type": "choice",
+  "level": 2,
+  "q": "It (zajęło mi) two hours to get there.",
+  "options": [
+   "took me",
+   "took to me",
+   "needed me",
+   "lasted me"
+  ],
+  "answer": 0,
+  "explain": "It takes someone + czas – zajmuje komuś."
+ },
+ {
+  "id": "q-en-rslow-398",
+  "type": "choice",
+  "level": 2,
+  "q": "Nobody (zwrócił uwagi na) the sign.",
+  "options": [
+   "paid attention at",
+   "paid attention to",
+   "kept attention to",
+   "took attention of"
+  ],
+  "answer": 1,
+  "explain": "Pay attention to – zwracać uwagę na."
+ },
+ {
+  "id": "q-en-rslow-399",
+  "type": "choice",
+  "level": 3,
+  "q": "He (poradził sobie z) the problem.",
+  "options": [
+   "dealt about",
+   "dealt with",
+   "coped of",
+   "managed of"
+  ],
+  "answer": 1,
+  "explain": "Deal with – radzić sobie z."
+ },
+ {
+  "id": "q-en-rslow-400",
+  "type": "choice",
+  "level": 3,
+  "q": "I (spotkałem przypadkiem) Jack in the street.",
+  "options": [
+   "ran at",
+   "ran in",
+   "ran into",
+   "ran over to"
+  ],
+  "answer": 2,
+  "explain": "Run into – spotkać przypadkiem."
+ },
+ {
+  "id": "q-en-rslow-401",
+  "type": "choice",
+  "level": 1,
+  "q": "She (ma dwadzieścia lat).",
+  "options": [
+   "has twenty",
+   "is twenty",
+   "has twenty years",
+   "is twenty years"
+  ],
+  "answer": 1,
+  "explain": "Wiek podajemy z be: is twenty."
+ },
+ {
+  "id": "q-en-rslow-402",
+  "type": "choice",
+  "level": 3,
+  "q": "(Jeśli chodzi o) money, I have none.",
+  "options": [
+   "In case",
+   "As for",
+   "As of",
+   "By"
+  ],
+  "answer": 1,
+  "explain": "As for – jeśli chodzi o."
+ },
+ {
+  "id": "q-en-rslow-403",
+  "type": "choice",
+  "level": 2,
+  "q": "The firm (zwolniła) twenty workers.",
+  "options": [
+   "fired",
+   "shot at",
+   "fired off",
+   "dropped out"
+  ],
+  "answer": 0,
+  "explain": "Fire – zwolnić z pracy."
  }
 ]

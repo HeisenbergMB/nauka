@@ -1276,5 +1276,512 @@
   ],
   "answer": 2,
   "explain": "Cheese rolling – gonitwa za toczącym się serem."
+ },
+ {
+  "id": "q-en-rkult-097",
+  "type": "choice",
+  "level": 2,
+  "q": "The Loch Ness Monster is said to live in a lake in ...",
+  "options": [
+   "Scotland",
+   "Ireland",
+   "Wales",
+   "England"
+  ],
+  "answer": 0,
+  "explain": "Potwór z Loch Ness ma mieszkać w jeziorze w Szkocji."
+ },
+ {
+  "id": "q-en-rkult-098",
+  "type": "choice",
+  "level": 3,
+  "q": "Big Ben is the nickname of the great ... in the clock tower of the Palace of Westminster.",
+  "options": [
+   "bell",
+   "clock face",
+   "statue",
+   "tower"
+  ],
+  "answer": 0,
+  "explain": "Big Ben to potoczna nazwa wielkiego dzwonu."
+ },
+ {
+  "id": "q-en-rkult-099",
+  "type": "choice",
+  "level": 2,
+  "q": "The nickname of New York City is the ...",
+  "options": [
+   "Big Apple",
+   "Golden Gate",
+   "Windy City",
+   "Sunshine City"
+  ],
+  "answer": 0,
+  "explain": "Nowy Jork nazywany jest Big Apple."
+ },
+ {
+  "id": "q-en-rkult-100",
+  "type": "choice",
+  "level": 2,
+  "q": "The Statue of Liberty was a gift to the USA from ...",
+  "options": [
+   "Spain",
+   "Britain",
+   "France",
+   "Canada"
+  ],
+  "answer": 2,
+  "explain": "Statuę Wolności podarowała USA Francja."
+ },
+ {
+  "id": "q-en-rkult-101",
+  "type": "choice",
+  "level": 3,
+  "q": "Mount Rushmore shows the faces of ... American presidents.",
+  "options": [
+   "two",
+   "four",
+   "six",
+   "eight"
+  ],
+  "answer": 1,
+  "explain": "Na Mount Rushmore wyrzeźbiono twarze czterech prezydentów."
+ },
+ {
+  "id": "q-en-rkult-102",
+  "type": "choice",
+  "level": 1,
+  "q": "Cardiff is the capital of ...",
+  "options": [
+   "Wales",
+   "Scotland",
+   "England",
+   "Northern Ireland"
+  ],
+  "answer": 0,
+  "explain": "Cardiff jest stolicą Walii."
+ },
+ {
+  "id": "q-en-rkult-103",
+  "type": "choice",
+  "level": 2,
+  "q": "Stratford-upon-Avon is famous as the birthplace of ...",
+  "options": [
+   "Charles Dickens",
+   "William Shakespeare",
+   "Jane Austen",
+   "Isaac Newton"
+  ],
+  "answer": 1,
+  "explain": "Stratford-upon-Avon to miasto rodzinne Williama Szekspira."
+ },
+ {
+  "id": "q-en-rkult-104",
+  "type": "choice",
+  "level": 2,
+  "q": "The Beatles came from the English city of ...",
+  "options": [
+   "Manchester",
+   "Liverpool",
+   "Birmingham",
+   "Bristol"
+  ],
+  "answer": 1,
+  "explain": "The Beatles pochodzili z Liverpoolu."
+ },
+ {
+  "id": "q-en-rkult-105",
+  "type": "choice",
+  "level": 2,
+  "q": "The largest city in the USA by population is ...",
+  "options": [
+   "Chicago",
+   "New York",
+   "Houston",
+   "Los Angeles"
+  ],
+  "answer": 1,
+  "explain": "Najludniejszym miastem USA jest Nowy Jork."
+ },
+ {
+  "id": "q-en-rkult-106",
+  "type": "write",
+  "level": 2,
+  "q": "E___________ D___________ – the day in November when Americans vote for their president",
+  "answers": [
+   "Election Day"
+  ],
+  "explain": "Election Day – dzień wyborów w USA."
+ },
+ {
+  "id": "q-en-rkult-107",
+  "type": "write",
+  "level": 2,
+  "q": "L___________ – the forty days before Easter",
+  "answers": [
+   "Lent"
+  ],
+  "explain": "Lent – Wielki Post."
+ },
+ {
+  "id": "q-en-rkult-108",
+  "type": "write",
+  "level": 3,
+  "q": "M___________ T___________ – the Thursday before Easter",
+  "answers": [
+   "Maundy Thursday"
+  ],
+  "explain": "Maundy Thursday – Wielki Czwartek."
+ },
+ {
+  "id": "q-en-rkult-109",
+  "type": "write",
+  "level": 3,
+  "q": "A___________ D___________ – 11 November, the day that marks the end of the First World War",
+  "answers": [
+   "Armistice Day"
+  ],
+  "explain": "Armistice Day – Dzień Rozejmu."
+ },
+ {
+  "id": "q-en-rkult-110",
+  "type": "write",
+  "level": 2,
+  "q": "B___________ N___________ – 25 January, a Scottish celebration of a famous poet",
+  "answers": [
+   "Burns Night"
+  ],
+  "explain": "Burns Night – wieczór poświęcony Robertowi Burnsowi."
+ },
+ {
+  "id": "q-en-rkult-111",
+  "type": "write",
+  "level": 3,
+  "q": "C___________ M___________ – the Monday after Thanksgiving, a big day for online shopping",
+  "answers": [
+   "Cyber Monday"
+  ],
+  "explain": "Cyber Monday – poniedziałek zakupów internetowych."
+ },
+ {
+  "id": "q-en-rkult-112",
+  "type": "choice",
+  "level": 2,
+  "q": "The London Underground is popularly known as the ...",
+  "options": [
+   "Tube",
+   "Train",
+   "Metro",
+   "Subway"
+  ],
+  "answer": 0,
+  "explain": "Londyńskie metro nazywa się potocznie the Tube."
+ },
+ {
+  "id": "q-en-rkult-113",
+  "type": "choice",
+  "level": 2,
+  "q": "The Golden Gate Bridge is in ...",
+  "options": [
+   "Miami",
+   "San Francisco",
+   "Chicago",
+   "Boston"
+  ],
+  "answer": 1,
+  "explain": "Most Golden Gate to symbol San Francisco."
+ },
+ {
+  "id": "q-en-rkult-114",
+  "type": "choice",
+  "level": 2,
+  "q": "The Hollywood Walk of Fame is a pavement with stars honouring ...",
+  "options": [
+   "famous entertainers",
+   "American presidents",
+   "famous scientists",
+   "British kings"
+  ],
+  "answer": 0,
+  "explain": "Aleja Gwiazd w Hollywood upamiętnia znane osoby ze świata rozrywki."
+ },
+ {
+  "id": "q-en-rkult-115",
+  "type": "choice",
+  "level": 1,
+  "q": "The official residence of the President of the USA is the ...",
+  "options": [
+   "Capitol",
+   "Empire State Building",
+   "White House",
+   "Pentagon"
+  ],
+  "answer": 2,
+  "explain": "Prezydent USA mieszka w Białym Domu w Waszyngtonie."
+ },
+ {
+  "id": "q-en-rkult-116",
+  "type": "choice",
+  "level": 3,
+  "q": "Belfast is the capital of ...",
+  "options": [
+   "the Republic of Ireland",
+   "Northern Ireland",
+   "Wales",
+   "Scotland"
+  ],
+  "answer": 1,
+  "explain": "Belfast jest stolicą Irlandii Północnej."
+ },
+ {
+  "id": "q-en-rkult-117",
+  "type": "choice",
+  "level": 3,
+  "q": "Harvard and Yale belong to a group of famous American universities called the ... League.",
+  "options": [
+   "Maple",
+   "Rose",
+   "Oak",
+   "Ivy"
+  ],
+  "answer": 3,
+  "explain": "Ivy League to grupa elitarnych uniwersytetów na wschodzie USA."
+ },
+ {
+  "id": "q-en-rkult-118",
+  "type": "choice",
+  "level": 1,
+  "q": "The Oscars are awards for ...",
+  "options": [
+   "music",
+   "films",
+   "sports",
+   "books"
+  ],
+  "answer": 1,
+  "explain": "Oscary to nagrody filmowe."
+ },
+ {
+  "id": "q-en-rkult-119",
+  "type": "choice",
+  "level": 2,
+  "q": "In the USA, temperature is usually measured in degrees ...",
+  "options": [
+   "Newton",
+   "Fahrenheit",
+   "Kelvin",
+   "Celsius"
+  ],
+  "answer": 1,
+  "explain": "W USA stosuje się skalę Fahrenheita."
+ },
+ {
+  "id": "q-en-rkult-120",
+  "type": "choice",
+  "level": 2,
+  "q": "The British Parliament consists of the House of Commons and the House of ...",
+  "options": [
+   "Lords",
+   "Ministers",
+   "Judges",
+   "Kings"
+  ],
+  "answer": 0,
+  "explain": "Parlament Wielkiej Brytanii tworzą Izba Gmin i Izba Lordów."
+ },
+ {
+  "id": "q-en-rkult-121",
+  "type": "choice",
+  "level": 3,
+  "q": "The Giant's Causeway, a famous group of stone columns, is in ...",
+  "options": [
+   "Scotland",
+   "Wales",
+   "Northern Ireland",
+   "Cornwall"
+  ],
+  "answer": 2,
+  "explain": "Grobla Olbrzyma leży w Irlandii Północnej."
+ },
+ {
+  "id": "q-en-rkult-122",
+  "type": "write",
+  "level": 1,
+  "q": "C___________ D___________ – 25 December, when families give presents and eat a special dinner",
+  "answers": [
+   "Christmas Day"
+  ],
+  "explain": "Christmas Day – Boże Narodzenie."
+ },
+ {
+  "id": "q-en-rkult-123",
+  "type": "write",
+  "level": 1,
+  "q": "N___________ Y___________'s D___________ – 1 January, the first day of the year",
+  "answers": [
+   "New Year's Day",
+   "New Years Day"
+  ],
+  "explain": "New Year's Day – Nowy Rok."
+ },
+ {
+  "id": "q-en-rkult-124",
+  "type": "write",
+  "level": 3,
+  "q": "M___________ G___________ – a famous carnival in New Orleans, held before Lent",
+  "answers": [
+   "Mardi Gras"
+  ],
+  "explain": "Mardi Gras – karnawał w Nowym Orleanie."
+ },
+ {
+  "id": "q-en-rkult-125",
+  "type": "write",
+  "level": 2,
+  "q": "M___________ D___________ – the last Monday in May in the USA, honouring soldiers who died in war",
+  "answers": [
+   "Memorial Day"
+  ],
+  "explain": "Memorial Day – Dzień Pamięci."
+ },
+ {
+  "id": "q-en-rkult-126",
+  "type": "choice",
+  "level": 2,
+  "q": "The British Prime Minister lives and works at number ... Downing Street.",
+  "options": [
+   "7",
+   "1",
+   "12",
+   "10"
+  ],
+  "answer": 3,
+  "explain": "Rezydencja premiera Wielkiej Brytanii to Downing Street 10."
+ },
+ {
+  "id": "q-en-rkult-127",
+  "type": "choice",
+  "level": 3,
+  "q": "The soldiers who guard Buckingham Palace wear tall furry hats called ...",
+  "options": [
+   "top hats",
+   "berets",
+   "bearskins",
+   "helmets"
+  ],
+  "answer": 2,
+  "explain": "Wysokie futrzane czapki gwardzistów to bearskins."
+ },
+ {
+  "id": "q-en-rkult-128",
+  "type": "choice",
+  "level": 2,
+  "q": "A traditional full English breakfast usually includes bacon, eggs, sausages and baked ...",
+  "options": [
+   "beans",
+   "potatoes",
+   "cheese",
+   "fish"
+  ],
+  "answer": 0,
+  "explain": "Do pełnego angielskiego śniadania należą też pieczone fasolki."
+ },
+ {
+  "id": "q-en-rkult-129",
+  "type": "choice",
+  "level": 2,
+  "q": "The FA Cup is a famous British ... competition.",
+  "options": [
+   "cricket",
+   "rugby",
+   "football",
+   "tennis"
+  ],
+  "answer": 2,
+  "explain": "FA Cup to puchar Anglii w piłce nożnej."
+ },
+ {
+  "id": "q-en-rkult-130",
+  "type": "choice",
+  "level": 2,
+  "q": "In literature, the detective Sherlock Holmes lived at 221B ... Street.",
+  "options": [
+   "Regent",
+   "Fleet",
+   "Baker",
+   "Oxford"
+  ],
+  "answer": 2,
+  "explain": "Sherlock Holmes mieszkał przy Baker Street 221B."
+ },
+ {
+  "id": "q-en-rkult-131",
+  "type": "choice",
+  "level": 1,
+  "q": "In the UK, vehicles drive on the ... side of the road.",
+  "options": [
+   "left",
+   "middle",
+   "right",
+   "wrong"
+  ],
+  "answer": 0,
+  "explain": "W Wielkiej Brytanii obowiązuje ruch lewostronny."
+ },
+ {
+  "id": "q-en-rkult-132",
+  "type": "choice",
+  "level": 2,
+  "q": "The US Congress consists of the Senate and the House of ...",
+  "options": [
+   "Ministers",
+   "Lords",
+   "Representatives",
+   "Commons"
+  ],
+  "answer": 2,
+  "explain": "Kongres USA tworzą Senat i Izba Reprezentantów."
+ },
+ {
+  "id": "q-en-rkult-133",
+  "type": "choice",
+  "level": 2,
+  "q": "In Britain, the emergency number is ...",
+  "options": [
+   "100",
+   "999",
+   "911",
+   "112 only"
+  ],
+  "answer": 1,
+  "explain": "Numer alarmowy w Wielkiej Brytanii to 999."
+ },
+ {
+  "id": "q-en-rkult-134",
+  "type": "choice",
+  "level": 2,
+  "q": "The largest of the four countries of the United Kingdom is ...",
+  "options": [
+   "Northern Ireland",
+   "England",
+   "Wales",
+   "Scotland"
+  ],
+  "answer": 1,
+  "explain": "Anglia jest największym krajem Wielkiej Brytanii."
+ },
+ {
+  "id": "q-en-rkult-135",
+  "type": "choice",
+  "level": 2,
+  "q": "The capital of Canada is ...",
+  "options": [
+   "Montreal",
+   "Ottawa",
+   "Vancouver",
+   "Toronto"
+  ],
+  "answer": 1,
+  "explain": "Stolicą Kanady jest Ottawa."
  }
 ]
