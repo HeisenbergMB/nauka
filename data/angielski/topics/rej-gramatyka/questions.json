@@ -4281,7 +4281,10 @@
   "maxWords": 5,
   "answers": [
    "provided you are",
-   "provided that you are"
+   "provided that you are",
+   "provided you promise to be",
+   "provided you're",
+   "provided that you're"
   ],
   "explain": "Provided (that) = pod warunkiem, że."
  },
@@ -4296,7 +4299,9 @@
    "if we had enjoyed",
    "whether we had enjoyed",
    "if we enjoyed",
-   "whether we enjoyed"
+   "whether we enjoyed",
+   "if we'd enjoyed",
+   "whether we'd enjoyed"
   ],
   "explain": "Pytanie ogólne w mowie zależnej: if/whether + Past Perfect lub Past Simple."
  },
@@ -4324,7 +4329,8 @@
    "felt",
    "seemed",
    "looked",
-   "got"
+   "got",
+   "became"
   ],
   "explain": "Czasownik łączący przed przymiotnikiem: he was / felt nervous."
  },
@@ -4422,7 +4428,8 @@
   "gap": 10,
   "answers": [
    "would",
-   "could"
+   "could",
+   "might"
   ],
   "explain": "III okres warunkowy: I would have started earlier."
  },
@@ -4462,7 +4469,9 @@
   "gap": 13,
   "answers": [
    "will",
-   "would"
+   "would",
+   "may",
+   "might"
   ],
   "explain": "Will have to – będzie musiał."
  },
@@ -4559,7 +4568,10 @@
   "keyword": "few",
   "maxWords": 5,
   "answers": [
-   "few people"
+   "few people",
+   "few",
+   "few fans",
+   "few spectators"
   ],
   "explain": "Few + rzeczownik policzalny."
  },
@@ -4597,7 +4609,8 @@
   "maxWords": 5,
   "answers": [
    "the match off",
-   "off the match"
+   "off the match",
+   "it off"
   ],
   "explain": "Call off – odwołać."
  },
@@ -4610,7 +4623,8 @@
   "maxWords": 5,
   "answers": [
    "mind if I open",
-   "mind my opening"
+   "mind my opening",
+   "mind if I opened"
   ],
   "explain": "Would you mind if I + Present Simple."
  },
@@ -4880,10 +4894,8 @@
   "group": "g-en-rgram-10",
   "gap": 1,
   "answers": [
-   "near",
-   "by",
-   "at",
-   "beside"
+   "next",
+   "close"
   ],
   "explain": "Przyimek miejsca: near / by the bus stop."
  },
@@ -4920,7 +4932,9 @@
   "group": "g-en-rgram-10",
   "gap": 4,
   "answers": [
-   "would"
+   "would",
+   "could",
+   "might"
   ],
   "explain": "I okres warunkowy w przeszłości: nobody would ever know."
  },
@@ -5055,8 +5069,7 @@
   "group": "g-en-rgram-10",
   "gap": 15,
   "answers": [
-   "both",
-   "all"
+   "both"
   ],
   "explain": "Both people – obie osoby."
  },
@@ -5117,7 +5130,10 @@
   "keyword": "be",
   "maxWords": 5,
   "answers": [
-   "will be finished"
+   "will be finished",
+   "is going to be finished",
+   "will be built",
+   "will be completed"
   ],
   "explain": "Strona bierna Future Simple: will be finished."
  },
@@ -5141,7 +5157,8 @@
   "keyword": "ages",
   "maxWords": 5,
   "answers": [
-   "for ages"
+   "for ages",
+   "in ages"
   ],
   "explain": "For ages – od wieków."
  },
@@ -5186,7 +5203,7 @@
   "id": "q-en-rgram-398",
   "type": "write",
   "level": 3,
-  "q": "He said it was my fault. (BLAMED)\nHe ___ the accident.",
+  "q": "He said the accident was my fault. (BLAMED)\nHe ___ the accident.",
   "keyword": "blamed",
   "maxWords": 5,
   "answers": [
@@ -5240,7 +5257,10 @@
   "keyword": "surprise",
   "maxWords": 5,
   "answers": [
-   "a surprise"
+   "a surprise",
+   "quite a surprise",
+   "a big surprise",
+   "a great surprise"
   ],
   "explain": "Come as a surprise – być niespodzianką."
  },

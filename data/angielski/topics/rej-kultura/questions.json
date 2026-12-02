@@ -1751,7 +1751,7 @@
    "100",
    "999",
    "911",
-   "112 only"
+   "118"
   ],
   "answer": 1,
   "explain": "Numer alarmowy w Wielkiej Brytanii to 999."
@@ -1774,14 +1774,14 @@
   "id": "q-en-rkult-135",
   "type": "choice",
   "level": 2,
-  "q": "The capital of Canada is ...",
+  "q": "The capital city of the USA is ...",
   "options": [
-   "Montreal",
-   "Ottawa",
-   "Vancouver",
-   "Toronto"
+   "New York",
+   "Washington, D.C.",
+   "Boston",
+   "Philadelphia"
   ],
   "answer": 1,
-  "explain": "Stolicą Kanady jest Ottawa."
+  "explain": "Stolicą USA jest Waszyngton (District of Columbia)."
  }
 ]

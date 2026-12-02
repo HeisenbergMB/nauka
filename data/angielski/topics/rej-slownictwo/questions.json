@@ -3675,7 +3675,7 @@
   "id": "q-en-rslow-302",
   "type": "write",
   "level": 2,
-  "q": "The ___ in the restaurant was very friendly. (SERVE)",
+  "q": "The ___ in the restaurant was slow, so we waited an hour for our food. (SERVE)",
   "answers": [
    "service"
   ],
@@ -3811,7 +3811,7 @@
   "id": "q-en-rslow-314",
   "type": "choice",
   "level": 2,
-  "q": "We ++recently++ moved house.",
+  "q": "We have ++recently++ moved house.",
   "options": [
    "never",
    "often",
@@ -3953,7 +3953,7 @@
   "level": 2,
   "q": "Let's (wymienić się) phone numbers.",
   "options": [
-   "trade",
+   "replace",
    "switch",
    "exchange",
    "change"
@@ -4275,11 +4275,12 @@
   "id": "q-en-rslow-352",
   "type": "write",
   "level": 3,
-  "q": "The ___ were angry about the delay. (PASS)",
+  "q": "The ___ were angry about the delay of the train. (TRAVEL)",
   "answers": [
-   "passengers"
+   "travellers",
+   "travelers"
   ],
-  "explain": "Rzeczownik oznaczający osoby: passengers."
+  "explain": "Rzeczownik oznaczający osoby od travel: travellers."
  },
  {
   "id": "q-en-rslow-353",
@@ -4347,7 +4348,7 @@
   "id": "q-en-rslow-358",
   "type": "choice",
   "level": 2,
-  "q": "She (zwróciła mi) the book yesterday.",
+  "q": "She (oddała) the book to me yesterday.",
   "options": [
    "gave out",
    "gave in",
@@ -4389,7 +4390,7 @@
   "id": "q-en-rslow-361",
   "type": "choice",
   "level": 2,
-  "q": "(Wydaje mi się), that it's going to rain.",
+  "q": "(Wygląda na to, że) it is going to rain.",
   "options": [
    "It looks like to",
    "It seems",
@@ -4397,7 +4398,7 @@
    "I think to"
   ],
   "answer": 1,
-  "explain": "It seems that – wydaje się, że."
+  "explain": "It seems (that) – wydaje się, że."
  },
  {
   "id": "q-en-rslow-362",
