@@ -1847,15 +1847,15 @@
   "id": "q-en-rczyt-145",
   "type": "choice",
   "level": 1,
-  "q": "The pupils counted the bags they found on the beach during one weekend.",
+  "q": "The pupils collected the bags over several weeks.",
   "group": "g-en-rczyt-20",
   "fixed": true,
   "options": [
    "TRUE",
    "FALSE"
   ],
-  "answer": 0,
-  "explain": "Uczniowie liczyli torby przez jeden weekend."
+  "answer": 1,
+  "explain": "Uczniowie liczyli torby podczas jednego weekendu, a nie przez kilka tygodni."
  },
  {
   "id": "q-en-rczyt-146",
@@ -1903,7 +1903,7 @@
   "id": "q-en-rczyt-149",
   "type": "choice",
   "level": 2,
-  "q": "A local factory employs six people to make cloth bags.",
+  "q": "A local factory created jobs for six people.",
   "group": "g-en-rczyt-20",
   "fixed": true,
   "options": [

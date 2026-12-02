@@ -5426,7 +5426,9 @@
   "gap": 2,
   "answers": [
    "skated",
-   "stood"
+   "stood",
+   "been",
+   "gone"
   ],
   "explain": "Past Perfect: had never + III forma (skated / stood)."
  },
@@ -5638,7 +5640,10 @@
   "maxWords": 5,
   "answers": [
    "have been learning German for",
-   "have learned German for"
+   "have learned German for",
+   "have learnt German for",
+   "have been studying German for",
+   "have studied German for"
   ],
   "explain": "Present Perfect (Continuous) + for: czynność trwa do teraz."
  },
@@ -5650,7 +5655,8 @@
   "keyword": "where",
   "maxWords": 5,
   "answers": [
-   "where I lived"
+   "where I lived",
+   "where I live"
   ],
   "explain": "Mowa zależna: szyk twierdzący i cofnięcie czasu (lived)."
  },
@@ -5717,7 +5723,8 @@
   "keyword": "better",
   "maxWords": 5,
   "answers": [
-   "is better than"
+   "is better than",
+   "plays better than"
   ],
   "explain": "No other … is better than – najwyższy stopień opisany porównaniem."
  },
@@ -5750,12 +5757,12 @@
   "id": "q-en-rgram-439",
   "type": "write",
   "level": 2,
-  "q": "Anna moved to Gdańsk in 2019 and she still lives there. (SINCE)\nAnna ___ 2019.",
+  "q": "Anna moved here in 2019 and she still lives here. (SINCE)\nAnna ___ 2019.",
   "keyword": "since",
   "maxWords": 5,
   "answers": [
-   "has lived in Gdańsk since",
-   "has lived there since"
+   "has lived here since",
+   "has been living here since"
   ],
   "explain": "Since + punkt w czasie: Present Perfect (Continuous)."
  },
@@ -5776,7 +5783,7 @@
   "id": "q-en-rgram-441",
   "type": "write",
   "level": 1,
-  "q": "Walking in the rain is not my favourite activity. (LIKE)\nI ___ in the rain.",
+  "q": "I don't enjoy walking in the rain. (LIKE)\nI ___ in the rain.",
   "keyword": "like",
   "maxWords": 5,
   "answers": [

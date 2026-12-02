@@ -1790,12 +1790,12 @@
   "level": 1,
   "q": "Which famous New York monument was a present from France?",
   "options": [
+   "The Empire State Building",
+   "The Brooklyn Bridge",
    "The Statue of Liberty",
-   "Mount Rushmore",
-   "The Golden Gate Bridge",
-   "The Lincoln Memorial"
+   "The Chrysler Building"
   ],
-  "answer": 0,
+  "answer": 2,
   "explain": "Statua Wolności była darem Francji dla USA."
  },
  {
@@ -1816,15 +1816,15 @@
   "id": "q-en-rkult-138",
   "type": "choice",
   "level": 1,
-  "q": "In Britain, cars drive on the ... side of the road.",
+  "q": "St David's Day, the national day of Wales, is celebrated on 1 ...",
   "options": [
-   "opposite",
-   "middle",
-   "left",
-   "right"
+   "May",
+   "March",
+   "July",
+   "November"
   ],
-  "answer": 2,
-  "explain": "W Wielkiej Brytanii obowiązuje ruch lewostronny."
+  "answer": 1,
+  "explain": "Dzień św. Dawida, święto narodowe Walii, przypada 1 marca."
  },
  {
   "id": "q-en-rkult-139",
@@ -1872,15 +1872,15 @@
   "id": "q-en-rkult-142",
   "type": "choice",
   "level": 1,
-  "q": "The British Museum is in ...",
+  "q": "St Andrew's Day, the national day of Scotland, is celebrated on 30 ...",
   "options": [
-   "Cambridge",
-   "Manchester",
-   "Oxford",
-   "London"
+   "March",
+   "July",
+   "January",
+   "November"
   ],
   "answer": 3,
-  "explain": "Muzeum Brytyjskie znajduje się w Londynie."
+  "explain": "Dzień św. Andrzeja, święto narodowe Szkocji, przypada 30 listopada."
  },
  {
   "id": "q-en-rkult-143",
@@ -1914,14 +1914,14 @@
   "id": "q-en-rkult-145",
   "type": "choice",
   "level": 2,
-  "q": "New York is often called ...",
+  "q": "The US Congress meets in the ...",
   "options": [
-   "the Golden Gate",
-   "the Big Apple",
-   "the Windy City",
-   "the Sunshine State"
+   "Pentagon",
+   "White House",
+   "Capitol",
+   "Supreme Court"
   ],
-  "answer": 1,
-  "explain": "Nowy Jork nazywa się „Big Apple”."
+  "answer": 2,
+  "explain": "Kongres USA zbiera się w Kapitolu w Waszyngtonie."
  }
 ]

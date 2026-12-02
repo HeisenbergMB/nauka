@@ -5184,13 +5184,13 @@
   "level": 2,
   "q": "She was ++furious++ when she saw the broken window.",
   "options": [
-   "extremely angry",
-   "quite pleased",
-   "rather tired",
-   "slightly worried"
+   "delighted",
+   "exhausted",
+   "enraged",
+   "anxious"
   ],
-  "answer": 0,
-  "explain": "Furious = extremely angry (wściekła)."
+  "answer": 2,
+  "explain": "Furious = enraged (wściekły)."
  },
  {
   "id": "q-en-rslow-430",
