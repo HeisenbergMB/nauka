@@ -5,7 +5,7 @@
 import * as store from './store.js';
 import { DATA } from './data.js';
 
-const committedSheets = () => new Set(store.get().exams.filter((e) => e.subject === DATA.subject.id && typeof e.scope === 'string' && e.scope.startsWith('sheet:')).map((e) => e.scope.slice('sheet:'.length)));
+export const committedSheets = () => new Set(store.get().exams.filter((e) => e.subject === DATA.subject.id && typeof e.scope === 'string' && e.scope.startsWith('sheet:')).map((e) => e.scope.slice('sheet:'.length)));
 
 /** Id pytań z arkuszy, których wynik nie został jeszcze zatwierdzony. */
 export function sealedIds() {

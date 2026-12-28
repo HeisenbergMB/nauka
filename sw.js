@@ -1,7 +1,7 @@
 // Service worker: pełna praca offline. Przy zmianie plików podnieś VERSION –
 // stary cache zostanie usunięty przy aktywacji.
 // VERSION i ASSETS są GENEROWANE (npm run build) – wersję zmieniaj w package.json (npm run bump).
-const VERSION = '1.14.65';
+const VERSION = '1.14.69';
 const CACHE = `chemia8-${VERSION}`;
 
 const ASSETS = [
@@ -28,12 +28,14 @@ const ASSETS = [
   'js/lab.js',
   'js/leitner.js',
   'js/match.js',
+  'js/plan.js',
   'js/practice.js',
   'js/qtypes.js',
   'js/quiz.js',
   'js/router.js',
   'js/screens/exam.js',
   'js/screens/home.js',
+  'js/screens/plan.js',
   'js/screens/review.js',
   'js/screens/sheets.js',
   'js/screens/topic.js',
@@ -45,7 +47,9 @@ const ASSETS = [
   'js/ui.js',
   'js/valence.js',
   'js/version.js',
+  'js/weak.js',
   'data/angielski/curriculum.json',
+  'data/angielski/requirements.json',
   'data/angielski/sheets.json',
   'data/angielski/topics/czytanie/questions.json',
   'data/angielski/topics/czytanie/theory.json',

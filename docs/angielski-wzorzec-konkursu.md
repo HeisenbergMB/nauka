@@ -63,7 +63,7 @@ S = szkolny, R = rejonowy, W = wojewódzki.
 - **Czego PDF nie wymaga:** tłumaczenie PL→EN (`translation-write`) to forma zadania z oficjalnych arkuszy, a nie wymaganie z PDF; w „przetwarzaniu wypowiedzi” PDF mówi tylko o przekazie EN→EN (key-word, parafrazy). Rozumienia ze słuchu w zakresie nie ma (aplikacja go nie ma).
 - **Wszystkie etapy:** w tekstach sprawdzających rozumienie tekstów pisanych mogą wystąpić środki gramatyczne i leksykalne spoza listy wymagań (uwaga na s. 8 PDF).
 - Numeracja kodów (W2e, S15, R6…) jest umowna: punktory w PDF nie są numerowane. PDF leży lokalnie w `external/` (poza repo, `.gitignore`).
-- Kody wymagań do oznaczania pytań polem `req`: `tools/requirements-angielski.json`; pokrycie: `npm run req`.
+- Kody wymagań do oznaczania pytań polem `req`: `data/angielski/requirements.json`; pokrycie: `npm run req`.
 - Literatura obowiązująca (do uzgodnienia, czy wzorujemy słownictwo na niej): Vince *Intermediate Language Practice* (szkolny), + *Language Practice for First*, McCarthy/O’Dell *English Vocabulary in Use Upper-Intermediate* (rejonowy), + *Language Practice for Advanced*, *Vocabulary in Use Advanced* (wojewódzki).
 
 ## Zasady oceniania z oficjalnego schematu

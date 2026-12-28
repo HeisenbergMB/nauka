@@ -84,5 +84,5 @@ test('domyślna data sprawdzianu z subjects.json: zapisana wygrywa, pusta wyłą
   assert.equal(effectiveExamDate('', subj), '', 'uczeń wyczyścił datę → bez odliczania');
   assert.equal(effectiveExamDate(undefined, { id: 'x' }), '');
   const { subjects } = loadSubjects();
-  assert.equal(subjects.find((s) => s.id === 'angielski').examDate, '2026-12-03', 'egzamin rejonowy 3.12.2026');
+  assert.equal(subjects.find((s) => s.id === 'angielski').examDate, '2027-02-16', 'egzamin wojewódzki 16.02.2027');
 });

@@ -1,6 +1,6 @@
 // Raport pokrycia kodów wymagań (pole `req` pytań) przez arkusze wojewódzkie `s-en-woj-*`.
 //   node tools/req-coverage.js [przedmiot] [--strict]   (albo: npm run req)
-// --strict: kod wyjścia 1, gdy któryś kod ze słownika tools/requirements-<przedmiot>.json nie jest pokryty.
+// --strict: kod wyjścia 1, gdy któryś kod ze słownika data/<przedmiot>/requirements.json nie jest pokryty.
 
 import { fileURLToPath } from 'node:url';
 import { loadData, loadRequirements } from './load-data.js';
@@ -29,7 +29,7 @@ export function coverageOf(dict, data, sheets, prefix = SHEET_PREFIX) {
 
 export function coverage(subjectId = 'angielski', prefix = SHEET_PREFIX) {
   const dict = loadRequirements(subjectId);
-  if (!dict) throw new Error(`brak słownika tools/requirements-${subjectId}.json`);
+  if (!dict) throw new Error(`brak słownika data/${subjectId}/requirements.json`);
   const { data, sheets, problems } = loadData(subjectId);
   if (problems.length || !data || !sheets) throw new Error(`błąd wczytywania danych: ${problems.join('; ')}`);
   return coverageOf(dict, data, sheets, prefix);

@@ -12,7 +12,7 @@ Działa offline, postęp w `localStorage`. Szczegóły formatu danych: `README.m
 - `npm run build` – regeneruje `js/version.js` oraz `VERSION`/`ASSETS` w `sw.js`.
 - `npm run bump` – podbija wersję patch w `package.json` i buduje. **Po każdej zmianie plików aplikacji** (`js/`, `css/`, `data/`, `index.html`) – także po refaktorze, inaczej stary cache offline zostaje na urządzeniu.
 - `npm run lock` – dopisuje nowe id pytań/fiszek do `data/ids.lock.json`.
-- `npm run req` – raport pokrycia wymagań z PDF (pole `req` w pytaniach, słownik `tools/requirements-angielski.json`; `--strict` w razie braków kończy błędem). Pokrycie pilnuje też `tests/requirements.test.js`.
+- `npm run req` – raport pokrycia wymagań z PDF (pole `req` w pytaniach, słownik `data/angielski/requirements.json`; `--strict` w razie braków kończy błędem). Pokrycie pilnuje też `tests/requirements.test.js`.
 - `npm run lint:content` – mechaniczna kontrola jakości treści (część `verify`): błędy w słowie kluczowym i wzorach liter, skrócenia w lukach, rozkład i długość odpowiedzi, ujawnianie kluczy arkuszy w kartach. `node tools/next-id.js <przedmiot> <dział>` podaje następne wolne id; `node tools/blind-sheet.js` wypisuje zadania bez kluczy do niezależnego sprawdzenia.
 - `npm run test:e2e` – mały test dymny w prawdziwym Chromium (framework `e2e`, bez modelu AI; `e2e.config.ts`, `e2e/*.e2e.ts`). Poza `verify` (pobiera przeglądarkę). Nie rozbudowujemy go – logikę pokrywają testy jsdom. Telemetrię wyłącz: `E2E_TELEMETRY_DISABLED=1 DO_NOT_TRACK=1`.
 - Serwer lokalnie: `python3 -m http.server 8000`.

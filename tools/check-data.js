@@ -100,6 +100,21 @@ subjectList.problems.forEach((p) => errors.push(p));
     if (!Array.isArray(sj.types) || !sj.types.length) err(`subject ${sj.id}`, 'types: lista dozwolonych typów pytań (z js/qtypes.js)');
     else for (const t of sj.types) if (!QTYPES[t]) err(`subject ${sj.id}`, `types: nieznany typ "${t}"`);
     if (typeof sj.idTag !== 'string') err(`subject ${sj.id}`, 'idTag: tekst ("" dla chemii, np. "en" dla angielskiego – id mają postać q-en-…)');
+    if (hasFeature(sj, 'plan')) {
+      // plan do egzaminu: stały, w danych (nie w localStorage); data egzaminu jest w examDate
+      const p = sj.plan;
+      const real = (s) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ''); if (!m) return false; const d = new Date(+m[1], +m[2] - 1, +m[3]); return d.getFullYear() === +m[1] && d.getMonth() === +m[2] - 1 && d.getDate() === +m[3]; };
+      const iso = { test: real };
+      if (!p || typeof p !== 'object') err(`subject ${sj.id}`, 'cecha plan wymaga obiektu plan: { start, minutesPerDay, sheetFormat }');
+      else {
+        if (!iso.test(p.start || '') ) err(`subject ${sj.id}`, 'plan.start: data RRRR-MM-DD');
+        if (!Number.isInteger(p.minutesPerDay) || p.minutesPerDay < 10 || p.minutesPerDay > 240) err(`subject ${sj.id}`, 'plan.minutesPerDay: liczba całkowita 10–240');
+        if (!iso.test(sj.examDate || '') ) err(`subject ${sj.id}`, 'plan wymaga examDate (RRRR-MM-DD)');
+        else if (iso.test(p.start || '') && p.start >= sj.examDate) err(`subject ${sj.id}`, 'plan.start musi być przed examDate');
+        if (!hasFeature(sj, 'sheets')) err(`subject ${sj.id}`, 'cecha plan wymaga cechy sheets');
+        if (!p.sheetFormat) err(`subject ${sj.id}`, 'plan.sheetFormat: id formatu arkuszy, z którego plan bierze arkusze');
+      }
+    }
     const dirExists = existsSync(join(root, 'data', sj.id));
     if (sj.status === 'active' && !dirExists) err(`subject ${sj.id}`, `brak katalogu data/${sj.id}`);
   }
@@ -200,8 +215,8 @@ function checkSubject(subject) {
   try {
     reqDict = loadRequirements(subject.id);
     const de = dictError(reqDict);
-    if (de) { err(`tools/requirements-${subject.id}.json`, de); reqOk = false; }
-  } catch (e) { err(`tools/requirements-${subject.id}.json`, `niepoprawny JSON (${e.message})`); reqOk = false; }
+    if (de) { err(`data/${subject.id}/requirements.json`, de); reqOk = false; }
+  } catch (e) { err(`data/${subject.id}/requirements.json`, `niepoprawny JSON (${e.message})`); reqOk = false; }
   for (const q of questions) {
     const w = `question ${q.id}`;
     uniqueId(q.id, w);
@@ -316,6 +331,14 @@ function checkSubject(subject) {
       validateSheets(loaded.sheets, { byId: new Map(questions.map((q) => [q.id, q])), groups: groupsById, uniqueId }, (where, msg) => err(where, msg));
     }
   } else if (loaded.sheets) err(`${subject.id}/sheets.json`, 'plik jest, ale przedmiot nie ma cechy „sheets”');
+
+  // ---------- plan do egzaminu (cecha „plan”) ----------
+  if (hasFeature(subject, 'plan') && subject.plan) {
+    const fmts = (loaded.sheets && loaded.sheets.formats) || [];
+    if (!fmts.some((f) => f.id === subject.plan.sheetFormat)) err(`subject ${subject.id}`, `plan.sheetFormat "${subject.plan.sheetFormat}" nie jest formatem z sheets.json`);
+    else if (!(loaded.sheets.sheets || []).some((s) => s.format === subject.plan.sheetFormat)) err(`subject ${subject.id}`, 'plan: brak arkuszy w formacie plan.sheetFormat');
+    if (!reqDict) err(`data/${subject.id}/requirements.json`, 'cecha plan wymaga słownika wymagań (ekran Słabe miejsca)');
+  }
 
   // ---------- losowanie sprawdzianu z modułu ----------
   if (theory) {

@@ -45,9 +45,9 @@ export function loadSubjects() {
   }
 }
 
-/** Słownik kodów wymagań przedmiotu (`tools/requirements-<przedmiot>.json`) albo null. Aplikacja go nie czyta. */
+/** Słownik kodów wymagań przedmiotu (`data/<przedmiot>/requirements.json`) albo null. Czyta go też aplikacja (cecha `plan`: słabe miejsca). */
 export function loadRequirements(subjectId) {
-  const p = join(root, 'tools', `requirements-${subjectId}.json`);
+  const p = join(root, 'data', subjectId, 'requirements.json');
   if (!existsSync(p)) return null;
   return JSON.parse(readFileSync(p, 'utf8'));
 }
@@ -55,7 +55,7 @@ export function loadRequirements(subjectId) {
 /** Błędy pola `req` pytania (pole opcjonalne): niepusta tablica kodów ze słownika, bez powtórzeń. Brak słownika = każde `req` jest błędem. */
 export function reqErrors(q, dict) {
   if (q.req === undefined) return [];
-  if (!dict) return ['pole req jest niedozwolone (przedmiot nie ma słownika tools/requirements-<przedmiot>.json)'];
+  if (!dict) return ['pole req jest niedozwolone (przedmiot nie ma słownika data/<przedmiot>/requirements.json)'];
   if (!Array.isArray(q.req) || !q.req.length) return ['req musi być niepustą tablicą kodów'];
   const out = [];
   for (const c of q.req) if (typeof c !== 'string' || !Object.hasOwn(dict, c)) out.push(`nieznany kod wymagania „${c}” w req`);

@@ -8,6 +8,7 @@ import { DATA, moduleById, topicNum } from '../data.js';
 import { practiceQuestions, sealedCount, SEALED_NOTE } from '../practice.js';
 import { progressBar, notFound, subjectSwitcher } from '../ui.js';
 import { countInfo, plDays } from '../countdown.js';
+import { todayCard } from './plan.js';
 
 function home() {
   const pool = practiceQuestions();
@@ -38,6 +39,7 @@ function home() {
       h('div', { class: 'btn-row' }, noPractice ? null : h('a', { class: 'btn big', href: review.queue.length ? '#/review' : '#/review/extra', html: withIcon('play', review.queue.length ? 'Powtórka na dziś' : 'Ćwicz dodatkowo') }), hasFeature(DATA.subject, 'sheets') ? null : h('a', { class: 'btn big secondary', href: '#/exam', html: withIcon('check', 'Sprawdzian próbny') }), hasFeature(DATA.subject, 'sheets') ? h('a', { class: 'btn big secondary', href: '#/sheets', html: withIcon('list', 'Arkusze konkursowe') }) : null),
       h('div', { style: 'margin-top:1.25rem' }, progressBar(overall.mastered, overall.total, 'Postęp ogólny'))
     ),
+    hasFeature(DATA.subject, 'plan') ? todayCard() : null,
     h(
       'section',
       { class: 'only-narrow' },
