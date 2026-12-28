@@ -17,7 +17,7 @@ w katalogu `data/<przedmiot>/`. Treść działu jest w osobnej paczce; `js/curri
 | Plik | Zawartość |
 |---|---|
 | `subjects.json` | `subjects[]`: `id`, `title`, `desc`, `icon`, `status` (`active`/`soon`), opcjonalnie `examDate` (domyślna data egzaminu), `plan` (`start`, `minutesPerDay`, `sheetFormat` – cecha `plan`: plan do egzaminu i słabe miejsca; wymaga `examDate`, cechy `sheets` i `data/<przedmiot>/requirements.json`), opcjonalnie `hidden: true` (przedmiot ukryty w aplikacji, dane i kontrole zostają), `features` (np. `chem` włącza laboratorium, wskaźniki, tabelę rozpuszczalności i wartościowość) |
-| `<przedmiot>/curriculum.json` | `modules[]` → `topics[]` (`id`, `title`, `desc`, `status` `active`/`soon`, opcjonalnie `labs`, `tools`). Kolejność = numeracja w menu |
+| `<przedmiot>/curriculum.json` | `modules[]` → `topics[]` (`id`, `title`, `desc`, `status` `active`/`soon`, opcjonalnie `icon` – nazwa ikony działu z `js/icons.js`, domyślnie `book`, `labs`, `tools`). Kolejność = numeracja w menu |
 | `<przedmiot>/topics/<id>/theory.json` | `cards` (karty teorii) i `flash` (fiszki) działu |
 | `<przedmiot>/topics/<id>/questions.json` | pytania działu |
 | `chemia/equations.json` | równania reakcji (tylko do kontroli bilansu; pole `topic` wskazuje dział) |

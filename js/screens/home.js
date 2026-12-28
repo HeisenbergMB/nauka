@@ -2,9 +2,9 @@
 
 import { h } from '../dom.js';
 import { buildReview, topicStats } from '../leitner.js';
-import { withIcon } from '../icons.js';
+import { withIcon, topicIcon } from '../icons.js';
 import { questionsInScope, hasFeature } from '../curriculum.js';
-import { DATA, moduleById, topicNum } from '../data.js';
+import { DATA, moduleById } from '../data.js';
 import { practiceQuestions, sealedCount, SEALED_NOTE } from '../practice.js';
 import { progressBar, notFound, subjectSwitcher, groupToggle } from '../ui.js';
 import { countInfo, plDays } from '../countdown.js';
@@ -65,7 +65,7 @@ export function topicGrid(topics) {
       return h(
         active ? 'a' : 'div',
         { class: `topic c${(DATA.topics.indexOf(t) % 5) + 1}${active ? '' : ' soon'}`, href: active ? `#/topic/${t.id}` : null },
-        h('span', { class: 'num', 'aria-hidden': 'true' }, topicNum(t)),
+        h('span', { class: 'num', 'aria-hidden': 'true', html: topicIcon(t) }),
         h('h3', null, t.title),
         h('p', null, t.desc),
         active ? progressBar(st.mastered, st.total, `Postęp: ${t.title}`) : h('span', { class: 'chip' }, 'wkrótce')

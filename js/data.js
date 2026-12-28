@@ -12,8 +12,6 @@ export const groupById = (id) => DATA.groups.find((g) => g.id === id);
 export const sheetById = (id) => DATA.sheets.sheets.find((x) => x.id === id);
 export const formatById = (id) => DATA.sheets.formats.find((x) => x.id === id);
 export const questionsOf = (topicId) => DATA.questions.filter((q) => q.topic === topicId);
-/** Numer działu w menu (kolejność w curriculum.json, przez wszystkie moduły). */
-export const topicNum = (t) => String(DATA.topics.indexOf(t) + 1).padStart(2, '0');
 
 async function loadJson(path) {
   const res = await fetch(path);

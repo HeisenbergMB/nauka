@@ -9,6 +9,7 @@
           "id": "wodorotlenki-rozp",
           "title": "Wodorotlenki rozpuszczalne",
           "status": "active",
+          "icon": "drop",
           "desc": "Metal + woda i tlenek metalu + woda. Skąd biorą się NaOH, KOH, Ca(OH)₂.",
           "labs": [
             "sod"
@@ -18,6 +19,7 @@
           "id": "wodorotlenki-trudne",
           "title": "Wodorotlenki trudno rozpuszczalne",
           "status": "active",
+          "icon": "drop",
           "desc": "Sól + zasada, osady i tabela rozpuszczalności.",
           "labs": [
             "osady"
@@ -34,6 +36,7 @@
           "id": "rozpuszczalnosc",
           "title": "Tabela rozpuszczalności",
           "status": "active",
+          "icon": "table",
           "desc": "Co rozpuszcza się w wodzie i kiedy sól reaguje z zasadą.",
           "tools": [
             {
@@ -52,12 +55,14 @@
           "id": "dysocjacja",
           "title": "Dysocjacja jonowa zasad",
           "status": "active",
+          "icon": "flask",
           "desc": "Kationy metalu, aniony wodorotlenkowe i rola wody."
         },
         {
           "id": "doswiadczenia",
           "title": "Doświadczenia",
           "status": "active",
+          "icon": "flask",
           "desc": "Schemat, obserwacje, wnioski i równania.",
           "labs": [
             "sod",
@@ -68,6 +73,7 @@
           "id": "wskazniki",
           "title": "Wskaźniki i odczyn",
           "status": "active",
+          "icon": "palette",
           "desc": "Barwy wskaźników w kwasie, wodzie i zasadzie.",
           "tools": [
             {
@@ -86,6 +92,7 @@
           "id": "wlasciwosci",
           "title": "NaOH i Ca(OH)₂ – właściwości",
           "status": "active",
+          "icon": "flask",
           "desc": "Właściwości fizyczne, chemiczne i zastosowania."
         }
       ]
@@ -99,12 +106,14 @@
           "id": "bilansowanie",
           "title": "Bilansowanie równań",
           "status": "active",
+          "icon": "swap",
           "desc": "Współczynniki, indeksy i liczenie atomów po obu stronach."
         },
         {
           "id": "podstawy",
           "title": "Podstawy z klas 7–8",
           "status": "active",
+          "icon": "book",
           "desc": "Układ okresowy, wartościowość, wzory i nazwy tlenków, jony, rodzaje reakcji.",
           "tools": [
             {

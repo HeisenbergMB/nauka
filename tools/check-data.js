@@ -10,6 +10,7 @@ import { staleFiles } from './build.js';
 import { loadData, loadSubjects, loadRequirements, reqErrors, dictError } from './load-data.js';
 import { questionsInScope, subjectPath, hasFeature } from '../js/curriculum.js';
 import { QTYPES } from '../js/qtypes.js';
+import { icons } from '../js/icons.js';
 import { validateSheets } from '../js/sheets.js';
 import { readLock, diffLock, currentIds } from './lock-ids.js';
 import { parseEquation, parseSpecies, parseFormula, checkBalance, extractFormulaSegments } from '../js/chem.js';
@@ -146,6 +147,7 @@ function checkSubject(subject) {
       topicIds.add(t.id);
       for (const k of ['id', 'title', 'status', 'desc']) if (!t[k]) err(`topic ${t.id}`, `brak pola ${k}`);
       if (!['active', 'soon'].includes(t.status)) err(`topic ${t.id}`, `zły status "${t.status}"`);
+      if (t.icon !== undefined && !Object.hasOwn(icons, t.icon)) err(`topic ${t.id}`, `icon: nieznana ikona "${t.icon}" (js/icons.js)`);
       const pack = loaded.packs[t.id];
       if (t.status === 'active' && pack) {
         if (!(pack.theory && pack.theory.cards && pack.theory.cards.length)) err(`topic ${t.id}`, 'aktywny dział bez kart teorii');

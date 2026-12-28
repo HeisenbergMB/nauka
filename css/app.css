@@ -198,16 +198,14 @@ sub, sup { line-height: 0; font-size: 0.72em; }
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 2rem;
-  height: 2rem;
-  border-radius: 9px;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 11px;
   border: 1px solid var(--line);
   background: var(--surface);
   color: var(--muted);
-  font-family: var(--mono);
-  font-size: 0.8rem;
-  font-weight: 600;
 }
+.num svg.i { width: 1.2rem; height: 1.2rem; stroke-width: 1.7; }
 a[aria-current="page"] .num, .topic:not(.soon) .num {
   color: var(--c);
   border-color: color-mix(in srgb, var(--c) 55%, transparent);
@@ -297,8 +295,6 @@ a[aria-current="page"] .num, .topic:not(.soon) .num {
 .hero .due { margin-bottom: 0.2rem; }
 .section-title { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); font-weight: 600; margin: 1.5rem 0 0.75rem; }
 .format-toggle { appearance: none; background: none; border: 0; padding: 0; width: 100%; text-align: left; font-family: inherit; cursor: pointer; display: flex; align-items: center; gap: 0.5rem; min-height: 44px; }
-.format-toggle::before { content: '▸'; display: inline-block; transition: transform 0.15s; }
-.format-toggle[aria-expanded='true']::before { transform: rotate(90deg); }
 .format-toggle:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
 .format-body[hidden] { display: none; }
 
@@ -744,9 +740,32 @@ input[type="date"], input[type="text"], input[type="file"] {
 .side-head, .section-title.side-head { display: flex; align-items: center; gap: 0.1rem; }
 .side-head > a { flex: 1; }
 .side-toggle, .home-toggle { flex: none; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border-radius: 10px; color: var(--muted); }
-.side-toggle::before, .home-toggle::before { content: '▸'; display: inline-block; transition: transform 0.15s; }
-.side-toggle[aria-expanded='true']::before, .home-toggle[aria-expanded='true']::before { transform: rotate(90deg); }
 .side-toggle:focus-visible, .home-toggle:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
 .side-group[hidden], .group-toggle + * [hidden] { display: none; }
 [hidden] { display: none !important; }
 .side .side-head > a { font-size: inherit; font-weight: inherit; letter-spacing: inherit; padding: 0.35rem 0.25rem; min-height: 44px; }
+
+/* szewron zwijania: maska SVG w kolorze tekstu; zwinięty wskazuje w prawo, rozwinięty w dół */
+.format-toggle::before, .side-toggle::before, .home-toggle::before {
+  content: '';
+  flex: none;
+  width: 1.1rem;
+  height: 1.1rem;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / contain no-repeat;
+  transform: rotate(-90deg);
+  transition: transform 0.18s ease;
+}
+.format-toggle[aria-expanded='true']::before, .side-toggle[aria-expanded='true']::before, .home-toggle[aria-expanded='true']::before { transform: rotate(0); }
+.side-toggle, .home-toggle { border: 1px solid transparent; transition: background 0.15s, border-color 0.15s, color 0.15s; }
+.side-toggle:hover, .home-toggle:hover { background: var(--surface-2); border-color: var(--line); color: var(--ink); }
+.format-toggle { gap: 0.4rem; }
+@media (prefers-reduced-motion: reduce) { .format-toggle::before, .side-toggle::before, .home-toggle::before { transition: none; } }
+
+/* dopracowanie zwijania: mniejsze strzałki, odstępy, rozmiar nagłówków etapów */
+.side-toggle, .home-toggle { width: 36px; height: 36px; border-radius: 9px; }
+.side .side-head > a { padding-left: 0.4rem; font-size: 0.8rem; letter-spacing: 0.1em; font-weight: 600; }
+.side-head { margin-bottom: 0.2rem; }
+.format-group > .format-toggle { margin: 0.3rem 0; }
+.format-group { margin-bottom: 0.4rem; }

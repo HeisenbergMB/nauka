@@ -3,10 +3,10 @@
 
 import { h } from './dom.js';
 import * as store from './store.js';
-import { icons } from './icons.js';
+import { icons, topicIcon } from './icons.js';
 import { renderSettings } from './settings.js';
 import { APP_VERSION } from './version.js';
-import { DATA, loadAll, topicNum } from './data.js';
+import { DATA, loadAll } from './data.js';
 import { activeSubjects, hasFeature } from './curriculum.js';
 import { notFound, subjectSwitcher, groupToggle } from './ui.js';
 import { updateCountdown } from './countdown.js';
@@ -112,7 +112,7 @@ function renderSide(hash) {
             'aria-current': current(t) ? 'page' : null,
             'aria-disabled': t.status === 'active' ? null : 'true',
           },
-          h('span', { class: 'num', 'aria-hidden': 'true' }, topicNum(t)),
+          h('span', { class: 'num', 'aria-hidden': 'true', html: topicIcon(t) }),
           h('span', null, t.title),
           t.status === 'active' ? null : h('span', { class: 'visually-hidden' }, ' (wkrótce)')
         );

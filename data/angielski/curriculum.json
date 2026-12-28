@@ -9,24 +9,28 @@
      "id": "czytanie",
      "title": "Czytanie ze zrozumieniem",
      "status": "active",
+     "icon": "reading",
      "desc": "Prawda/fałsz do artykułu prasowego: parafrazy, liczby i słowa-pułapki."
     },
     {
      "id": "gramatyka",
      "title": "Gramatyka i budowa zdań",
      "status": "active",
+     "icon": "blocks",
      "desc": "Zmiana formy wyrazów, luki, pytania i przekształcanie zdań – zakres szkolny konkursu."
     },
     {
      "id": "slownictwo",
      "title": "Słownictwo i kolokacje",
      "status": "active",
+     "icon": "chat",
      "desc": "Tłumaczenie zwrotów, słowa z odsłoniętymi literami, przyimki i czasowniki frazowe."
     },
     {
      "id": "kultura",
      "title": "Wielka Brytania i USA",
      "status": "active",
+     "icon": "landmark",
      "desc": "Geografia, święta i znane miejsca w krajach angielskojęzycznych."
     }
    ]
@@ -40,24 +44,28 @@
      "id": "rej-czytanie",
      "title": "Czytanie i spójność tekstu",
      "status": "active",
+     "icon": "reading",
      "desc": "Prawda/fałsz do artykułu oraz tekst z brakującymi zdaniami."
     },
     {
      "id": "rej-gramatyka",
      "title": "Luki i przekształcenia",
      "status": "active",
+     "icon": "swap",
      "desc": "Tekst z lukami i zdania ze słowem kluczowym na poziomie rejonowym."
     },
     {
      "id": "rej-slownictwo",
      "title": "Słowotwórstwo i słownictwo",
      "status": "active",
+     "icon": "link",
      "desc": "Wyrazy pochodne, synonimy i tłumaczenie zwrotów."
     },
     {
      "id": "rej-kultura",
      "title": "Święta i festiwale",
      "status": "active",
+     "icon": "gift",
      "desc": "Święta, tradycje i festiwale w Wielkiej Brytanii i USA."
     }
    ]
@@ -71,24 +79,28 @@
      "id": "woj-czytanie",
      "title": "Czytanie i mapa tekstu",
      "status": "active",
+     "icon": "reading",
      "desc": "Pytania wielokrotnego wyboru do tekstu oraz zadanie „który akapit”."
     },
     {
      "id": "woj-gramatyka",
      "title": "Zaawansowana gramatyka",
      "status": "active",
+     "icon": "layers",
      "desc": "Tekst z lukami, inwersja, wish, Future Perfect i przekształcenia ze słowem kluczowym."
     },
     {
      "id": "woj-slownictwo",
      "title": "Idiomy, słowotwórstwo, tłumaczenie",
      "status": "active",
+     "icon": "translate",
      "desc": "Idiomy, wyrazy pochodne w tekście i tłumaczenie fragmentów zdań na angielski."
     },
     {
      "id": "woj-kultura",
      "title": "Sławni ludzie i kraje",
      "status": "active",
+     "icon": "star",
      "desc": "Sławni Brytyjczycy i Amerykanie oraz Kanada, Australia i Nowa Zelandia."
     }
    ]
