@@ -738,3 +738,15 @@ input[type="date"], input[type="text"], input[type="file"] {
 .weak-pct { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
 .progress.thin { height: 8px; }
 @media (max-width: 560px) { .plan-day { grid-template-columns: 1fr; gap: 0.2rem; } .weak-row { grid-template-columns: minmax(0, 1fr) 3rem auto; } .weak-row .progress { grid-column: 1 / -1; order: 3; } }
+
+/* zwijane etapy w menu i na stronie głównej */
+.group-toggle { appearance: none; background: none; border: 0; padding: 0; font-family: inherit; color: inherit; cursor: pointer; }
+.side-head, .section-title.side-head { display: flex; align-items: center; gap: 0.1rem; }
+.side-head > a { flex: 1; }
+.side-toggle, .home-toggle { flex: none; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border-radius: 10px; color: var(--muted); }
+.side-toggle::before, .home-toggle::before { content: '▸'; display: inline-block; transition: transform 0.15s; }
+.side-toggle[aria-expanded='true']::before, .home-toggle[aria-expanded='true']::before { transform: rotate(90deg); }
+.side-toggle:focus-visible, .home-toggle:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.side-group[hidden], .group-toggle + * [hidden] { display: none; }
+[hidden] { display: none !important; }
+.side .side-head > a { font-size: inherit; font-weight: inherit; letter-spacing: inherit; padding: 0.35rem 0.25rem; min-height: 44px; }

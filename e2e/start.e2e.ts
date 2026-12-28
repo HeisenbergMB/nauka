@@ -32,3 +32,16 @@ test('arkusze: etap wojewódzki rozwinięty, szkolny zwinięty', async ({ app, b
   await toggle(0).click();
   await expect(toggle(0)).toHaveAttribute('aria-expanded', 'false');
 });
+
+test('menu: etap wojewódzki rozwinięty, szkolny i rejonowy zwinięte, klik w strzałkę rozwija', async ({ app, browser }) => {
+  await app.open('/');
+  const toggles = browser.locator('#side .group-toggle');
+  await expect(toggles).toHaveCount(3);
+  await expect(browser.locator('#side .group-toggle[aria-expanded="true"]')).toHaveCount(1);
+  await expect(browser.locator('#side')).not.toContainText('Czytanie ze zrozumieniem');
+  await expect(browser.locator('#side')).toContainText('Zaawansowana gramatyka');
+  await toggles.nth(0).click();
+  await expect(browser.locator('#side')).toContainText('Czytanie ze zrozumieniem');
+  await toggles.nth(0).click();
+  await expect(browser.locator('#side')).not.toContainText('Czytanie ze zrozumieniem');
+});

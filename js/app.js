@@ -8,7 +8,7 @@ import { renderSettings } from './settings.js';
 import { APP_VERSION } from './version.js';
 import { DATA, loadAll, topicNum } from './data.js';
 import { activeSubjects, hasFeature } from './curriculum.js';
-import { notFound, subjectSwitcher } from './ui.js';
+import { notFound, subjectSwitcher, groupToggle } from './ui.js';
 import { updateCountdown } from './countdown.js';
 import { resolve } from './router.js';
 import { routes as homeRoutes } from './screens/home.js';
@@ -101,9 +101,8 @@ function renderSide(hash) {
   const switcher = subjectSwitcher(DATA.subjects, DATA.subject.id);
   side.replaceChildren(
     ...(switcher ? [h('h2', null, 'Przedmiot'), switcher] : []),
-    ...DATA.modules.flatMap((m) => [
-      h('h2', { style: multi ? 'margin-top:1rem' : null }, multi ? h('a', { href: `#/module/${m.id}`, style: 'color:inherit' }, m.title) : 'Działy'),
-      ...m.topics.map((raw) => {
+    ...DATA.modules.flatMap((m, mi) => {
+      const topicLinks = m.topics.map((raw) => {
         const t = DATA.topics.find((x) => x.id === raw.id);
         return h(
           'a',
@@ -117,8 +116,13 @@ function renderSide(hash) {
           h('span', null, t.title),
           t.status === 'active' ? null : h('span', { class: 'visually-hidden' }, ' (wkrótce)')
         );
-      }),
-    ]),
+      });
+      if (!multi) return [h('h2', null, 'Działy'), ...topicLinks];
+      // Etapy zwijane: domyślnie otwarty ostatni (najwyższy) i ten z bieżącym działem
+      const body = h('div', { class: 'side-group' }, topicLinks);
+      const toggle = groupToggle(`side:${DATA.subject.id}:${m.id}`, { defaultOpen: mi === DATA.modules.length - 1, forceOpen: m.topics.some((raw) => current({ id: raw.id })), label: `${m.title}: zwiń lub rozwiń`, body, className: 'side-toggle' });
+      return [h('h2', { class: 'side-head' }, toggle, h('a', { href: `#/module/${m.id}`, style: 'color:inherit' }, m.title)), body];
+    }),
     h('h2', { style: 'margin-top:1rem' }, 'Inne'),
     ...(hasFeature(DATA.subject, 'sheets') ? [h('a', { href: '#/sheets', 'aria-current': /^#\/sheets?(\/|$)/.test(hash) ? 'page' : null }, h('span', { class: 'num', html: icons.list }), h('span', null, 'Arkusze konkursowe'))] : []),
     ...(hasFeature(DATA.subject, 'plan') ? [h('a', { href: '#/plan', 'aria-current': hash === '#/plan' ? 'page' : null }, h('span', { class: 'num', html: icons.check }), h('span', null, 'Plan do egzaminu')), h('a', { href: '#/weak', 'aria-current': /^#\/weak(\/|$)/.test(hash) ? 'page' : null }, h('span', { class: 'num', html: icons.list }), h('span', null, 'Słabe miejsca'))] : []),

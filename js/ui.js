@@ -13,6 +13,28 @@ export function progressBar(done, total, label) {
   );
 }
 
+const groupOpen = new Map(); // klucz grupy -> rozwinięta; pamiętane do końca sesji
+
+/**
+ * Przycisk zwijający/rozwijający `body` (atrybut hidden, aria-expanded). Steruje nim kod, nie przeglądarka (jak <details>),
+ * więc działa tak samo w każdym silniku. `forceOpen` rozwija grupę na stałe (np. grupa z bieżącym działem).
+ * Bez `text` przycisk jest samą strzałką i `label` trafia do aria-label.
+ */
+export function groupToggle(key, { defaultOpen = false, forceOpen = false, label, text = null, body, className = '' }) {
+  if (forceOpen) groupOpen.set(key, true);
+  const open = groupOpen.has(key) ? groupOpen.get(key) : defaultOpen;
+  body.id = `grp-${key.replace(/[^\w-]/g, '-')}`;
+  body.hidden = !open;
+  const btn = h('button', { type: 'button', class: `group-toggle ${className}`.trim(), 'aria-expanded': String(open), 'aria-controls': body.id, 'aria-label': text ? null : label }, text);
+  btn.addEventListener('click', () => {
+    const now = btn.getAttribute('aria-expanded') !== 'true';
+    btn.setAttribute('aria-expanded', String(now));
+    body.hidden = !now;
+    groupOpen.set(key, now);
+  });
+  return btn;
+}
+
 export function notFound(msg) {
   return h('div', { class: 'card' }, h('p', null, msg), h('a', { class: 'btn', href: '#/' }, 'Wróć na start'));
 }

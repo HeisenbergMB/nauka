@@ -6,7 +6,7 @@ import { withIcon } from '../icons.js';
 import { questionsInScope, hasFeature } from '../curriculum.js';
 import { DATA, moduleById, topicNum } from '../data.js';
 import { practiceQuestions, sealedCount, SEALED_NOTE } from '../practice.js';
-import { progressBar, notFound, subjectSwitcher } from '../ui.js';
+import { progressBar, notFound, subjectSwitcher, groupToggle } from '../ui.js';
 import { countInfo, plDays } from '../countdown.js';
 import { todayCard } from './plan.js';
 
@@ -43,14 +43,13 @@ function home() {
     h(
       'section',
       { class: 'only-narrow' },
-      DATA.modules.map((m) =>
-        h(
-          'div',
-          null,
-          h('div', { class: 'section-title' }, DATA.modules.length > 1 ? h('a', { href: `#/module/${m.id}`, style: 'color:inherit' }, m.title) : 'Działy'),
-          topicGrid(DATA.topics.filter((t) => t.module === m.id))
-        )
-      )
+      DATA.modules.map((m, mi) => {
+        if (DATA.modules.length < 2) return h('div', null, h('div', { class: 'section-title' }, 'Działy'), topicGrid(DATA.topics.filter((t) => t.module === m.id)));
+        // Etapy zwijane: domyślnie otwarty ostatni (najwyższy)
+        const body = h('div', null, topicGrid(DATA.topics.filter((t) => t.module === m.id)));
+        const toggle = groupToggle(`home:${DATA.subject.id}:${m.id}`, { defaultOpen: mi === DATA.modules.length - 1, label: `${m.title}: zwiń lub rozwiń`, body, className: 'home-toggle' });
+        return h('div', null, h('div', { class: 'section-title side-head' }, toggle, h('a', { href: `#/module/${m.id}`, style: 'color:inherit' }, m.title)), body);
+      })
     ),
     h('p', { class: 'muted', style: 'margin-top:1rem;font-size:.9rem' }, 'Pytania, na które odpowiesz źle, wracają po kilku minutach, a dobrze opanowane – coraz rzadziej.')
   );
