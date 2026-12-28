@@ -44,3 +44,29 @@ export function loadSubjects() {
     return { subjects: [], active: [], problems: [`${SUBJECTS_PATH}: niepoprawny JSON (${e.message})`] };
   }
 }
+
+/** Słownik kodów wymagań przedmiotu (`tools/requirements-<przedmiot>.json`) albo null. Aplikacja go nie czyta. */
+export function loadRequirements(subjectId) {
+  const p = join(root, 'tools', `requirements-${subjectId}.json`);
+  if (!existsSync(p)) return null;
+  return JSON.parse(readFileSync(p, 'utf8'));
+}
+
+/** Błędy pola `req` pytania (pole opcjonalne): niepusta tablica kodów ze słownika, bez powtórzeń. Brak słownika = każde `req` jest błędem. */
+export function reqErrors(q, dict) {
+  if (q.req === undefined) return [];
+  if (!dict) return ['pole req jest niedozwolone (przedmiot nie ma słownika tools/requirements-<przedmiot>.json)'];
+  if (!Array.isArray(q.req) || !q.req.length) return ['req musi być niepustą tablicą kodów'];
+  const out = [];
+  for (const c of q.req) if (typeof c !== 'string' || !Object.hasOwn(dict, c)) out.push(`nieznany kod wymagania „${c}” w req`);
+  if (new Set(q.req).size !== q.req.length) out.push('powtórzony kod w req');
+  return out;
+}
+
+/** Kształt słownika: obiekt, wartości to niepuste napisy. Zwraca komunikat błędu albo null. */
+export function dictError(dict) {
+  if (dict == null) return null;
+  if (typeof dict !== 'object' || Array.isArray(dict) || !Object.keys(dict).length) return 'słownik musi być niepustym obiektem kod → opis';
+  const bad = Object.entries(dict).find(([, v]) => typeof v !== 'string' || !v.trim());
+  return bad ? `opis kodu „${bad[0]}” musi być niepustym napisem` : null;
+}

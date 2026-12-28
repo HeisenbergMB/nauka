@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { buildExam, EXAM_SIZE } from '../js/exam.js';
 import { reaction as solReaction } from '../js/solubility.js';
 import { staleFiles } from './build.js';
-import { loadData, loadSubjects } from './load-data.js';
+import { loadData, loadSubjects, loadRequirements, reqErrors, dictError } from './load-data.js';
 import { questionsInScope, subjectPath, hasFeature } from '../js/curriculum.js';
 import { QTYPES } from '../js/qtypes.js';
 import { validateSheets } from '../js/sheets.js';
@@ -195,9 +195,17 @@ function checkSubject(subject) {
   // ---------- pytania ----------
   const questions = theory ? theory.questions : [];
   const stats = { byTopic: {}, byLevel: {}, byType: {} };
+  let reqDict = null;
+  let reqOk = true;
+  try {
+    reqDict = loadRequirements(subject.id);
+    const de = dictError(reqDict);
+    if (de) { err(`tools/requirements-${subject.id}.json`, de); reqOk = false; }
+  } catch (e) { err(`tools/requirements-${subject.id}.json`, `niepoprawny JSON (${e.message})`); reqOk = false; }
   for (const q of questions) {
     const w = `question ${q.id}`;
     uniqueId(q.id, w);
+    if (reqOk) for (const m of reqErrors(q, reqDict)) err(w, m);
     if (subject.idTag && !new RegExp(`^q-${subject.idTag}-`).test(q.id)) err(w, `id przedmiotu ${subject.id} musi mieć postać q-${subject.idTag}-…`);
     if (!topicIds.has(q.topic)) err(w, `nieznany dział "${q.topic}"`);
     if (!QTYPES[q.type]) err(w, `nieznany typ "${q.type}"`);

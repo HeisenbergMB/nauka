@@ -30,7 +30,7 @@ export const KIND_LABELS = {
   'triple-gap': 'Jedno słowo do trzech zdań',
   'word-box': 'Wyrazy z ramki',
   idiom: 'Idiomy',
-  biography: 'Sławni ludzie i geografia: tak/nie',
+  biography: 'Sławni ludzie i kraje',
 };
 export const TASK_KINDS = Object.keys(KIND_LABELS);
 

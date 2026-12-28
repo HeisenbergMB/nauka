@@ -160,6 +160,211 @@
     "SAFE",
     "WEAK"
    ]
+  },
+  {
+   "id": "g-en-wslow-04",
+   "instruction": "Uzupełnij luki (1–12) odpowiednią formą wyrazu utworzonego od wyrazu podanego w nawiasie (wielkimi literami). Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+   "text": "Eating well, not eating less\n\nEvery January, a new diet becomes (1)___ (FASHION) among people who want to lose weight. Magazines promise (2)___ (DRAMA) results in two weeks, and social media is full of before-and-after photographs. Dietitians, however, warn that many of these plans are (3)___ (HEALTH) and impossible to follow for long. A diet that bans bread or fruit, for example, may lead to a (4)___ (DEFICIENT) of important vitamins.\n\nThe experts' advice is far less exciting. They recommend a wide (5)___ (VARY) of fresh vegetables, whole grains and protein, together with meals eaten (6)___ (REGULAR). They also remind us that the (7)___ (NUTRITION) value of food is more important than the number of calories. Highly (8)___ (PROCESS) snacks may be cheap and tasty, but they rarely keep us full for long.\n\nPsychologists add that the way we feel about food matters, too. People who see every meal as a (9)___ (CHOOSE) between good and bad often feel (10)___ (GUILT) after eating a piece of cake. A more relaxed attitude, based on (11)___ (ENJOY) rather than fear, is more likely to produce lasting change. In other words, a diet should be (12)___ (REAL) enough to become part of everyday life.\n\n(Tekst został wymyślony na potrzeby ćwiczenia.)"
+  },
+  {
+   "id": "g-en-wslow-05",
+   "instruction": "Uzupełnij zdania (1–10) wyrazami z ramki, tak aby otrzymać logiczne i poprawne językowo wypowiedzi. Za każdym razem zmień formę wyrazu. Cztery wyrazy w ramce są dodatkowe i nie pasują do żadnego zdania. Wymagana jest pełna poprawność pisowni.",
+   "bank": [
+    "BELIEVE",
+    "COMPARE",
+    "CONSUME",
+    "DELIVER",
+    "EXPENSE",
+    "GUARANTEE",
+    "INFORM",
+    "PERSUADE",
+    "PROFIT",
+    "REPLACE",
+    "SELL",
+    "SUPPLY",
+    "TRADE",
+    "ADMIRE"
+   ]
+  },
+  {
+   "id": "g-en-wslow-06",
+   "instruction": "Uzupełnij luki (1–10) odpowiednią formą wyrazu utworzonego od wyrazu podanego w nawiasie (wielkimi literami). Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+   "text": "Never too old to learn\n\nMore and more people are discovering that education does not end with school. (1)___ (ATTEND) at adult evening classes has risen sharply over the last decade, and the students are by no means all young. Many are (2)___ (USUAL) energetic retired people who want to try something new. Teachers say that older learners are often more (3)___ (DETERMINE) than teenagers. They do not study for (4)___ (QUALIFY), but for pleasure.\n\nA retired engineer, who is now learning Spanish, says that she finds the lessons (5)___ (CHALLENGE) but extremely rewarding. Researchers believe that learning new skills may help to protect people against (6)___ (FORGET) in later life, although more studies are needed. The classes also reduce (7)___ (LONELY), because students meet regularly and often form lasting (8)___ (FRIEND).\n\nTechnology has helped, too. Online platforms make learning (9)___ (ACCESS) to people who live far from any college. Even so, most students say that the (10)___ (ENCOURAGE) of a good teacher is still the most important factor in their success.\n\n(Tekst został wymyślony na potrzeby ćwiczenia.)"
+  },
+  {
+   "id": "g-en-wslow-07",
+   "instruction": "Uzupełnij luki (1–12) odpowiednią formą wyrazu utworzonego od wyrazu podanego w nawiasie (wielkimi literami). Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+   "text": "What do we value?\n\nOur values shape the way we see ourselves. Psychologists say that a person's (1)___ (IDENTIFY) develops slowly: in childhood we copy our parents, and later we choose friends whose opinions we find (2)___ (ADMIRE). Teenagers are particularly easily (3)___ (INFLUENCE) by their classmates, which sometimes leads to (4)___ (AGREE) with parents.\n\nYet (5)___ (HONEST) is still the quality that young people value most, according to a recent survey. They (6)___ (GENERAL) describe a good friend as someone who is (7)___ (RELY) and (8)___ (TOLERATE) of differences. The study also found that (9)___ (GENEROUS) matters more than success. Most teenagers say that they feel (10)___ (PRIDE) of their families, and more than half mentioned a sense of (11)___ (RESPONSIBLE) towards the environment. A teacher who works with sixteen-year-olds says that discussing values is the best part of her job. As one student put it, \"It is (12)___ (POSSIBLE) to be happy if you do not respect yourself.\"\n\n(Tekst został wymyślony na potrzeby ćwiczenia.)"
+  },
+  {
+   "id": "g-en-wslow-08",
+   "instruction": "Uzupełnij zdania (1–10) wyrazami z ramki, tak aby otrzymać logiczne i poprawne językowo wypowiedzi. Za każdym razem zmień formę wyrazu. Cztery wyrazy w ramce są dodatkowe i nie pasują do żadnego zdania. Wymagana jest pełna poprawność pisowni.",
+   "bank": [
+    "INVENT",
+    "DEPEND",
+    "CONNECT",
+    "PROTECT",
+    "PRECISE",
+    "ELECTRIC",
+    "USE",
+    "AUTOMATIC",
+    "SCIENCE",
+    "SATISFY",
+    "DISCOVER",
+    "EXPLORE",
+    "DESTROY",
+    "MEASURE"
+   ]
+  },
+  {
+   "id": "g-en-wslow-09",
+   "instruction": "Uzupełnij luki (1–10) odpowiednią formą wyrazu utworzonego od wyrazu podanego w nawiasie (wielkimi literami). Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+   "text": "A job for life?\n\nForty years ago, most people expected to stay with one (1)___ (EMPLOY) until they retired. Today, young workers change jobs every few years, and the fear of (2)___ (EMPLOY) is common among them. Experts say that the most valuable quality in the modern labour market is not (3)___ (LOYAL) to one company, but the ability to learn quickly. Applicants who show (4)___ (FLEXIBLE) about working hours often have better chances than those with perfect degrees.\n\nMany firms now ask candidates to complete a short (5)___ (ASSESS) task instead of a long interview, because they believe it shows real skills. Of course, there are (6)___ (ADVANTAGE): workers on short contracts often feel (7)___ (SECURE) and cannot plan their lives. Trade unions argue that the (8)___ (PROTECT) of workers must be strengthened, while employers insist that (9)___ (COMPETE) leaves them little choice. One thing is certain: the (10)___ (QUALIFY) one needs today will be different from those needed in ten years' time.\n\n(Tekst został wymyślony na potrzeby ćwiczenia.)"
+  },
+  {
+   "id": "g-en-wslow-10",
+   "instruction": "Uzupełnij luki (1–12) odpowiednią formą wyrazu utworzonego od wyrazu podanego w nawiasie (wielkimi literami). Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+   "text": "Inventions that changed everyday life\n\nMany of the most (1)___ (INFLUENCE) inventions were created not by large companies, but by amateurs driven by (2)___ (CURIOUS). The (3)___ (INVENT) of a new device often begins with an everyday annoyance. Today, inventors have an advantage that earlier generations lacked: the internet gives them (4)___ (LIMIT) access to information and to potential investors. Even so, (5)___ (SUCCEED) rarely comes quickly. Many would-be inventors spend years on prototypes that are (6)___ (PRACTICE) to produce, or that nobody wants to buy. The (7)___ (BELIEVE) that a good idea sells itself is a common mistake.\n\nExperts recommend taking out (8)___ (LAW) protection called a patent, which prevents others from copying a new device. The process can be (9)___ (EXPENSE) and time-consuming, but it is (10)___ (DOUBT) worth the effort. Some inventors, (11)___ (FORTUNE), never receive any recognition at all, because their work is credited to someone else. A (12)___ (DISCOVER) made in a university laboratory may take decades to find its way into homes.\n\n(Tekst został wymyślony na potrzeby ćwiczenia.)"
+  },
+  {
+   "id": "g-en-wslow-11",
+   "instruction": "Uzupełnij zdania (1–10) wyrazami z ramki, tak aby otrzymać logiczne i poprawne językowo wypowiedzi. Za każdym razem zmień formę wyrazu. Cztery wyrazy w ramce są dodatkowe i nie pasują do żadnego zdania. Wymagana jest pełna poprawność pisowni.",
+   "bank": [
+    "OBESE",
+    "STRESS",
+    "HEALTH",
+    "ADDICT",
+    "DIAGNOSE",
+    "PRESCRIBE",
+    "GENE",
+    "NUTRITION",
+    "INFECT",
+    "RECOVER",
+    "VACCINE",
+    "SURGEON",
+    "EXERCISE",
+    "PATIENT"
+   ]
+  },
+  {
+   "id": "g-en-wslow-12",
+   "instruction": "Uzupełnij luki (1–10) odpowiednią formą wyrazu utworzonego od wyrazu podanego w nawiasie (wielkimi literami). Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+   "text": "Water for everyone?\n\nMany people in rich countries turn on the tap without a second thought, but for more than two billion people clean water is a daily worry. In some regions, serious (1)___ (SHORT) of drinking water have become permanent. The reasons are complex: a growing (2)___ (POPULATE) needs more water, while factories and farms are responsible for the (3)___ (POLLUTE) of rivers and lakes. People who live near dirty water often suffer from serious (4)___ (INFECT), and children are the first to fall ill.\n\nExperts agree that technology alone cannot solve the problem. Wasteful (5)___ (CONSUME) in cities and in (6)___ (AGRICULTURE) areas must be reduced, and old pipes, which lose up to a third of the water they carry, need regular (7)___ (MAINTAIN). As the (8)___ (SCARCE) of fresh water grows, international (9)___ (ORGANISE) are asking governments to cooperate. Simple (10)___ (EDUCATE) about hygiene can also prevent many illnesses.\n\n(Tekst został wymyślony na potrzeby ćwiczenia.)"
+  },
+  {
+   "id": "g-en-wslow-13",
+   "instruction": "Uzupełnij luki (1–12) odpowiednią formą wyrazu utworzonego od wyrazu podanego w nawiasie (wielkimi literami). Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+   "text": "From sketchbook to screen\n\nNora Ellison never planned to become a famous (1)___ (ILLUSTRATE). At school she was a (2)___ (TALENT) pupil, but her teachers thought that drawing talking animals was a waste of time. Her (3)___ (IMAGINE), they said, was too wild for serious work. After a short career in advertising, she began to post her cartoons online, and within a year a major (4)___ (PUBLISH) offered her a contract.\n\nThe (5)___ (INSPIRE) for her best-known character, a clumsy fox called Pip, was a sketch of her own cat. When the books became an animated series, she found the experience both exciting and (6)___ (FRUSTRATE). \"I had to accept that my drawings would be seen through other people's (7)___ (INTERPRET),\" she says. The (8)___ (DIRECT), Oscar Brandt, wanted a more realistic fox, but fans protested so loudly that the idea was dropped.\n\nCritics have praised the series for its (9)___ (ORIGINAL) and gentle humour, although a few found the (10)___ (SENTIMENT) ending hard to swallow. Visitors to the (11)___ (EXHIBIT) of her work, which opened last month, can see her first drawings and watch a (12)___ (PERFORM) of the theme song by a children's choir.\n\n(Tekst został wymyślony na potrzeby ćwiczenia.)"
+  },
+  {
+   "id": "g-en-wslow-14",
+   "instruction": "Uzupełnij zdania (1–10) wyrazami z ramki, tak aby otrzymać logiczne i poprawne językowo wypowiedzi. Za każdym razem zmień formę wyrazu. Cztery wyrazy w ramce są dodatkowe i nie pasują do żadnego zdania. Wymagana jest pełna poprawność pisowni.",
+   "bank": [
+    "TEACH",
+    "MIGRATE",
+    "SILENT",
+    "HIBERNATE",
+    "MUSIC",
+    "SEASON",
+    "ERUPT",
+    "LENGTH",
+    "ENDANGER",
+    "RISK",
+    "VAST",
+    "SPEED",
+    "CONCERN",
+    "REMARK"
+   ]
+  },
+  {
+   "id": "g-en-wslow-15",
+   "instruction": "Uzupełnij luki (1–10) odpowiednią formą wyrazu utworzonego od wyrazu podanego w nawiasie (wielkimi literami). Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+   "text": "Backs under pressure\n\nMany pupils carry bags that are far too heavy. Doctors say that a bag should weigh no more than about ten per cent of a child's body weight, but surveys show that the (1)___ (WEIGH) of the average bag is much greater. Carrying it every day can cause (2)___ (PAIN) back problems, and some pupils even have to see a specialist.\n\nExercise that improves general (3)___ (FIT) helps, but it is not enough. (4)___ (FORTUNATE), simple solutions exist. Schools can provide (5)___ (LOCK) in the corridors, so that books need not travel home every evening. Many (6)___ (MEDICINE) experts also recommend a rucksack with two wide straps instead of a bag carried on one shoulder.\n\nA physiotherapist's (7)___ (RECOMMEND) on choosing a good bag is usually simple; the habit of overpacking is harder to break. It is (8)___ (SENSE) to carry only the books that you need that day. Parents can help by checking the (9)___ (CONTAIN) of the bag once a week. These small changes can bring a (10)___ (NOTICE) improvement within a month.\n\n(Tekst został wymyślony na potrzeby ćwiczenia.)"
+  },
+  {
+   "id": "g-en-wslow-16",
+   "instruction": "Uzupełnij luki (1–12) odpowiednią formą wyrazu utworzonego od wyrazu podanego w nawiasie (wielkimi literami). Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+   "text": "A walk in the clouds\n\nWhen the plans for the bridge were first shown in the village hall, many (1)___ (RESIDE) laughed. A footbridge with a glass floor, stretched across a gorge whose (2)___ (DEEP) frightens even experienced climbers? It sounded like a joke, not a (3)___ (REAL) plan. Yet two years later the bridge opened, and the (4)___ (SCEPTIC) have been silenced by the queues.\n\nVisitors must book in advance, and the walk is far from (5)___ (EFFORT): the wind makes the floor tremble, and many people are (6)___ (SURPRISE) by how frightening it feels. A few are (7)___ (WILL) to take even three steps and turn back at once.\n\nFor the village, the effect has been (8)___ (DRAMA). Before the bridge, the only (9)___ (ACCOMMODATE) was a campsite; now there are two hotels, and a family has opened a bakery whose (10)___ (POPULAR) is so great that queues form every morning. Not everybody is (11)___ (PLEASE), however. Some residents complain about the traffic and the (12)___ (CROWD) on summer weekends, and the council is considering a limit on daily tickets.\n\n(Tekst został wymyślony na potrzeby ćwiczenia.)"
+  },
+  {
+   "id": "g-en-wslow-17",
+   "instruction": "Uzupełnij zdania (1–10) wyrazami z ramki, tak aby otrzymać logiczne i poprawne językowo wypowiedzi. Za każdym razem zmień formę wyrazu. Cztery wyrazy w ramce są dodatkowe i nie pasują do żadnego zdania. Wymagana jest pełna poprawność pisowni.",
+   "bank": [
+    "ARGUE",
+    "CELEBRATE",
+    "EMBARRASS",
+    "GENEROUS",
+    "INHERIT",
+    "LONELY",
+    "DISTURB",
+    "PRIVATE",
+    "RELATE",
+    "TRUST",
+    "WEIGHT",
+    "HUNGRY",
+    "DEPART",
+    "COMPLAIN"
+   ]
+  },
+  {
+   "id": "g-en-wslow-18",
+   "instruction": "Uzupełnij luki (1–10) odpowiednią formą wyrazu utworzonego od wyrazu podanego w nawiasie (wielkimi literami). Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+   "text": "Living above the market\n\nWhen I told my friends that I was moving into a flat above Clifton Market, most of them thought that it was not a (1)___ (PRACTICE) decision. \"You will never sleep,\" they said, and for the first week they were right: the stallholders arrive at five, and the (2)___ (LOUD) of their lorries is hard to describe. But the flat itself turned out to be surprisingly (3)___ (COMFORT). The rooms are (4)___ (SPACE), the ceilings are high, and the old windows look out over a sea of striped awnings.\n\nWhat I had not expected was the (5)___ (FRIEND) of the neighbours. Within a month the woman from the cheese stall had given me an (6)___ (EXPECT) present, and the baker, who is (7)___ (SUPPOSE) a grumpy man, saves me the end of every loaf. The only real (8)___ (ADVANTAGE) is the lack of storage; I keep my bicycle in the bathroom. The landlord has promised to make some (9)___ (IMPROVE) to the cellar, although he has been promising it for a year. Still, I would not exchange my (10)___ (NEIGHBOUR) for a quiet life in the suburbs.\n\n(Tekst został wymyślony na potrzeby ćwiczenia.)"
+  },
+  {
+   "id": "g-en-wslow-19",
+   "instruction": "Uzupełnij luki (1–12) odpowiednią formą wyrazu utworzonego od wyrazu podanego w nawiasie (wielkimi literami). Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+   "text": "A race through the rain\n\nWhen the organisers of the Greenfield Half Marathon announced that the route would cross the river this year, many runners thought it was an (1)___ (FAIR) decision, because the bridge is narrow and the first kilometre would turn into a traffic jam. Some were openly (2)___ (PATIENCE) with the delay, and a few even threatened to stay at home. The (3)___ (SAFE) of the old path under the railway had been discussed for years, however, and the committee would not change its mind.\n\nOn the morning of the race, heavy rain turned the field into a lake. The four thousand (4)___ (PARTICIPATE) waited under umbrellas, and an (5)___ (EXPERIENCE) teenager from the local club confessed that she had never run more than ten kilometres. Her coach, who believes that (6)___ (ENCOURAGE) is more useful than advice, simply told her to enjoy herself. When the starting gun finally went off, the (7)___ (COMPETE) between the leading runners was so fierce that the course record was broken by almost a minute.\n\nBehind them, the (8)___ (STRONG) of the crowd's cheers helped the slower runners through the last kilometres. One of them, a man of seventy, crossed the line with a time that looked (9)___ (REMARK) for his age. When the officials checked his chip, it turned out that he had run every metre, and a local (10)___ (JOURNAL) wrote an article about him. The organisers admitted that a (11)___ (CALCULATE) error had put a wrong result on the board for an hour, but the (12)___ (DISAPPOINT) was soon forgotten, and everyone agreed to come back next year.\n\n(Tekst został wymyślony na potrzeby ćwiczenia.)"
+  },
+  {
+   "id": "g-en-wslow-20",
+   "instruction": "Uzupełnij zdania (1–10) wyrazami z ramki, tak aby otrzymać logiczne i poprawne językowo wypowiedzi. Za każdym razem zmień formę wyrazu. Cztery wyrazy w ramce są dodatkowe i nie pasują do żadnego zdania. Wymagana jest pełna poprawność pisowni.",
+   "bank": [
+    "CITIZEN",
+    "POOR",
+    "DEMONSTRATE",
+    "TOLERANT",
+    "DISCRIMINATE",
+    "COOPERATE",
+    "POLITE",
+    "SELFISH",
+    "GATHER",
+    "RELIGION",
+    "LAUGH",
+    "ENERGY",
+    "BEAUTY",
+    "MOUNTAIN"
+   ]
+  },
+  {
+   "id": "g-en-wslow-21",
+   "instruction": "Uzupełnij luki (1–10) odpowiednią formą wyrazu utworzonego od wyrazu podanego w nawiasie (wielkimi literami). Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+   "text": "Saving Mill Bay\n\nFifteen years ago only seven people came to the first meeting of the Mill Bay Group, and most of the town thought of them as a few (1)___ (ENVIRONMENT) with too much free time. Today the group has four hundred members, and it is difficult to find a resident who has not heard of its work.\n\nThe beginning was modest. The founders were worried about the (2)___ (DAMAGE) effect of speedboats on the seals that rest on the rocks, and they asked the harbour office to keep the boats away from them. Some owners refused at first, but most of them soon discovered that tourists were happy to watch the seals from a distance.\n\nThe second campaign was more ambitious. A rare orchid, found nowhere else along the coast, was in danger of (3)___ (EXTINCT) because of a new car park. Specialists in (4)___ (CONSERVE) from the university were invited to the town, and thanks to their report the council decided to build the car park elsewhere. The group then began to raise public (5)___ (AWARE) of other problems, such as the (6)___ (WASTE) use of water on the golf course.\n\nRecently the group persuaded the council to switch the town's buses to (7)___ (RENEW) energy and to introduce a new, (8)___ (SUSTAIN) way of welcoming tourists, who must now leave their cars outside the town. Seven (9)___ (THREAT) species of bird now nest on the cliffs, and the rubbish on the beach, according to the group's counts, has fallen by half after the (10)___ (STRICT) enforced ban on disposable barbecues.\n\n(Tekst został wymyślony na potrzeby ćwiczenia.)"
+  },
+  {
+   "id": "g-en-wslow-22",
+   "instruction": "Uzupełnij luki (1–12) odpowiednią formą wyrazu utworzonego od wyrazu podanego w nawiasie (wielkimi literami). Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+   "text": "The shopping trap\n\nEvery autumn, the shops in my town begin their annual battle for our money. Posters shout \"Everything must go!\" and \"Last chance!\" in red letters, and by lunchtime the car park is full of (1)___ (IMPULSE) shoppers who came for a single pair of socks and will leave with a television. A (2)___ (STYLE) jacket for half price is hard to resist, especially when the label says that the offer is available (3)___ (EXCLUSIVE) to members of the shop's club.\n\nCustomers, however, have grown (4)___ (SUSPECT) of \"limited\" offers that return every month. Many of us have learnt that the most (5)___ (TEMPT) bargain is often the one we do not need. Honest (6)___ (SELL) do not need such tricks, and some of them now put the real, lower price on the label every day.\n\nIt is easy to forgive yourself an occasional (7)___ (EXTRAVAGANT), but harder to forgive an advertisement that is (8)___ (DECEIVE). In an open-air market it is still possible to enjoy a little friendly (9)___ (NEGOTIATE), and a shopkeeper who knows you will often give you a (10)___ (REASON) price without being asked.\n\nOnline shopping offers great (11)___ (CONVENIENT), but it also brings its own risks. A few years ago I ordered a coat from a website, and the (12)___ (SUPPLY) sent me a jacket in the wrong colour and then refused to answer my messages. Since then I have preferred to try things on before paying.\n\n(Tekst został wymyślony na potrzeby ćwiczenia.)"
+  },
+  {
+   "id": "g-en-wslow-23",
+   "instruction": "Uzupełnij zdania (1–10) wyrazami z ramki, tak aby otrzymać logiczne i poprawne językowo wypowiedzi. Za każdym razem zmień formę wyrazu. Cztery wyrazy w ramce są dodatkowe i nie pasują do żadnego zdania. Wymagana jest pełna poprawność pisowni.",
+   "bank": [
+    "GEOLOGY",
+    "BOTANY",
+    "ZOOLOGY",
+    "METEOROLOGY",
+    "ANATOMY",
+    "SOCIOLOGY",
+    "MATHEMATICS",
+    "PHYSICS",
+    "PSYCHIATRY",
+    "LINGUIST",
+    "ASTRONOMY",
+    "CHEMISTRY",
+    "ARCHAEOLOGY",
+    "PSYCHOLOGY"
+   ]
   }
  ]
 }

@@ -450,5 +450,3559 @@
   ],
   "answer": 3,
   "explain": "Rosa Parks stała się symbolem ruchu praw obywatelskich w USA."
+ },
+ {
+  "id": "q-en-wkult-035",
+  "type": "choice",
+  "level": 2,
+  "q": "Did Isambard Kingdom Brunel, a British engineer, design the Great Western Railway?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Brunel zaprojektował Great Western Railway oraz m.in. statek SS Great Britain.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-036",
+  "type": "choice",
+  "level": 2,
+  "q": "Did Thomas Jefferson become the third President of the United States?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Jefferson był trzecim prezydentem USA (1801–1809).",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-037",
+  "type": "choice",
+  "level": 2,
+  "q": "Did the American athlete Jesse Owens win four gold medals at the 1948 Olympic Games in London?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Jesse Owens zdobył cztery złote medale na igrzyskach w Berlinie w 1936 roku, a nie w Londynie w 1948.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-038",
+  "type": "choice",
+  "level": 2,
+  "q": "Did Orville and Wilbur Wright make their first powered flights in the United Kingdom?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Bracia Wright polecieli po raz pierwszy w 1903 r. w Kitty Hawk w Karolinie Północnej (USA).",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-039",
+  "type": "choice",
+  "level": 2,
+  "q": "Did the British scientist Tim Berners-Lee invent the World Wide Web?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Tim Berners-Lee wynalazł World Wide Web w CERN pod koniec lat 80.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-040",
+  "type": "choice",
+  "level": 3,
+  "q": "Has the American swimmer Michael Phelps won fewer than ten Olympic gold medals?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Michael Phelps wygrał 23 złote medale olimpijskie – to rekord wszech czasów.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-041",
+  "type": "choice",
+  "level": 1,
+  "q": "Has the American actor Tom Hanks won two Academy Awards for Best Actor?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Tom Hanks dostał Oscara dla najlepszego aktora za role w \"Filadelfii\" i \"Forreście Gumpie\".",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-042",
+  "type": "choice",
+  "level": 2,
+  "q": "Did the American entrepreneur Mark Zuckerberg found the video platform YouTube?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Zuckerberg założył Facebooka; YouTube założyli w 2005 roku Chad Hurley, Steve Chen i Jawed Karim.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-043",
+  "type": "choice",
+  "level": 2,
+  "q": "Is the Canadian city of Halifax situated on the Atlantic coast?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Halifax, stolica prowincji Nowa Szkocja, leży nad Oceanem Atlantyckim.",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-044",
+  "type": "choice",
+  "level": 3,
+  "q": "Is Lake Louise in the Canadian province of Ontario?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Lake Louise leży w prowincji Alberta, w Parku Narodowym Banff.",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-045",
+  "type": "choice",
+  "level": 2,
+  "q": "Is the Canadian city of Calgary famous for its annual Stampede festival?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Calgary Stampede to coroczny festiwal rodeo w Calgary w prowincji Alberta.",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-046",
+  "type": "choice",
+  "level": 3,
+  "q": "Is Montreal the largest city in Canada?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Największym miastem Kanady jest Toronto, a nie Montreal.",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-047",
+  "type": "choice",
+  "level": 2,
+  "q": "Benjamin Franklin is remembered for his experiments with ...",
+  "options": [
+   "electricity",
+   "radioactivity",
+   "nuclear energy",
+   "steam power"
+  ],
+  "answer": 0,
+  "explain": "Franklin prowadził słynne doświadczenia z elektrycznością (m.in. wynalazł piorunochron).",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-048",
+  "type": "choice",
+  "level": 2,
+  "q": "The novel \"Wuthering Heights\" was written by ...",
+  "options": [
+   "Charlotte Brontë",
+   "Jane Austen",
+   "Emily Brontë",
+   "George Eliot"
+  ],
+  "answer": 2,
+  "explain": "\"Wichrowe Wzgórza\" napisała Emily Brontë; \"Dziwne losy Jane Eyre\" – jej siostra Charlotte.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-049",
+  "type": "choice",
+  "level": 2,
+  "q": "Admiral Horatio Nelson died during the Battle of ...",
+  "options": [
+   "Waterloo",
+   "Trafalgar",
+   "Hastings",
+   "Agincourt"
+  ],
+  "answer": 1,
+  "explain": "Nelson zginął w bitwie pod Trafalgarem w 1805 r.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-050",
+  "type": "choice",
+  "level": 2,
+  "q": "The American author Stephen King is best known for his ... novels.",
+  "options": [
+   "historical",
+   "romantic",
+   "detective",
+   "horror"
+  ],
+  "answer": 3,
+  "explain": "Stephen King jest autorem horrorów, m.in. \"Lśnienie\".",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-051",
+  "type": "choice",
+  "level": 2,
+  "q": "The British actor Tom Holland is best known for playing ...",
+  "options": [
+   "Spider-Man",
+   "Batman",
+   "Superman",
+   "Iron Man"
+  ],
+  "answer": 0,
+  "explain": "Tom Holland gra Spider-Mana w filmach Marvela.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-052",
+  "type": "choice",
+  "level": 3,
+  "q": "In 1992 the American astronaut Mae Jemison became the first African American woman to ...",
+  "options": [
+   "win a Nobel Prize",
+   "run for the US Senate",
+   "travel in a space shuttle",
+   "sail around the world alone"
+  ],
+  "answer": 2,
+  "explain": "Mae Jemison poleciała w kosmos promem Endeavour w 1992 roku jako pierwsza Afroamerykanka.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-053",
+  "type": "choice",
+  "level": 2,
+  "q": "Brisbane is the capital of the Australian state of ...",
+  "options": [
+   "Tasmania",
+   "Victoria",
+   "Western Australia",
+   "Queensland"
+  ],
+  "answer": 3,
+  "explain": "Brisbane to stolica stanu Queensland (Wielka Rafa Koralowa leży u jego wybrzeży).",
+  "req": [
+   "W4-AU"
+  ]
+ },
+ {
+  "id": "q-en-wkult-054",
+  "type": "choice",
+  "level": 3,
+  "q": "The Sydney Opera House was designed by the Danish architect ...",
+  "options": [
+   "Frank Gehry",
+   "Jørn Utzon",
+   "Norman Foster",
+   "Renzo Piano"
+  ],
+  "answer": 1,
+  "explain": "Operę w Sydney zaprojektował duński architekt Jørn Utzon.",
+  "req": [
+   "W4-AU"
+  ]
+ },
+ {
+  "id": "q-en-wkult-055",
+  "type": "choice",
+  "level": 1,
+  "q": "The Blue Mountains, famous for the rock formation called the Three Sisters, are in the Australian state of ...",
+  "options": [
+   "Victoria",
+   "New South Wales",
+   "Western Australia",
+   "Tasmania"
+  ],
+  "answer": 1,
+  "explain": "Góry Błękitne z formacją Three Sisters leżą w Nowej Południowej Walii, na zachód od Sydney.",
+  "req": [
+   "W4-AU"
+  ]
+ },
+ {
+  "id": "q-en-wkult-056",
+  "type": "choice",
+  "level": 3,
+  "q": "The Australian capital Canberra was chosen as a compromise between Sydney and ...",
+  "options": [
+   "Brisbane",
+   "Perth",
+   "Melbourne",
+   "Adelaide"
+  ],
+  "answer": 2,
+  "explain": "Canberrę wybrano na stolicę jako kompromis między dwoma największymi miastami: Sydney i Melbourne.",
+  "req": [
+   "W4-AU"
+  ]
+ },
+ {
+  "id": "q-en-wkult-057",
+  "type": "choice",
+  "level": 3,
+  "q": "The X-ray photographs taken by the British scientist Rosalind Franklin helped to reveal the structure of ...",
+  "options": [
+   "DNA",
+   "insulin",
+   "penicillin",
+   "the atom"
+  ],
+  "answer": 0,
+  "explain": "Zdjęcia rentgenowskie Rosalind Franklin pomogły ustalić strukturę DNA.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-058",
+  "type": "choice",
+  "level": 2,
+  "q": "Harriet Tubman is remembered for helping enslaved people to escape along the ...",
+  "options": [
+   "Transcontinental Railroad",
+   "Pacific Highway",
+   "Underground Railroad",
+   "Mississippi Canal"
+  ],
+  "answer": 2,
+  "explain": "Harriet Tubman pomagała niewolnikom uciekać Podziemną Koleją (Underground Railroad).",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-059",
+  "type": "choice",
+  "level": 2,
+  "q": "Boudica, a queen of the ancient Iceni tribe, led a revolt against the ... in Britain.",
+  "options": [
+   "Normans",
+   "Romans",
+   "Vikings",
+   "Saxons"
+  ],
+  "answer": 1,
+  "explain": "Królowa Boudika stanęła na czele powstania przeciwko Rzymianom w Brytanii około roku 60 n.e.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-060",
+  "type": "choice",
+  "level": 1,
+  "q": "Simone Biles, who has won many Olympic medals, is a famous American ...",
+  "options": [
+   "swimmer",
+   "sprinter",
+   "skater",
+   "gymnast"
+  ],
+  "answer": 3,
+  "explain": "Simone Biles to amerykańska gimnastyczka.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-061",
+  "type": "choice",
+  "level": 2,
+  "q": "The British singer-songwriter Ed Sheeran is the author of the song ...",
+  "options": [
+   "Hello",
+   "Happy",
+   "Shape of You",
+   "Roar"
+  ],
+  "answer": 2,
+  "explain": "\"Shape of You\" napisał i nagrał Ed Sheeran; \"Hello\" to piosenka Adele.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-062",
+  "type": "choice",
+  "level": 3,
+  "q": "The first book about Harry Potter, written by J. K. Rowling, was published in ...",
+  "options": [
+   "1997",
+   "1990",
+   "2001",
+   "2005"
+  ],
+  "answer": 0,
+  "explain": "\"Harry Potter and the Philosopher's Stone\" ukazał się w 1997 r.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-063",
+  "type": "choice",
+  "level": 2,
+  "q": "The Māori name for New Zealand, Aotearoa, is usually translated as the land of the long white ...",
+  "options": [
+   "cloud",
+   "mountain",
+   "island",
+   "shore"
+  ],
+  "answer": 0,
+  "explain": "Aotearoa tłumaczy się zwykle jako „kraj długiej białej chmury”.",
+  "req": [
+   "W4-NZ"
+  ]
+ },
+ {
+  "id": "q-en-wkult-064",
+  "type": "choice",
+  "level": 3,
+  "q": "Milford Sound, a famous fjord, is situated on the ... Island of New Zealand.",
+  "options": [
+   "North",
+   "Stewart",
+   "Chatham",
+   "South"
+  ],
+  "answer": 3,
+  "explain": "Milford Sound leży w Fiordland na Wyspie Południowej.",
+  "req": [
+   "W4-NZ"
+  ]
+ },
+ {
+  "id": "q-en-wkult-065",
+  "type": "choice",
+  "level": 2,
+  "q": "Alcatraz, the former prison island, lies in the bay near the city of ...",
+  "options": [
+   "Los Angeles",
+   "Seattle",
+   "San Francisco",
+   "San Diego"
+  ],
+  "answer": 2,
+  "explain": "Alcatraz znajduje się w zatoce San Francisco.",
+  "req": [
+   "SGEO"
+  ]
+ },
+ {
+  "id": "q-en-wkult-066",
+  "type": "choice",
+  "level": 2,
+  "q": "Death Valley, one of the hottest places on Earth, lies mainly in the US state of ...",
+  "options": [
+   "Arizona",
+   "California",
+   "Colorado",
+   "New Mexico"
+  ],
+  "answer": 1,
+  "explain": "Dolina Śmierci leży głównie w Kalifornii (niewielka część w Nevadzie).",
+  "req": [
+   "SGEO"
+  ]
+ },
+ {
+  "id": "q-en-wkult-067",
+  "type": "choice",
+  "level": 2,
+  "q": "Was Elizabeth Fry known for her work to improve conditions in British prisons?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Elizabeth Fry (1780–1845) była kwakierką i reformatorką więziennictwa, działała m.in. w więzieniu Newgate.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-068",
+  "type": "choice",
+  "level": 2,
+  "q": "Was Samuel Morse, the inventor of the Morse code, a British engineer?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Samuel Morse był Amerykaninem (urodził się w Massachusetts) – malarzem i wynalazcą telegrafu.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-069",
+  "type": "choice",
+  "level": 2,
+  "q": "Was the railway pioneer George Stephenson born in Scotland?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "George Stephenson urodził się w Wylam w Northumberland w Anglii.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-070",
+  "type": "choice",
+  "level": 2,
+  "q": "Was the British singer Adele born in Birmingham?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Adele urodziła się w Tottenham, w północnym Londynie.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-071",
+  "type": "choice",
+  "level": 2,
+  "q": "Did the British naturalist David Attenborough narrate the television series \"Planet Earth\"?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "David Attenborough był narratorem serialu dokumentalnego \"Planet Earth\".",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-072",
+  "type": "choice",
+  "level": 3,
+  "q": "Was the American singer Taylor Swift born in the state of Pennsylvania?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Taylor Swift urodziła się w West Reading w Pensylwanii.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-073",
+  "type": "choice",
+  "level": 2,
+  "q": "Is Whistler, a famous ski resort that hosted events of the 2010 Winter Olympics, situated in British Columbia?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Whistler leży w Kolumbii Brytyjskiej niedaleko Vancouver; podczas igrzysk w 2010 roku odbywały się tam zawody narciarskie.",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-074",
+  "type": "choice",
+  "level": 2,
+  "q": "Is the Canadian territory of Nunavut situated in the far south of the country?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Nunavut leży w arktycznej północy Kanady.",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-075",
+  "type": "choice",
+  "level": 2,
+  "q": "Is the Australian city of Perth located on the east coast of the country?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Perth leży na zachodnim wybrzeżu Australii, nad Oceanem Indyjskim.",
+  "req": [
+   "W4-AU"
+  ]
+ },
+ {
+  "id": "q-en-wkult-076",
+  "type": "choice",
+  "level": 1,
+  "q": "Is Tasmania an island that belongs to Australia?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Tasmania jest wyspą i jednym ze stanów Australii, leży na południe od kontynentu.",
+  "req": [
+   "W4-AU"
+  ]
+ },
+ {
+  "id": "q-en-wkult-077",
+  "type": "choice",
+  "level": 2,
+  "q": "Is Groundhog Day celebrated in the United States and Canada in February?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Dzień Świstaka obchodzi się 2 lutego (np. Punxsutawney Phil w Pensylwanii).",
+  "req": [
+   "RHOL"
+  ]
+ },
+ {
+  "id": "q-en-wkult-078",
+  "type": "choice",
+  "level": 3,
+  "q": "Is the Edinburgh Festival Fringe usually held in January?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Festiwal Edinburgh Fringe odbywa się zwykle w sierpniu.",
+  "req": [
+   "RHOL"
+  ]
+ },
+ {
+  "id": "q-en-wkult-079",
+  "type": "choice",
+  "level": 2,
+  "q": "The English film director Alfred Hitchcock was nicknamed the Master of ...",
+  "options": [
+   "Comedy",
+   "Suspense",
+   "Fantasy",
+   "Animation"
+  ],
+  "answer": 1,
+  "explain": "Hitchcock, twórca „Psychozy” i „Ptaków”, nazywany był Mistrzem Suspensu (Master of Suspense).",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-080",
+  "type": "choice",
+  "level": 2,
+  "q": "The two main islands of New Zealand are separated by the ... Strait.",
+  "options": [
+   "Bass",
+   "Torres",
+   "Cook",
+   "Magellan"
+  ],
+  "answer": 2,
+  "explain": "Cieśnina Cooka oddziela Wyspę Północną od Południowej; Cieśnina Bassa leży między Australią a Tasmanią.",
+  "req": [
+   "W4-NZ"
+  ]
+ },
+ {
+  "id": "q-en-wkult-081",
+  "type": "choice",
+  "level": 3,
+  "q": "Lewis Hamilton won his first Formula 1 world title in 2008 driving for ...",
+  "options": [
+   "McLaren",
+   "Ferrari",
+   "Red Bull",
+   "Williams"
+  ],
+  "answer": 0,
+  "explain": "Brytyjski kierowca zdobył pierwszy tytuł w 2008 roku w barwach McLarena.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-082",
+  "type": "choice",
+  "level": 2,
+  "q": "Land's End, the most westerly point of mainland England, lies in the county of ...",
+  "options": [
+   "Cornwall",
+   "Devon",
+   "Kent",
+   "Somerset"
+  ],
+  "answer": 0,
+  "explain": "Land's End leży na końcu półwyspu w Kornwalii.",
+  "req": [
+   "SGEO"
+  ]
+ },
+ {
+  "id": "q-en-wkult-083",
+  "type": "choice",
+  "level": 2,
+  "q": "The British campaigner Emmeline Pankhurst led the suffragettes, who fought for women's right to ...",
+  "options": [
+   "study at universities",
+   "own a business",
+   "vote in elections",
+   "join the army"
+  ],
+  "answer": 2,
+  "explain": "Suffragetki walczyły o prawa wyborcze kobiet.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-084",
+  "type": "choice",
+  "level": 3,
+  "q": "Bill Gates, born in Seattle, co-founded the software company Microsoft together with ...",
+  "options": [
+   "Steve Jobs",
+   "Larry Page",
+   "Jeff Bezos",
+   "Paul Allen"
+  ],
+  "answer": 3,
+  "explain": "Microsoft założyli w 1975 roku Bill Gates i Paul Allen.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-085",
+  "type": "choice",
+  "level": 2,
+  "q": "The Waitomo Caves in New Zealand are famous for their ...",
+  "options": [
+   "bat colonies",
+   "gold mines",
+   "hot pools",
+   "glowworms"
+  ],
+  "answer": 3,
+  "explain": "Jaskinie Waitomo są znane ze świecących larw (glowworms) rozświetlających sklepienia.",
+  "req": [
+   "W4-NZ"
+  ]
+ },
+ {
+  "id": "q-en-wkult-086",
+  "type": "choice",
+  "level": 2,
+  "q": "King Henry VIII's second wife, Anne Boleyn, was the mother of the future Queen ...",
+  "options": [
+   "Victoria",
+   "Elizabeth I",
+   "Mary Tudor",
+   "Lady Jane Grey"
+  ],
+  "answer": 1,
+  "explain": "Anna Boleyn była drugą żoną Henryka VIII i matką Elżbiety I; matką Marii Tudor była Katarzyna Aragońska.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-087",
+  "type": "choice",
+  "level": 1,
+  "q": "The American television host Oprah Winfrey is famous for her long-running ... show.",
+  "options": [
+   "cookery",
+   "talk",
+   "quiz",
+   "news"
+  ],
+  "answer": 1,
+  "explain": "Oprah Winfrey prowadziła przez wiele lat popularny talk-show.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-088",
+  "type": "choice",
+  "level": 2,
+  "q": "Yosemite National Park, known for its granite cliffs and giant waterfalls, is in the American state of ...",
+  "options": [
+   "California",
+   "Colorado",
+   "Washington",
+   "Wyoming"
+  ],
+  "answer": 0,
+  "explain": "Park Yosemite leży w Górach Sierra Nevada w Kalifornii.",
+  "req": [
+   "SGEO"
+  ]
+ },
+ {
+  "id": "q-en-wkult-089",
+  "type": "choice",
+  "level": 2,
+  "q": "The first President of the United States, George Washington, is shown on the ... dollar bill.",
+  "options": [
+   "five",
+   "ten",
+   "twenty",
+   "one"
+  ],
+  "answer": 3,
+  "explain": "Na banknocie jednodolarowym jest Washington (Lincoln – 5, Hamilton – 10, Jackson – 20 dolarów).",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-090",
+  "type": "choice",
+  "level": 2,
+  "q": "The Great Dividing Range runs along the ... coast of Australia.",
+  "options": [
+   "west",
+   "east",
+   "north",
+   "south"
+  ],
+  "answer": 1,
+  "explain": "Wielkie Góry Wododziałowe ciągną się wzdłuż wschodniego wybrzeża Australii.",
+  "req": [
+   "W4-AU"
+  ]
+ },
+ {
+  "id": "q-en-wkult-091",
+  "type": "choice",
+  "level": 2,
+  "q": "The American singer Beyoncé first became famous as a member of the group Destiny's ...",
+  "options": [
+   "Angels",
+   "Dream",
+   "Voice",
+   "Child"
+  ],
+  "answer": 3,
+  "explain": "Beyoncé zaczynała w grupie Destiny's Child.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-092",
+  "type": "choice",
+  "level": 2,
+  "q": "In Britain, practical jokes on 1 April are traditionally played only until ...",
+  "options": [
+   "midday",
+   "sunset",
+   "midnight",
+   "breakfast"
+  ],
+  "answer": 0,
+  "explain": "Zgodnie z tradycją żarty primaaprilisowe w Wielkiej Brytanii robi się do południa.",
+  "req": [
+   "RHOL"
+  ]
+ },
+ {
+  "id": "q-en-wkult-093",
+  "type": "choice",
+  "level": 2,
+  "q": "Ada Lovelace, the daughter of the poet Lord Byron, is often called the first computer ...",
+  "options": [
+   "inventor",
+   "programmer",
+   "engineer",
+   "manufacturer"
+  ],
+  "answer": 1,
+  "explain": "Ada Lovelace napisała pierwszy algorytm dla maszyny analitycznej Babbage'a.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-094",
+  "type": "choice",
+  "level": 2,
+  "q": "Stephen Hawking, born in Oxford, wrote the bestselling book \"A Brief History of ...\"",
+  "options": [
+   "Life",
+   "Space",
+   "Time",
+   "Light"
+  ],
+  "answer": 2,
+  "explain": "Hawking napisał „Krótką historię czasu” (A Brief History of Time).",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-095",
+  "type": "choice",
+  "level": 3,
+  "q": "The Twelve Apostles, a group of limestone rock stacks along the Great Ocean Road, can be seen in the Australian state of ...",
+  "options": [
+   "Queensland",
+   "Tasmania",
+   "Victoria",
+   "South Australia"
+  ],
+  "answer": 2,
+  "explain": "Dwunastu Apostołów znajduje się przy Great Ocean Road w stanie Wiktoria.",
+  "req": [
+   "W4-AU"
+  ]
+ },
+ {
+  "id": "q-en-wkult-096",
+  "type": "choice",
+  "level": 3,
+  "q": "Trooping the Colour, a military parade in London marking the official birthday of the British monarch, is held in ...",
+  "options": [
+   "May",
+   "June",
+   "September",
+   "December"
+  ],
+  "answer": 1,
+  "explain": "Trooping the Colour odbywa się w czerwcu (oficjalne urodziny monarchy; faktyczna data urodzin bywa inna).",
+  "req": [
+   "RHOL"
+  ]
+ },
+ {
+  "id": "q-en-wkult-097",
+  "type": "choice",
+  "level": 1,
+  "q": "Beatrix Potter wrote and illustrated the story of Peter ...",
+  "options": [
+   "Rabbit",
+   "Mouse",
+   "Fox",
+   "Squirrel"
+  ],
+  "answer": 0,
+  "explain": "Beatrix Potter jest autorką „Piotrusia Królika” (The Tale of Peter Rabbit).",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-098",
+  "type": "choice",
+  "level": 2,
+  "q": "The American director Steven Spielberg made the 1982 film about a friendly alien called ...",
+  "options": [
+   "E.T.",
+   "Avatar",
+   "Starman",
+   "Yoda"
+  ],
+  "answer": 0,
+  "explain": "Spielberg wyreżyserował „E.T.” (1982).",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-099",
+  "type": "choice",
+  "level": 1,
+  "q": "Is Vancouver, a major Canadian port, situated on the Pacific coast?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Vancouver leży nad Pacyfikiem w Kolumbii Brytyjskiej.",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-100",
+  "type": "choice",
+  "level": 2,
+  "q": "Did the American basketball player Michael Jordan spend most of his career with the Boston Celtics?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Jordan grał głównie w Chicago Bulls.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-101",
+  "type": "choice",
+  "level": 2,
+  "q": "Did the American writer Ernest Hemingway write the novel \"The Great Gatsby\"?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "„Wielkiego Gatsby'ego” napisał F. Scott Fitzgerald; Hemingway jest autorem m.in. „Starego człowieka i morza”.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-102",
+  "type": "choice",
+  "level": 2,
+  "q": "Is Banff National Park, known for its turquoise lakes, situated in the Canadian province of Alberta?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Banff leży w Górach Skalistych w prowincji Alberta.",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-103",
+  "type": "choice",
+  "level": 2,
+  "q": "Is the American entrepreneur Jeff Bezos the founder of Amazon?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Jeff Bezos założył Amazon w 1994 roku.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-104",
+  "type": "choice",
+  "level": 1,
+  "q": "Did Queen Victoria rule Britain during the Second World War?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Wiktoria panowała w latach 1837–1901; w czasie II wojny światowej królem był Jerzy VI.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-105",
+  "type": "choice",
+  "level": 3,
+  "q": "Is Toronto, the largest city in Canada, situated on the shore of Lake Ontario?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Toronto leży nad północnym brzegiem jeziora Ontario.",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-106",
+  "type": "choice",
+  "level": 2,
+  "q": "Are the Rocky Mountains situated in the east of Canada?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Góry Skaliste leżą na zachodzie Kanady.",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-107",
+  "type": "choice",
+  "level": 2,
+  "q": "Did the British doctor Edward Jenner develop the first vaccine against polio?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Jenner opracował szczepionkę przeciw ospie prawdziwej (smallpox), nie polio.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-108",
+  "type": "choice",
+  "level": 2,
+  "q": "Is the American actor Leonardo DiCaprio the star of the film \"Titanic\"?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "DiCaprio zagrał główną rolę (Jack) w „Titanicu” (1997).",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-109",
+  "type": "choice",
+  "level": 2,
+  "q": "Was the British chef Jamie Oliver born in Australia?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Jamie Oliver urodził się w Anglii (Clavering, Essex).",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-110",
+  "type": "choice",
+  "level": 1,
+  "q": "Did Walt Disney create the cartoon character Mickey Mouse?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Myszkę Miki stworzyli Walt Disney i Ub Iwerks (1928).",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-111",
+  "type": "choice",
+  "level": 2,
+  "q": "In 1588 the fleet of Queen Elizabeth I defeated the Spanish ... sent by King Philip II.",
+  "options": [
+   "Alliance",
+   "Armada",
+   "Legion",
+   "Treaty"
+  ],
+  "answer": 1,
+  "explain": "W 1588 roku flota Elżbiety I pokonała hiszpańską Wielką Armadę wysłaną przez Filipa II.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-112",
+  "type": "choice",
+  "level": 2,
+  "q": "The Scottish engineer James Watt became famous for greatly improving the ... engine.",
+  "options": [
+   "petrol",
+   "diesel",
+   "jet",
+   "steam"
+  ],
+  "answer": 3,
+  "explain": "James Watt ulepszył maszynę parową, co przyspieszyło rewolucję przemysłową.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-113",
+  "type": "choice",
+  "level": 2,
+  "q": "In 1927 the American pilot Charles Lindbergh made the first solo non-stop flight across the Atlantic from New York to ...",
+  "options": [
+   "Paris",
+   "Rome",
+   "Vienna",
+   "Madrid"
+  ],
+  "answer": 0,
+  "explain": "Charles Lindbergh w 1927 roku poleciał samotnie bez lądowania z Nowego Jorku do Paryża.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-114",
+  "type": "choice",
+  "level": 1,
+  "q": "The American actress Jennifer Lawrence became famous for playing Katniss Everdeen in the film series \"The Hunger ...\".",
+  "options": [
+   "Trials",
+   "Games",
+   "Wars",
+   "Tales"
+  ],
+  "answer": 1,
+  "explain": "Jennifer Lawrence zagrała Katniss Everdeen w serii „Igrzyska śmierci” (The Hunger Games).",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-115",
+  "type": "choice",
+  "level": 2,
+  "q": "The British diver Tom Daley won his first Olympic gold medal at the Games held in ...",
+  "options": [
+   "Beijing",
+   "Rio",
+   "Tokyo",
+   "London"
+  ],
+  "answer": 2,
+  "explain": "Tom Daley zdobył pierwsze olimpijskie złoto w Tokio (igrzyska 2020, rozegrane w 2021 roku).",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-116",
+  "type": "choice",
+  "level": 3,
+  "q": "The American basketball star Stephen Curry, famous for his three-point shooting, won several championships with the Golden State ...",
+  "options": [
+   "Warriors",
+   "Mavericks",
+   "Bucks",
+   "Heat"
+  ],
+  "answer": 0,
+  "explain": "Stephen Curry zdobył z Golden State Warriors cztery mistrzostwa NBA (2015, 2017, 2018, 2022).",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-117",
+  "type": "choice",
+  "level": 3,
+  "q": "Christchurch, the largest city on the South Island of New Zealand, lies on the ... coast of the island.",
+  "options": [
+   "north",
+   "west",
+   "south",
+   "east"
+  ],
+  "answer": 3,
+  "explain": "Christchurch leży na wschodnim wybrzeżu Wyspy Południowej, na Nizinie Canterbury.",
+  "req": [
+   "W4-NZ"
+  ]
+ },
+ {
+  "id": "q-en-wkult-118",
+  "type": "choice",
+  "level": 1,
+  "q": "The kiwi, the national symbol of New Zealand, is a bird that cannot ...",
+  "options": [
+   "swim",
+   "sing",
+   "fly",
+   "run"
+  ],
+  "answer": 2,
+  "explain": "Kiwi to nielot, symbol Nowej Zelandii.",
+  "req": [
+   "W4-NZ"
+  ]
+ },
+ {
+  "id": "q-en-wkult-119",
+  "type": "choice",
+  "level": 2,
+  "q": "The White Cliffs of Dover face the English Channel; on the other side of it lies ...",
+  "options": [
+   "Belgium",
+   "Ireland",
+   "Spain",
+   "France"
+  ],
+  "answer": 3,
+  "explain": "Po drugiej stronie Kanału La Manche od Dover leży Francja.",
+  "req": [
+   "SGEO"
+  ]
+ },
+ {
+  "id": "q-en-wkult-120",
+  "type": "choice",
+  "level": 2,
+  "q": "The Everglades, a huge national park with swamps and alligators, is in the American state of ...",
+  "options": [
+   "Florida",
+   "Louisiana",
+   "Georgia",
+   "Texas"
+  ],
+  "answer": 0,
+  "explain": "Park Narodowy Everglades leży na południu Florydy.",
+  "req": [
+   "SGEO"
+  ]
+ },
+ {
+  "id": "q-en-wkult-121",
+  "type": "choice",
+  "level": 2,
+  "q": "The British actor Daniel Craig first played James Bond in the film ...",
+  "options": [
+   "Skyfall",
+   "Casino Royale",
+   "Goldfinger",
+   "Quantum of Solace"
+  ],
+  "answer": 1,
+  "explain": "Daniel Craig zadebiutował jako Bond w „Casino Royale” (2006); pozostałe tytuły to późniejsze lub starsze filmy o Bondzie.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-122",
+  "type": "choice",
+  "level": 3,
+  "q": "The street artist Banksy, whose real name is not officially known, is generally believed to come from the English city of ...",
+  "options": [
+   "Leeds",
+   "Bristol",
+   "Norwich",
+   "Brighton"
+  ],
+  "answer": 1,
+  "explain": "Najczęściej uważa się, że Banksy pochodzi z Bristolu, gdzie powstały jego pierwsze murale.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-123",
+  "type": "choice",
+  "level": 2,
+  "q": "Barack Obama, the 44th President of the United States, was born in the state of ...",
+  "options": [
+   "Illinois",
+   "Kansas",
+   "Hawaii",
+   "Texas"
+  ],
+  "answer": 2,
+  "explain": "Obama urodził się w Honolulu na Hawajach; Illinois to stan, w którym rozpoczął karierę polityczną.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-124",
+  "type": "choice",
+  "level": 2,
+  "q": "The English architect Christopher Wren rebuilt many London churches after the Great Fire and designed St ... Cathedral.",
+  "options": [
+   "Peter's",
+   "Mark's",
+   "George's",
+   "Paul's"
+  ],
+  "answer": 3,
+  "explain": "Christopher Wren zaprojektował katedrę św. Pawła w Londynie po pożarze w 1666 roku.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-125",
+  "type": "choice",
+  "level": 2,
+  "q": "In 1912 the British explorer Robert Falcon Scott reached the ... only to find that a Norwegian team had arrived first.",
+  "options": [
+   "North Pole",
+   "South Pole",
+   "summit of Everest",
+   "Antarctic coast"
+  ],
+  "answer": 1,
+  "explain": "Scott dotarł na biegun południowy, ale wyprzedził go Roald Amundsen.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-126",
+  "type": "choice",
+  "level": 2,
+  "q": "Harriet Beecher Stowe, a famous American author, wrote the anti-slavery novel \"Uncle Tom's ...\"",
+  "options": [
+   "Castle",
+   "Island",
+   "Cabin",
+   "Farm"
+  ],
+  "answer": 2,
+  "explain": "„Uncle Tom's Cabin” (Chata wuja Toma) to powieść Harriet Beecher Stowe przeciw niewolnictwu.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-127",
+  "type": "choice",
+  "level": 2,
+  "q": "Adelaide is the capital of the Australian state of ...",
+  "options": [
+   "South Australia",
+   "Western Australia",
+   "Tasmania",
+   "Queensland"
+  ],
+  "answer": 0,
+  "explain": "Adelaide jest stolicą stanu Australia Południowa.",
+  "req": [
+   "W4-AU"
+  ]
+ },
+ {
+  "id": "q-en-wkult-128",
+  "type": "choice",
+  "level": 3,
+  "q": "Kakadu National Park, known for its wetlands, crocodiles and ancient Aboriginal rock art, lies in ...",
+  "options": [
+   "the Northern Territory",
+   "Western Australia",
+   "South Australia",
+   "the Cape York Peninsula"
+  ],
+  "answer": 0,
+  "explain": "Kakadu leży na północy Australii, w Terytorium Północnym (to terytorium, nie stan); Cape York leży w Queenslandzie.",
+  "req": [
+   "W4-AU"
+  ]
+ },
+ {
+  "id": "q-en-wkult-129",
+  "type": "choice",
+  "level": 3,
+  "q": "Every year on Shrove Tuesday the women of the English town of Olney run a race while carrying a ...",
+  "options": [
+   "tea tray",
+   "basket",
+   "wheelbarrow",
+   "frying pan"
+  ],
+  "answer": 3,
+  "explain": "W Olney (Buckinghamshire) biegnie się z patelnią i przewraca naleśniki w trakcie wyścigu.",
+  "req": [
+   "RHOL"
+  ]
+ },
+ {
+  "id": "q-en-wkult-130",
+  "type": "choice",
+  "level": 2,
+  "q": "Every year before Thanksgiving the President of the United States traditionally \"pardons\" a ...",
+  "options": [
+   "turkey",
+   "goose",
+   "pumpkin",
+   "chicken"
+  ],
+  "answer": 0,
+  "explain": "Prezydent USA „ułaskawia” indyka przed Świętem Dziękczynienia – to współczesna tradycja.",
+  "req": [
+   "RHOL"
+  ]
+ },
+ {
+  "id": "q-en-wkult-131",
+  "type": "choice",
+  "level": 3,
+  "q": "Did the English physician William Harvey describe how blood circulates around the human body?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "William Harvey opisał krążenie krwi w 1628 roku w dziele „De Motu Cordis”.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-132",
+  "type": "choice",
+  "level": 2,
+  "q": "Is Vancouver the capital of the Canadian province of British Columbia?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Stolicą Kolumbii Brytyjskiej jest Victoria; Vancouver jest największym miastem prowincji.",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-133",
+  "type": "choice",
+  "level": 3,
+  "q": "Is Mount Logan, in the Yukon, the highest mountain in Canada?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Mount Logan (ok. 5959 m) w Jukonie jest najwyższą górą Kanady.",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-134",
+  "type": "choice",
+  "level": 2,
+  "q": "Did the Welsh-born actor Anthony Hopkins play Hannibal Lecter in \"The Silence of the Lambs\"?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Hopkins zagrał Hannibala Lectera i dostał za tę rolę Oscara; urodził się w Walii.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-135",
+  "type": "choice",
+  "level": 1,
+  "q": "Is the actor Daniel Radcliffe, who played Harry Potter, an American?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Daniel Radcliffe jest Brytyjczykiem, urodził się w Londynie.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-136",
+  "type": "choice",
+  "level": 3,
+  "q": "Is the River Severn the longest river in the United Kingdom?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Severn (ok. 354 km) jest najdłuższą rzeką Wielkiej Brytanii; Tamiza jest najdłuższa wyłącznie w Anglii.",
+  "req": [
+   "SGEO"
+  ]
+ },
+ {
+  "id": "q-en-wkult-137",
+  "type": "choice",
+  "level": 2,
+  "q": "Was the American writer Edgar Allan Poe born in London?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Poe urodził się w Bostonie w USA; jest autorem m.in. wiersza „The Raven”.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-138",
+  "type": "choice",
+  "level": 2,
+  "q": "Is the pop star Billie Eilish a British singer?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Billie Eilish jest Amerykanką, urodziła się w Los Angeles.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-139",
+  "type": "choice",
+  "level": 1,
+  "q": "Did the English poet William Wordsworth write the famous poem about daffodils?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Wordsworth napisał wiersz „I wandered lonely as a cloud”, zwany też „Daffodils”.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-140",
+  "type": "choice",
+  "level": 2,
+  "q": "Did the American author Harper Lee write the novel \"Of Mice and Men\"?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "„Of Mice and Men” napisał John Steinbeck; Harper Lee jest autorką „Zabić drozda”.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-141",
+  "type": "choice",
+  "level": 2,
+  "q": "Is Newfoundland the setting of the novel \"Anne of Green Gables\"?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Akcja powieści Lucy Maud Montgomery rozgrywa się na Wyspie Księcia Edwarda (Prince Edward Island), a nie na Nowej Fundlandii.",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-142",
+  "type": "choice",
+  "level": 2,
+  "q": "Is the Isle of Wight situated off the south coast of England?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Wyspa Wight leży u południowych wybrzeży Anglii, w kanale La Manche.",
+  "req": [
+   "SGEO"
+  ]
+ },
+ {
+  "id": "q-en-wkult-143",
+  "type": "choice",
+  "level": 3,
+  "q": "The British surgeon Joseph Lister became famous for introducing ... into hospital operations.",
+  "options": [
+   "antiseptic methods",
+   "X-ray machines",
+   "blood transfusions",
+   "general anaesthetics"
+  ],
+  "answer": 0,
+  "explain": "Lister wprowadził antyseptykę (m.in. kwas karbolowy) w chirurgii, co ograniczyło zakażenia.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-144",
+  "type": "choice",
+  "level": 2,
+  "q": "The Jamaican-born nurse Mary Seacole helped wounded soldiers in the ... War.",
+  "options": [
+   "Boer",
+   "Napoleonic",
+   "Crimean",
+   "Falklands"
+  ],
+  "answer": 2,
+  "explain": "Mary Seacole opiekowała się rannymi żołnierzami w czasie wojny krymskiej.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-145",
+  "type": "choice",
+  "level": 2,
+  "q": "In the sixteenth century, the English sea captain Sir Francis Drake sailed round the world in a ship called the Golden ... .",
+  "options": [
+   "Hind",
+   "Hope",
+   "Star",
+   "Arrow"
+  ],
+  "answer": 0,
+  "explain": "Francis Drake opłynął świat w latach 1577–1580 na statku Golden Hind.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-146",
+  "type": "choice",
+  "level": 2,
+  "q": "The American actor Brad Pitt won an Academy Award for his role in the film \"Once Upon a Time … in ...\".",
+  "options": [
+   "Hollywood",
+   "Manhattan",
+   "Chicago",
+   "Texas"
+  ],
+  "answer": 0,
+  "explain": "Brad Pitt dostał Oscara za rolę drugoplanową w filmie „Pewnego razu… w Hollywood” (2019).",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-147",
+  "type": "choice",
+  "level": 2,
+  "q": "The British comedian Rowan Atkinson became world-famous for creating the character of Mr ... .",
+  "options": [
+   "Bond",
+   "Bean",
+   "Brown",
+   "Blue"
+  ],
+  "answer": 1,
+  "explain": "Rowan Atkinson stworzył i zagrał postać Mr. Beana, bohatera niemal niemej komedii.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-148",
+  "type": "choice",
+  "level": 2,
+  "q": "In the film \"The Devil Wears ...\", Meryl Streep played the powerful editor of a fashion magazine.",
+  "options": [
+   "Chanel",
+   "Gucci",
+   "Prada",
+   "Dior"
+  ],
+  "answer": 2,
+  "explain": "Meryl Streep zagrała redaktor naczelną magazynu o modzie w filmie „Diabeł ubiera się u Prady”.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-149",
+  "type": "choice",
+  "level": 3,
+  "q": "Lake Taupō, the largest lake in New Zealand, was formed by a huge ancient ... .",
+  "options": [
+   "earthquake",
+   "glacier",
+   "meteorite impact",
+   "volcanic eruption"
+  ],
+  "answer": 3,
+  "explain": "Jezioro Taupō wypełnia dużą kalderę, czyli zapadlisko po gigantycznej erupcji wulkanicznej.",
+  "req": [
+   "W4-NZ"
+  ]
+ },
+ {
+  "id": "q-en-wkult-150",
+  "type": "choice",
+  "level": 2,
+  "q": "The Hobbiton Movie Set, built for \"The Lord of the Rings\" films, is on the ... Island of New Zealand.",
+  "options": [
+   "South",
+   "Stewart",
+   "Chatham",
+   "North"
+  ],
+  "answer": 3,
+  "explain": "Hobbiton leży w pobliżu Matamata na Wyspie Północnej.",
+  "req": [
+   "W4-NZ"
+  ]
+ },
+ {
+  "id": "q-en-wkult-151",
+  "type": "choice",
+  "level": 3,
+  "q": "The world's largest sand island lies off the coast of the Australian state of ...",
+  "options": [
+   "Victoria",
+   "Queensland",
+   "Western Australia",
+   "Tasmania"
+  ],
+  "answer": 1,
+  "explain": "Największa wyspa piaszczysta świata (Fraser Island, obecnie też K'gari) leży przy wybrzeżu stanu Queensland.",
+  "req": [
+   "W4-AU"
+  ]
+ },
+ {
+  "id": "q-en-wkult-152",
+  "type": "choice",
+  "level": 2,
+  "q": "Rottnest Island, famous for its small friendly quokkas, lies off the coast of the Australian state of ... .",
+  "options": [
+   "South Australia",
+   "Western Australia",
+   "New South Wales",
+   "Victoria"
+  ],
+  "answer": 1,
+  "explain": "Rottnest Island leży u wybrzeży Australii Zachodniej, niedaleko Perth; żyją tam kokaczki krótkoogoniaste (quokki).",
+  "req": [
+   "W4-AU"
+  ]
+ },
+ {
+  "id": "q-en-wkult-153",
+  "type": "choice",
+  "level": 2,
+  "q": "George Orwell, the author of \"Nineteen Eighty-Four\", also wrote the political story \"Animal ... \".",
+  "options": [
+   "Park",
+   "Farm",
+   "House",
+   "Kingdom"
+  ],
+  "answer": 1,
+  "explain": "Orwell napisał „Folwark zwierzęcy” (Animal Farm, 1945).",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-154",
+  "type": "choice",
+  "level": 3,
+  "q": "Mary Anning, who lived in Lyme Regis, became famous for finding ... of prehistoric reptiles.",
+  "options": [
+   "footprints",
+   "paintings",
+   "tools",
+   "fossils"
+  ],
+  "answer": 3,
+  "explain": "Mary Anning odkryła szkielety prehistorycznych gadów (m.in. ichtiozaura) na wybrzeżu Dorset.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-155",
+  "type": "choice",
+  "level": 3,
+  "q": "In 1476 William Caxton set up the first ... in England.",
+  "options": [
+   "printing press",
+   "university library",
+   "public school",
+   "post office"
+  ],
+  "answer": 0,
+  "explain": "William Caxton uruchomił pierwszą drukarnię w Anglii.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-156",
+  "type": "choice",
+  "level": 2,
+  "q": "Harry Styles became famous as a member of the British boy band ... .",
+  "options": [
+   "the Jonas Brothers",
+   "Take That",
+   "One Direction",
+   "the Backstreet Boys"
+  ],
+  "answer": 2,
+  "explain": "Harry Styles wypłynął w zespole One Direction (X Factor, 2010).",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-157",
+  "type": "choice",
+  "level": 2,
+  "q": "Emma Stone won an Oscar for her role in the musical film \"La La ... \".",
+  "options": [
+   "Land",
+   "Love",
+   "Life",
+   "Lord"
+  ],
+  "answer": 0,
+  "explain": "Emma Stone dostała Oscara za główną rolę w „La La Land” (2016).",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-158",
+  "type": "choice",
+  "level": 2,
+  "q": "The British pop singer Dua Lipa is the artist behind the hit song \"... \".",
+  "options": [
+   "Dance Monkey",
+   "Levitating",
+   "Bad Habits",
+   "Watermelon Sugar"
+  ],
+  "answer": 1,
+  "explain": "„Levitating” Dua Lipa to jeden z największych przebojów z albumu „Future Nostalgia”.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-159",
+  "type": "choice",
+  "level": 2,
+  "q": "Every autumn, tourists travel to the town of Churchill, on Hudson Bay in Manitoba, to watch wild ... .",
+  "options": [
+   "snow leopards",
+   "giant pandas",
+   "mountain gorillas",
+   "polar bears"
+  ],
+  "answer": 3,
+  "explain": "W okolicy Churchill w Manitobie turyści obserwują dzikie niedźwiedzie polarne.",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-160",
+  "type": "choice",
+  "level": 2,
+  "q": "Edmonton is the capital city of the Canadian province of ... .",
+  "options": [
+   "Ontario",
+   "Manitoba",
+   "Alberta",
+   "Saskatchewan"
+  ],
+  "answer": 2,
+  "explain": "Edmonton jest stolicą prowincji Alberta (Calgary to największe miasto).",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-161",
+  "type": "choice",
+  "level": 3,
+  "q": "The fire festival Up Helly Aa, celebrating the Viking past, takes place in the ... Islands.",
+  "options": [
+   "Shetland",
+   "Orkney",
+   "Channel",
+   "Scilly"
+  ],
+  "answer": 0,
+  "explain": "Up Helly Aa odbywa się w Lerwick i innych miejscowościach na Szetlandach.",
+  "req": [
+   "RHOL"
+  ]
+ },
+ {
+  "id": "q-en-wkult-162",
+  "type": "choice",
+  "level": 2,
+  "q": "In a traditional British Christmas pantomime, the role of the \"dame\", an older woman, is usually played by ... .",
+  "options": [
+   "a young girl",
+   "a male actor",
+   "a famous singer",
+   "the director"
+  ],
+  "answer": 1,
+  "explain": "W tradycji pantomimy rola dame jest grana przez mężczyznę w przerysowanym kostiumie.",
+  "req": [
+   "RHOL"
+  ]
+ },
+ {
+  "id": "q-en-wkult-163",
+  "type": "choice",
+  "level": 2,
+  "q": "Was Louisa May Alcott, the author of \"Little Women\", born in England?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Louisa May Alcott była Amerykanką, urodziła się w Pensylwanii.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-164",
+  "type": "choice",
+  "level": 2,
+  "q": "Did the English scientist Michael Faraday discover electromagnetic induction?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Faraday odkrył indukcję elektromagnetyczną w 1831 roku.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-165",
+  "type": "choice",
+  "level": 2,
+  "q": "Did the British-born film director Christopher Nolan direct \"Inception\"?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Christopher Nolan, urodzony w Londynie, wyreżyserował „Incepcję” (2010).",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-166",
+  "type": "choice",
+  "level": 3,
+  "q": "Was the writer Bill Bryson, author of \"Notes from a Small Island\", born in Britain?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Bill Bryson urodził się w Des Moines w stanie Iowa w USA, a w Wielkiej Brytanii mieszkał przez wiele lat.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-167",
+  "type": "choice",
+  "level": 2,
+  "q": "Is Bondi Beach, a famous surfing beach, in the Australian city of Melbourne?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Bondi Beach leży w Sydney, nie w Melbourne.",
+  "req": [
+   "W4-AU"
+  ]
+ },
+ {
+  "id": "q-en-wkult-168",
+  "type": "choice",
+  "level": 2,
+  "q": "Was the American singer-songwriter Bob Dylan born in the state of Minnesota?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Bob Dylan urodził się w Duluth w stanie Minnesota.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-169",
+  "type": "choice",
+  "level": 3,
+  "q": "Is Regina the capital of the Canadian province of Manitoba?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Regina jest stolicą Saskatchewan; stolicą Manitoby jest Winnipeg.",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-170",
+  "type": "choice",
+  "level": 2,
+  "q": "Does the Rideau Canal in the Canadian capital turn into a long skating rink in winter?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Kanał Rideau w Ottawie zwykle zamarza zimą i działa wtedy jako długi tor łyżwiarski.",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-171",
+  "type": "choice",
+  "level": 3,
+  "q": "Was Charles Babbage, who designed early mechanical calculating machines, born in Scotland?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Babbage urodził się w Londynie; był angielskim matematykiem i wynalazcą.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-172",
+  "type": "choice",
+  "level": 2,
+  "q": "Is Emma Watson, who played Hermione Granger in the Harry Potter films, an American actress?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Emma Watson jest brytyjską aktorką, urodziła się w Paryżu w brytyjskiej rodzinie.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-173",
+  "type": "choice",
+  "level": 2,
+  "q": "Is the teddy bear named after the American President Theodore Roosevelt?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Miś „teddy” wziął nazwę od przezwiska prezydenta Theodore’a (Teddy’ego) Roosevelta.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-174",
+  "type": "choice",
+  "level": 3,
+  "q": "Is Queenstown, a resort famous for adventure sports such as bungee jumping, on the North Island of New Zealand?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Queenstown leży na Wyspie Południowej, nad jeziorem Wakatipu.",
+  "req": [
+   "W4-NZ"
+  ]
+ },
+ {
+  "id": "q-en-wkult-175",
+  "type": "choice",
+  "level": 3,
+  "q": "Mary Wollstonecraft, an early campaigner for women's rights, wrote \"A Vindication of the Rights of ...\".",
+  "options": [
+   "Citizens",
+   "Woman",
+   "Children",
+   "Girls"
+  ],
+  "answer": 1,
+  "explain": "Mary Wollstonecraft opublikowała „A Vindication of the Rights of Woman” w 1792 roku.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-176",
+  "type": "choice",
+  "level": 2,
+  "q": "The American poet Walt Whitman published his famous collection \"Leaves of ...\".",
+  "options": [
+   "Gold",
+   "Wheat",
+   "Fire",
+   "Grass"
+  ],
+  "answer": 3,
+  "explain": "Walt Whitman jest autorem tomu poezji „Leaves of Grass”.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-177",
+  "type": "choice",
+  "level": 3,
+  "q": "In the eighteenth century, the English writer Samuel Johnson compiled \"A Dictionary of the English ...\".",
+  "options": [
+   "Language",
+   "Nation",
+   "Tongue",
+   "Literature"
+  ],
+  "answer": 0,
+  "explain": "Samuel Johnson opublikował swój słownik angielski w 1755 roku.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-178",
+  "type": "choice",
+  "level": 2,
+  "q": "The British actor Ian McKellen played the wizard ... in \"The Lord of the Rings\" films.",
+  "options": [
+   "Saruman",
+   "Elrond",
+   "Dumbledore",
+   "Gandalf"
+  ],
+  "answer": 3,
+  "explain": "Ian McKellen zagrał czarodzieja Gandalfa w filmach według Tolkiena.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-179",
+  "type": "choice",
+  "level": 3,
+  "q": "The memoir \"Becoming\" was written by the former American First Lady ... .",
+  "options": [
+   "Hillary Clinton",
+   "Michelle Obama",
+   "Laura Bush",
+   "Jill Biden"
+  ],
+  "answer": 1,
+  "explain": "Autobiografia „Becoming” (2018) jest dziełem Michelle Obamy.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-180",
+  "type": "choice",
+  "level": 3,
+  "q": "The American rock singer Bruce Springsteen is known by the nickname \"The ...\".",
+  "options": [
+   "Boss",
+   "King",
+   "Chief",
+   "Captain"
+  ],
+  "answer": 0,
+  "explain": "Bruce Springsteen nosi przydomek „The Boss”.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-181",
+  "type": "choice",
+  "level": 3,
+  "q": "Hobart is the capital of the Australian island state of ... .",
+  "options": [
+   "Victoria",
+   "Tasmania",
+   "Queensland",
+   "South Australia"
+  ],
+  "answer": 1,
+  "explain": "Hobart jest stolicą Tasmanii.",
+  "req": [
+   "W4-AU"
+  ]
+ },
+ {
+  "id": "q-en-wkult-182",
+  "type": "choice",
+  "level": 2,
+  "q": "The Sydney Harbour Bridge is popularly nicknamed the ... .",
+  "options": [
+   "Rainbow",
+   "Iron Lady",
+   "Coathanger",
+   "Giant Arch"
+  ],
+  "answer": 2,
+  "explain": "Most Sydney Harbour Bridge nazywany jest „Coathanger” (wieszak).",
+  "req": [
+   "W4-AU"
+  ]
+ },
+ {
+  "id": "q-en-wkult-183",
+  "type": "choice",
+  "level": 3,
+  "q": "The Alamo, a historic mission where a famous battle took place in 1836, stands in the Texan city of ... .",
+  "options": [
+   "Houston",
+   "Dallas",
+   "San Antonio",
+   "Corpus Christi"
+  ],
+  "answer": 2,
+  "explain": "Alamo, miejsce bitwy z 1836 roku, znajduje się w San Antonio w Teksasie.",
+  "req": [
+   "SGEO"
+  ]
+ },
+ {
+  "id": "q-en-wkult-184",
+  "type": "choice",
+  "level": 2,
+  "q": "The Rosetta Stone, which helped scholars to read Egyptian hieroglyphs, is displayed in the ... in London.",
+  "options": [
+   "British Museum",
+   "Natural History Museum",
+   "Science Museum",
+   "Victoria and Albert Museum"
+  ],
+  "answer": 0,
+  "explain": "Kamień z Rosetty znajduje się w British Museum w Londynie.",
+  "req": [
+   "SGEO"
+  ]
+ },
+ {
+  "id": "q-en-wkult-185",
+  "type": "choice",
+  "level": 2,
+  "q": "The Scottish inventor John Logie Baird is remembered as a pioneer of ... .",
+  "options": [
+   "television",
+   "radio",
+   "the telephone",
+   "photography"
+  ],
+  "answer": 0,
+  "explain": "John Logie Baird zademonstrował działający system telewizyjny w latach dwudziestych XX wieku.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-186",
+  "type": "choice",
+  "level": 2,
+  "q": "The English writer Daniel Defoe wrote the adventure novel \"Robinson ...\".",
+  "options": [
+   "Carson",
+   "Crusoe",
+   "Cooper",
+   "Casey"
+  ],
+  "answer": 1,
+  "explain": "„Robinson Crusoe” Daniela Defoe ukazał się w 1719 roku.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-187",
+  "type": "choice",
+  "level": 3,
+  "q": "Frederick Douglass, who escaped from slavery, became a famous writer and speaker who fought for the ... of slavery in the United States.",
+  "options": [
+   "protection",
+   "reform",
+   "extension",
+   "abolition"
+  ],
+  "answer": 3,
+  "explain": "Frederick Douglass był czołowym abolicjonistą, czyli bojownikiem o zniesienie niewolnictwa.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-188",
+  "type": "choice",
+  "level": 3,
+  "q": "The American film director Quentin Tarantino made the 1994 film \"Pulp ...\".",
+  "options": [
+   "Fiction",
+   "Justice",
+   "Crime",
+   "Detective"
+  ],
+  "answer": 0,
+  "explain": "Quentin Tarantino wyreżyserował „Pulp Fiction” (1994).",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-189",
+  "type": "choice",
+  "level": 3,
+  "q": "The American entrepreneur Elon Musk, who founded the space company SpaceX, was born in ... .",
+  "options": [
+   "Canada",
+   "Australia",
+   "South Africa",
+   "the United Kingdom"
+  ],
+  "answer": 2,
+  "explain": "Elon Musk urodził się w Pretorii w Południowej Afryce.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-190",
+  "type": "choice",
+  "level": 2,
+  "q": "The British comedian and traveller Michael Palin was a member of the comedy group Monty ... .",
+  "options": [
+   "Python",
+   "Parrot",
+   "Cobra",
+   "Viper"
+  ],
+  "answer": 0,
+  "explain": "Michael Palin należał do grupy komediowej Monty Python.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-191",
+  "type": "choice",
+  "level": 3,
+  "q": "Auckland, the largest city in New Zealand, lies on a narrow strip of land between two ... .",
+  "options": [
+   "lakes",
+   "harbours",
+   "glaciers",
+   "volcanoes"
+  ],
+  "answer": 1,
+  "explain": "Auckland leży na przesmyku między dwiema zatokami: Waitematā i Manukau.",
+  "req": [
+   "W4-NZ"
+  ]
+ },
+ {
+  "id": "q-en-wkult-192",
+  "type": "choice",
+  "level": 3,
+  "q": "The Bay of Islands, a popular area of beaches and small islands, lies in the ... of New Zealand.",
+  "options": [
+   "far south",
+   "far north",
+   "centre",
+   "west coast"
+  ],
+  "answer": 1,
+  "explain": "Bay of Islands to popularny region w Northland, na dalekiej północy Nowej Zelandii.",
+  "req": [
+   "W4-NZ"
+  ]
+ },
+ {
+  "id": "q-en-wkult-193",
+  "type": "choice",
+  "level": 2,
+  "q": "At Christmas in Britain and the USA, it is a popular custom to kiss somebody who stands under a sprig of ... .",
+  "options": [
+   "rosemary",
+   "lavender",
+   "mistletoe",
+   "poinsettia"
+  ],
+  "answer": 2,
+  "explain": "Zwyczaj bożonarodzeniowy: pocałunek pod gałązką jemioły (mistletoe).",
+  "req": [
+   "RHOL"
+  ]
+ },
+ {
+  "id": "q-en-wkult-194",
+  "type": "choice",
+  "level": 3,
+  "q": "At the State Opening of Parliament in Britain, the monarch reads a speech that is written by ... .",
+  "options": [
+   "the Archbishop of Canterbury",
+   "the Speaker of the Commons",
+   "the Lord Speaker",
+   "the government of the day"
+  ],
+  "answer": 3,
+  "explain": "Przemówienie tronowe na otwarcie parlamentu jest pisane przez rząd, choć wygłasza je monarcha.",
+  "req": [
+   "RHOL"
+  ]
+ },
+ {
+  "id": "q-en-wkult-195",
+  "type": "choice",
+  "level": 3,
+  "q": "Was Charles Dickens, the author of \"A Christmas Carol\", born in London?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Dickens urodził się w Portsmouth (1812); do Londynu przeniósł się jako dziecko.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-196",
+  "type": "choice",
+  "level": 3,
+  "q": "Is Arnold Schwarzenegger, who later served as the governor of California, a native of Austria?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Arnold Schwarzenegger urodził się w Austrii, w miejscowości Thal koło Grazu.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-197",
+  "type": "choice",
+  "level": 2,
+  "q": "Did the Klondike Gold Rush of the 1890s take place in the Canadian territory of Yukon?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Gorączka złota nad Klondike w latach 1896–1899 rozegrała się w Jukonie.",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-198",
+  "type": "choice",
+  "level": 2,
+  "q": "Has the basketball star LeBron James won an NBA championship with the Miami Heat?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "LeBron James zdobył mistrzostwo NBA z Miami Heat (2012 i 2013).",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-199",
+  "type": "choice",
+  "level": 2,
+  "q": "Did Abraham Lincoln deliver the Gettysburg Address during the American Civil War?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Lincoln wygłosił przemówienie w Gettysburgu w 1863 roku, w czasie wojny secesyjnej.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-200",
+  "type": "choice",
+  "level": 3,
+  "q": "Is the geothermal town of Rotorua situated on the South Island of New Zealand?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Rotorua leży na Wyspie Północnej Nowej Zelandii.",
+  "req": [
+   "W4-NZ"
+  ]
+ },
+ {
+  "id": "q-en-wkult-201",
+  "type": "choice",
+  "level": 3,
+  "q": "Was the actor Benedict Cumberbatch, who played Sherlock Holmes in a TV series, born in Scotland?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Benedict Cumberbatch urodził się w Londynie, w Anglii.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-202",
+  "type": "choice",
+  "level": 2,
+  "q": "Did Captain James Cook land at Botany Bay, on the coast of Australia, in 1770?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "James Cook wylądował w Botany Bay w 1770 roku, w pobliżu dzisiejszego Sydney.",
+  "req": [
+   "W4-AU"
+  ]
+ },
+ {
+  "id": "q-en-wkult-203",
+  "type": "choice",
+  "level": 3,
+  "q": "Did Queen Victoria marry Prince Albert in 1840?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Królowa Wiktoria wyszła za księcia Alberta w 1840 roku.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-204",
+  "type": "choice",
+  "level": 2,
+  "q": "Does Canada consist of ten provinces and two territories?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Kanada ma dziesięć prowincji i trzy terytoria (Jukon, Terytoria Północno-Zachodnie i Nunavut).",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-205",
+  "type": "choice",
+  "level": 2,
+  "q": "Was the singer Lady Gaga born in New York City?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Lady Gaga urodziła się w Nowym Jorku.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-206",
+  "type": "choice",
+  "level": 3,
+  "q": "Did Martin Luther King Jr. receive the Nobel Prize in Literature?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Martin Luther King Jr. otrzymał Pokojową Nagrodę Nobla (1964), nie literacką.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-207",
+  "type": "choice",
+  "level": 2,
+  "q": "In 1215, English barons forced King John to sign a famous document known as the Magna ... .",
+  "options": [
+   "Carta",
+   "Cultura",
+   "Casa",
+   "Corona"
+  ],
+  "answer": 0,
+  "explain": "Magna Carta (1215) ograniczyła władzę króla Jana; po łacinie „Wielka Karta”.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-208",
+  "type": "choice",
+  "level": 2,
+  "q": "The American director Steven Spielberg made the dinosaur film \"Jurassic ...\" in 1993.",
+  "options": [
+   "Land",
+   "World",
+   "Park",
+   "Island"
+  ],
+  "answer": 2,
+  "explain": "„Jurassic Park” (1993) wyreżyserował Steven Spielberg; „Jurassic World” to późniejsza seria.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-209",
+  "type": "choice",
+  "level": 2,
+  "q": "The American actor Tom Hanks played the astronaut Jim Lovell in the film \"Apollo ...\" .",
+  "options": [
+   "11",
+   "15",
+   "17",
+   "13"
+  ],
+  "answer": 3,
+  "explain": "Tom Hanks zagrał Jima Lovella w filmie „Apollo 13” (1995).",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-210",
+  "type": "choice",
+  "level": 2,
+  "q": "The British author Roald Dahl wrote the children's book \"Charlie and the Chocolate ...\".",
+  "options": [
+   "Shop",
+   "Factory",
+   "Kingdom",
+   "Machine"
+  ],
+  "answer": 1,
+  "explain": "„Charlie and the Chocolate Factory” (Charlie i fabryka czekolady) napisał Roald Dahl.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-211",
+  "type": "choice",
+  "level": 2,
+  "q": "The tennis player Andy Murray, who has won Wimbledon, comes from ... .",
+  "options": [
+   "Wales",
+   "Ireland",
+   "Scotland",
+   "Yorkshire"
+  ],
+  "answer": 2,
+  "explain": "Andy Murray pochodzi ze Szkocji (Dunblane).",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-212",
+  "type": "choice",
+  "level": 2,
+  "q": "Margaret Thatcher was the first woman to become the British ... .",
+  "options": [
+   "Foreign Secretary",
+   "Home Secretary",
+   "Speaker",
+   "Prime Minister"
+  ],
+  "answer": 3,
+  "explain": "Margaret Thatcher była pierwszą kobietą na stanowisku premiera Wielkiej Brytanii (1979).",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-213",
+  "type": "choice",
+  "level": 2,
+  "q": "The koala, a symbol of Australia, belongs to the group of animals called ... .",
+  "options": [
+   "amphibians",
+   "marsupials",
+   "monotremes",
+   "ruminants"
+  ],
+  "answer": 1,
+  "explain": "Koala jest torbaczem, noszącym młode w torbie.",
+  "req": [
+   "W4-AU"
+  ]
+ },
+ {
+  "id": "q-en-wkult-214",
+  "type": "choice",
+  "level": 3,
+  "q": "The longest river in New Zealand, which flows through the North Island, is the ... .",
+  "options": [
+   "Waikato",
+   "Clutha",
+   "Whanganui",
+   "Rangitikei"
+  ],
+  "answer": 0,
+  "explain": "Waikato (ok. 425 km) to najdłuższa rzeka Nowej Zelandii; płynie przez Wyspę Północną.",
+  "req": [
+   "W4-NZ"
+  ]
+ },
+ {
+  "id": "q-en-wkult-215",
+  "type": "choice",
+  "level": 3,
+  "q": "The Cheddar Gorge, a famous limestone gorge, is in the English county of ... .",
+  "options": [
+   "Somerset",
+   "Cumbria",
+   "Norfolk",
+   "Cornwall"
+  ],
+  "answer": 0,
+  "explain": "Wąwóz Cheddar leży w hrabstwie Somerset w południowo-zachodniej Anglii.",
+  "req": [
+   "SGEO"
+  ]
+ },
+ {
+  "id": "q-en-wkult-216",
+  "type": "choice",
+  "level": 2,
+  "q": "Around Remembrance Sunday in November, many people in Britain wear a red paper ... on their coats.",
+  "options": [
+   "poppy",
+   "rose",
+   "tulip",
+   "daisy"
+  ],
+  "answer": 0,
+  "explain": "Czerwony papierowy mak to symbol pamięci o poległych w wojnach (Remembrance Sunday).",
+  "req": [
+   "RHOL"
+  ]
+ },
+ {
+  "id": "q-en-wkult-217",
+  "type": "choice",
+  "level": 2,
+  "q": "William Wilberforce spent many years campaigning to end the British slave ... .",
+  "options": [
+   "ships",
+   "trade",
+   "markets",
+   "laws"
+  ],
+  "answer": 1,
+  "explain": "Wilberforce walczył o zniesienie handlu niewolnikami (Slave Trade Act, 1807).",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-218",
+  "type": "choice",
+  "level": 3,
+  "q": "In 1789, the crew of HMS ... rebelled against Captain William Bligh.",
+  "options": [
+   "Victory",
+   "Beagle",
+   "Endurance",
+   "Bounty"
+  ],
+  "answer": 3,
+  "explain": "Bunt na statku HMS Bounty przeciw kapitanowi Blighowi wybuchł w 1789 roku.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-219",
+  "type": "choice",
+  "level": 3,
+  "q": "The English clockmaker John Harrison built clocks that allowed sailors to find their ... at sea.",
+  "options": [
+   "longitude",
+   "speed",
+   "depth",
+   "direction"
+  ],
+  "answer": 0,
+  "explain": "Zegary morskie Harrisona pozwalały określić długość geograficzną na morzu.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-220",
+  "type": "choice",
+  "level": 3,
+  "q": "The American singer Dolly Parton was born in the state of ... .",
+  "options": [
+   "Kentucky",
+   "Louisiana",
+   "Tennessee",
+   "Arkansas"
+  ],
+  "answer": 2,
+  "explain": "Dolly Parton urodziła się w stanie Tennessee.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-221",
+  "type": "choice",
+  "level": 3,
+  "q": "The British actress Emma Thompson wrote the screenplay of the film \"Sense and ...\".",
+  "options": [
+   "Sensitivity",
+   "Silence",
+   "Sentiment",
+   "Sensibility"
+  ],
+  "answer": 3,
+  "explain": "Emma Thompson napisała scenariusz do „Sense and Sensibility” (według Jane Austen).",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-222",
+  "type": "choice",
+  "level": 2,
+  "q": "The British actor Hugh Grant starred in the comedy \"Four Weddings and a ...\".",
+  "options": [
+   "Divorce",
+   "Funeral",
+   "Birthday",
+   "Baptism"
+  ],
+  "answer": 1,
+  "explain": "„Four Weddings and a Funeral” – komedia z Hugh Grantem.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-223",
+  "type": "choice",
+  "level": 3,
+  "q": "The Bay of Fundy in eastern Canada is famous for its extremely high ... .",
+  "options": [
+   "waves",
+   "icebergs",
+   "tides",
+   "winds"
+  ],
+  "answer": 2,
+  "explain": "Zatoka Fundy słynie z jednych z najwyższych pływów na świecie.",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-224",
+  "type": "choice",
+  "level": 1,
+  "q": "In the Canadian province of Quebec, the only official language is ... .",
+  "options": [
+   "French",
+   "English",
+   "Spanish",
+   "Italian"
+  ],
+  "answer": 0,
+  "explain": "W Quebecu jedynym językiem urzędowym jest francuski (w całej Kanadzie: angielski i francuski).",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-225",
+  "type": "choice",
+  "level": 3,
+  "q": "In 1840, the British Crown and many Māori chiefs signed the Treaty of ... .",
+  "options": [
+   "Wellington",
+   "Napier",
+   "Waitangi",
+   "Dunedin"
+  ],
+  "answer": 2,
+  "explain": "Traktat z Waitangi (1840) to dokument założycielski Nowej Zelandii.",
+  "req": [
+   "W4-NZ"
+  ]
+ },
+ {
+  "id": "q-en-wkult-226",
+  "type": "choice",
+  "level": 2,
+  "q": "The name of the New Zealand city of Dunedin comes from the Gaelic name of the Scottish city of ... .",
+  "options": [
+   "Glasgow",
+   "Edinburgh",
+   "Aberdeen",
+   "Inverness"
+  ],
+  "answer": 1,
+  "explain": "Dunedin nazwano od gaelickiej nazwy Edynburga (Dùn Èideann); założyli je szkoccy osadnicy.",
+  "req": [
+   "W4-NZ"
+  ]
+ },
+ {
+  "id": "q-en-wkult-227",
+  "type": "choice",
+  "level": 2,
+  "q": "Has the English footballer David Beckham played for both Manchester United and Real Madrid?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "David Beckham grał w Manchesterze United i w Realu Madryt.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-228",
+  "type": "choice",
+  "level": 3,
+  "q": "Did Paul Revere ride through the night in 1775 to warn American colonists that British soldiers were coming?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Paul Revere w kwietniu 1775 roku ostrzegał kolonistów przed zbliżającymi się Brytyjczykami.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-229",
+  "type": "choice",
+  "level": 3,
+  "q": "Does the Isle of Skye, famous for its mountains and lochs, lie off the coast of Wales?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Wyspa Skye leży u zachodnich wybrzeży Szkocji, nie Walii.",
+  "req": [
+   "SGEO"
+  ]
+ },
+ {
+  "id": "q-en-wkult-230",
+  "type": "choice",
+  "level": 2,
+  "q": "Does Anzac Day, celebrated on 25 April, remember soldiers from Australia and New Zealand?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Anzac Day (25 kwietnia) upamiętnia żołnierzy z Australii i Nowej Zelandii.",
+  "req": [
+   "W4-AU"
+  ]
+ },
+ {
+  "id": "q-en-wkult-231",
+  "type": "choice",
+  "level": 2,
+  "q": "Does the band Coldplay, whose singer is Chris Martin, come from the United States?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Coldplay pochodzi z Londynu w Wielkiej Brytanii.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-232",
+  "type": "choice",
+  "level": 3,
+  "q": "Are the Pearly Kings and Queens, who cover their clothes with pearl buttons, a traditional part of life in the Scottish Highlands?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Pearly Kings and Queens to londyńska tradycja (Cockney), związana z działalnością charytatywną.",
+  "req": [
+   "RHOL"
+  ]
+ },
+ {
+  "id": "q-en-wkult-233",
+  "type": "choice",
+  "level": 3,
+  "q": "Has the American tennis player Serena Williams won more than twenty Grand Slam singles titles?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Serena Williams wygrała 23 turnieje wielkoszlemowe w grze pojedynczej.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-234",
+  "type": "choice",
+  "level": 2,
+  "q": "Does the Gold Coast, a popular area for surfing, lie on the west coast of Australia?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Gold Coast leży na wschodnim wybrzeżu Australii, na południe od Brisbane.",
+  "req": [
+   "W4-AU"
+  ]
+ },
+ {
+  "id": "q-en-wkult-235",
+  "type": "choice",
+  "level": 3,
+  "q": "Was Ernest Shackleton the first person to reach the South Pole?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Na biegunie południowym pierwszy był Roald Amundsen w 1911 roku; Shackleton nie dotarł do bieguna.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-236",
+  "type": "choice",
+  "level": 3,
+  "q": "Does the Hoover Dam stand on the border between the American states of Nevada and Arizona?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Zapora Hoovera na rzece Kolorado leży na granicy stanów Nevada i Arizona.",
+  "req": [
+   "SGEO"
+  ]
+ },
+ {
+  "id": "q-en-wkult-237",
+  "type": "choice",
+  "level": 2,
+  "q": "Is Morris dancing a traditional English folk dance in which dancers often wear bells on their legs?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 0,
+  "explain": "Morris dance to tradycyjny angielski taniec ludowy, w którym tancerze noszą dzwoneczki przy nogach.",
+  "req": [
+   "RHOL"
+  ]
+ },
+ {
+  "id": "q-en-wkult-238",
+  "type": "choice",
+  "level": 3,
+  "q": "Was Grace Darling, who helped to rescue shipwreck survivors in 1838, the daughter of a ship's captain?",
+  "fixed": true,
+  "options": [
+   "yes",
+   "no"
+  ],
+  "answer": 1,
+  "explain": "Ojciec Grace Darling był latarnikiem, nie kapitanem statku.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-239",
+  "type": "choice",
+  "level": 1,
+  "q": "The American Susan B. Anthony spent most of her life campaigning for women's right to ... .",
+  "options": [
+   "drive",
+   "fly",
+   "vote",
+   "study"
+  ],
+  "answer": 2,
+  "explain": "Susan B. Anthony walczyła o prawa wyborcze kobiet w USA.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-240",
+  "type": "choice",
+  "level": 2,
+  "q": "Helen Keller, who was both deaf and blind, learned to communicate thanks to her teacher Anne ... .",
+  "options": [
+   "Sullivan",
+   "Mitchell",
+   "Campbell",
+   "Harrison"
+  ],
+  "answer": 0,
+  "explain": "Nauczycielką Helen Keller była Anne Sullivan.",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-241",
+  "type": "choice",
+  "level": 2,
+  "q": "Harry Houdini, a performer of the early twentieth century, was a world-famous ... artist.",
+  "options": [
+   "opera",
+   "escape",
+   "puppet",
+   "trapeze"
+  ],
+  "answer": 1,
+  "explain": "Harry Houdini słynął jako iluzjonista i „artysta ucieczek” (escape artist).",
+  "req": [
+   "W3-hist"
+  ]
+ },
+ {
+  "id": "q-en-wkult-242",
+  "type": "choice",
+  "level": 2,
+  "q": "The British actor Daniel Day-Lewis won an Oscar for playing the American president Abraham ... in the film of 2012.",
+  "options": [
+   "Jefferson",
+   "Lincoln",
+   "Washington",
+   "Roosevelt"
+  ],
+  "answer": 1,
+  "explain": "Daniel Day-Lewis dostał Oscara za rolę Abrahama Lincolna w filmie „Lincoln” (2012).",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-243",
+  "type": "choice",
+  "level": 2,
+  "q": "The British actress Judi Dench is known for playing the head of the secret service, called ..., in several James Bond films.",
+  "options": [
+   "Q",
+   "R",
+   "Z",
+   "M"
+  ],
+  "answer": 3,
+  "explain": "Judi Dench grała szefową MI6, znaną jako M.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-244",
+  "type": "choice",
+  "level": 3,
+  "q": "The British athlete Mo Farah, a four-time Olympic champion, was born in ... .",
+  "options": [
+   "Somalia",
+   "Kenya",
+   "Ethiopia",
+   "Nigeria"
+  ],
+  "answer": 0,
+  "explain": "Mo Farah urodził się w Somalii i dorastał w Wielkiej Brytanii.",
+  "req": [
+   "W3-wsp"
+  ]
+ },
+ {
+  "id": "q-en-wkult-245",
+  "type": "choice",
+  "level": 2,
+  "q": "The largest of the five Great Lakes, which lies between Canada and the USA, is Lake ... .",
+  "options": [
+   "Erie",
+   "Huron",
+   "Superior",
+   "Michigan"
+  ],
+  "answer": 2,
+  "explain": "Najwięcej wody i największą powierzchnię ma Jezioro Górne (Lake Superior).",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-246",
+  "type": "choice",
+  "level": 1,
+  "q": "The beaver, which appears on the Canadian five-cent coin, is an animal famous for building ... .",
+  "options": [
+   "roads",
+   "dams",
+   "walls",
+   "towers"
+  ],
+  "answer": 1,
+  "explain": "Bóbr, zwierzę-symbol Kanady, buduje tamy.",
+  "req": [
+   "W4-CA"
+  ]
+ },
+ {
+  "id": "q-en-wkult-247",
+  "type": "choice",
+  "level": 1,
+  "q": "At Cape Reinga, at the northern end of New Zealand's North Island, the Tasman Sea meets the ... Ocean.",
+  "options": [
+   "Pacific",
+   "Indian",
+   "Atlantic",
+   "Arctic"
+  ],
+  "answer": 0,
+  "explain": "W Cape Reinga Morze Tasmana spotyka się z Oceanem Spokojnym.",
+  "req": [
+   "W4-NZ"
+  ]
+ },
+ {
+  "id": "q-en-wkult-248",
+  "type": "choice",
+  "level": 3,
+  "q": "Tongariro National Park on the North Island contains three active volcanoes: Tongariro, Ngauruhoe and Mount ... .",
+  "options": [
+   "Taranaki",
+   "Cook",
+   "Tasman",
+   "Ruapehu"
+  ],
+  "answer": 3,
+  "explain": "Park Narodowy Tongariro obejmuje wulkany Tongariro, Ngauruhoe i Ruapehu.",
+  "req": [
+   "W4-NZ"
+  ]
  }
 ]

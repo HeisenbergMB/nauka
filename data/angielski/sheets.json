@@ -331,334 +331,6 @@
    ]
   },
   {
-   "id": "s-en-woj-01",
-   "format": "wojewodzki",
-   "title": "Arkusz 1 – etap wojewódzki",
-   "tasks": [
-    {
-     "kind": "choice-text",
-     "group": "g-en-wczyt-01",
-     "items": [
-      "q-en-wczyt-001",
-      "q-en-wczyt-002",
-      "q-en-wczyt-003",
-      "q-en-wczyt-004",
-      "q-en-wczyt-005",
-      "q-en-wczyt-006",
-      "q-en-wczyt-007",
-      "q-en-wczyt-008"
-     ]
-    },
-    {
-     "kind": "paragraph-matching",
-     "group": "g-en-wczyt-02",
-     "items": [
-      "q-en-wczyt-009",
-      "q-en-wczyt-010",
-      "q-en-wczyt-011",
-      "q-en-wczyt-012",
-      "q-en-wczyt-013",
-      "q-en-wczyt-014",
-      "q-en-wczyt-015",
-      "q-en-wczyt-016",
-      "q-en-wczyt-017"
-     ]
-    },
-    {
-     "kind": "open-cloze",
-     "group": "g-en-wgram-01",
-     "items": [
-      "q-en-wgram-001",
-      "q-en-wgram-002",
-      "q-en-wgram-003",
-      "q-en-wgram-004",
-      "q-en-wgram-005",
-      "q-en-wgram-006",
-      "q-en-wgram-007",
-      "q-en-wgram-008",
-      "q-en-wgram-009",
-      "q-en-wgram-010",
-      "q-en-wgram-011",
-      "q-en-wgram-012"
-     ]
-    },
-    {
-     "kind": "idiom",
-     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
-     "items": [
-      "q-en-wslow-001",
-      "q-en-wslow-002",
-      "q-en-wslow-003",
-      "q-en-wslow-004",
-      "q-en-wslow-005",
-      "q-en-wslow-006",
-      "q-en-wslow-007",
-      "q-en-wslow-008",
-      "q-en-wslow-009",
-      "q-en-wslow-010"
-     ]
-    },
-    {
-     "kind": "key-word",
-     "instruction": "Przeczytaj zdania (1–12). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
-     "items": [
-      "q-en-wgram-013",
-      "q-en-wgram-014",
-      "q-en-wgram-015",
-      "q-en-wgram-016",
-      "q-en-wgram-017",
-      "q-en-wgram-018",
-      "q-en-wgram-019",
-      "q-en-wgram-020",
-      "q-en-wgram-021",
-      "q-en-wgram-022",
-      "q-en-wgram-023",
-      "q-en-wgram-024"
-     ]
-    },
-    {
-     "kind": "word-formation",
-     "group": "g-en-wslow-01",
-     "items": [
-      "q-en-wslow-011",
-      "q-en-wslow-012",
-      "q-en-wslow-013",
-      "q-en-wslow-014",
-      "q-en-wslow-015",
-      "q-en-wslow-016",
-      "q-en-wslow-017",
-      "q-en-wslow-018",
-      "q-en-wslow-019",
-      "q-en-wslow-020",
-      "q-en-wslow-021",
-      "q-en-wslow-022"
-     ]
-    },
-    {
-     "kind": "translation-write",
-     "instruction": "Przetłumacz fragmenty zdań (1–13) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
-     "items": [
-      "q-en-wslow-023",
-      "q-en-wslow-024",
-      "q-en-wslow-025",
-      "q-en-wslow-026",
-      "q-en-wslow-027",
-      "q-en-wslow-028",
-      "q-en-wslow-029",
-      "q-en-wslow-030",
-      "q-en-wslow-031",
-      "q-en-wslow-032",
-      "q-en-wslow-033",
-      "q-en-wslow-034",
-      "q-en-wslow-035"
-     ]
-    },
-    {
-     "kind": "mc-cloze",
-     "instruction": "Uzupełnij luki (1–12) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
-     "items": [
-      "q-en-wgram-025",
-      "q-en-wgram-026",
-      "q-en-wgram-027",
-      "q-en-wgram-028",
-      "q-en-wgram-029",
-      "q-en-wgram-030",
-      "q-en-wgram-031",
-      "q-en-wgram-032",
-      "q-en-wgram-033",
-      "q-en-wgram-034",
-      "q-en-wgram-035",
-      "q-en-wgram-036"
-     ]
-    },
-    {
-     "kind": "biography",
-     "instruction": "Przeczytaj pytania (1–12) i wybierz odpowiedź: yes albo no. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
-     "items": [
-      "q-en-wkult-001",
-      "q-en-wkult-002",
-      "q-en-wkult-003",
-      "q-en-wkult-004",
-      "q-en-wkult-005",
-      "q-en-wkult-006",
-      "q-en-wkult-007",
-      "q-en-wkult-008",
-      "q-en-wkult-009",
-      "q-en-wkult-010",
-      "q-en-wkult-011",
-      "q-en-wkult-012"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "s-en-woj-02",
-   "format": "wojewodzki",
-   "title": "Arkusz 2 – etap wojewódzki",
-   "tasks": [
-    {
-     "kind": "gapped-text",
-     "group": "g-en-wczyt-05",
-     "items": [
-      "q-en-wczyt-033",
-      "q-en-wczyt-034",
-      "q-en-wczyt-035",
-      "q-en-wczyt-036",
-      "q-en-wczyt-037",
-      "q-en-wczyt-038",
-      "q-en-wczyt-039",
-      "q-en-wczyt-040"
-     ]
-    },
-    {
-     "kind": "matching-people",
-     "group": "g-en-wczyt-06",
-     "items": [
-      "q-en-wczyt-041",
-      "q-en-wczyt-042",
-      "q-en-wczyt-043",
-      "q-en-wczyt-044",
-      "q-en-wczyt-045",
-      "q-en-wczyt-046",
-      "q-en-wczyt-047",
-      "q-en-wczyt-048",
-      "q-en-wczyt-049",
-      "q-en-wczyt-050",
-      "q-en-wczyt-051",
-      "q-en-wczyt-052",
-      "q-en-wczyt-053",
-      "q-en-wczyt-054",
-      "q-en-wczyt-055"
-     ]
-    },
-    {
-     "kind": "key-word",
-     "instruction": "Przeczytaj zdania (1–10). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone liczą się jako jedno słowo.",
-     "items": [
-      "q-en-wgram-071",
-      "q-en-wgram-072",
-      "q-en-wgram-073",
-      "q-en-wgram-074",
-      "q-en-wgram-075",
-      "q-en-wgram-076",
-      "q-en-wgram-077",
-      "q-en-wgram-078",
-      "q-en-wgram-079",
-      "q-en-wgram-080"
-     ]
-    },
-    {
-     "kind": "word-formation",
-     "instruction": "Uzupełnij luki (1–10) odpowiednią formą wyrazu utworzonego od wyrazu podanego na końcu zdania. Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
-     "items": [
-      "q-en-wslow-076",
-      "q-en-wslow-077",
-      "q-en-wslow-078",
-      "q-en-wslow-079",
-      "q-en-wslow-080",
-      "q-en-wslow-081",
-      "q-en-wslow-082",
-      "q-en-wslow-083",
-      "q-en-wslow-084",
-      "q-en-wslow-085"
-     ]
-    },
-    {
-     "kind": "triple-gap",
-     "instruction": "Uzupełnij luki w każdej trójce zdań (1–7) tym samym wyrazem, tak by zachować poprawność gramatyczną, ortograficzną i logiczną. Wpisywane słowo musi mieć taką samą formę we wszystkich trzech zdaniach. Przykład (0): make – I need to make the bed every morning. / Let's make a cake. / She will make a good teacher.",
-     "items": [
-      "q-en-wslow-086",
-      "q-en-wslow-087",
-      "q-en-wslow-088",
-      "q-en-wslow-089",
-      "q-en-wslow-090",
-      "q-en-wslow-091",
-      "q-en-wslow-092"
-     ]
-    },
-    {
-     "kind": "word-box",
-     "group": "g-en-wslow-03",
-     "items": [
-      "q-en-wslow-093",
-      "q-en-wslow-094",
-      "q-en-wslow-095",
-      "q-en-wslow-096",
-      "q-en-wslow-097",
-      "q-en-wslow-098",
-      "q-en-wslow-099",
-      "q-en-wslow-100",
-      "q-en-wslow-101",
-      "q-en-wslow-102"
-     ]
-    },
-    {
-     "kind": "mc-cloze",
-     "instruction": "Uzupełnij luki (1–10) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
-     "items": [
-      "q-en-wgram-081",
-      "q-en-wgram-082",
-      "q-en-wgram-083",
-      "q-en-wgram-084",
-      "q-en-wgram-085",
-      "q-en-wgram-086",
-      "q-en-wgram-087",
-      "q-en-wgram-088",
-      "q-en-wgram-089",
-      "q-en-wgram-090"
-     ]
-    },
-    {
-     "kind": "idiom",
-     "instruction": "W podanych punktach (1–10) wybierz słowo poprawnie uzupełniające dany idiom.",
-     "items": [
-      "q-en-wslow-103",
-      "q-en-wslow-104",
-      "q-en-wslow-105",
-      "q-en-wslow-106",
-      "q-en-wslow-107",
-      "q-en-wslow-108",
-      "q-en-wslow-109",
-      "q-en-wslow-110",
-      "q-en-wslow-111",
-      "q-en-wslow-112"
-     ]
-    },
-    {
-     "kind": "translation-write",
-     "instruction": "Przetłumacz fragmenty zdań (1–10) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
-     "items": [
-      "q-en-wslow-113",
-      "q-en-wslow-114",
-      "q-en-wslow-115",
-      "q-en-wslow-116",
-      "q-en-wslow-117",
-      "q-en-wslow-118",
-      "q-en-wslow-119",
-      "q-en-wslow-120",
-      "q-en-wslow-121",
-      "q-en-wslow-122"
-     ]
-    },
-    {
-     "kind": "biography",
-     "instruction": "W podanych punktach (1–10) wybierz ten, który poprawnie uzupełnia informację z życiorysu sławnej osoby.",
-     "items": [
-      "q-en-wkult-025",
-      "q-en-wkult-026",
-      "q-en-wkult-027",
-      "q-en-wkult-028",
-      "q-en-wkult-029",
-      "q-en-wkult-030",
-      "q-en-wkult-031",
-      "q-en-wkult-032",
-      "q-en-wkult-033",
-      "q-en-wkult-034"
-     ]
-    }
-   ]
-  },
-  {
    "id": "s-en-sz-02",
    "format": "szkolny",
    "title": "Arkusz 2 – etap szkolny",
@@ -2735,6 +2407,3304 @@
       "q-en-rkult-163",
       "q-en-rkult-164",
       "q-en-rkult-165"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-en-woj-03",
+   "format": "wojewodzki",
+   "title": "Arkusz 3 – etap wojewódzki",
+   "tasks": [
+    {
+     "kind": "choice-text",
+     "group": "g-en-wczyt-07",
+     "items": [
+      "q-en-wczyt-056",
+      "q-en-wczyt-057",
+      "q-en-wczyt-058",
+      "q-en-wczyt-059",
+      "q-en-wczyt-060",
+      "q-en-wczyt-061",
+      "q-en-wczyt-062",
+      "q-en-wczyt-063"
+     ]
+    },
+    {
+     "kind": "paragraph-matching",
+     "group": "g-en-wczyt-08",
+     "items": [
+      "q-en-wczyt-064",
+      "q-en-wczyt-065",
+      "q-en-wczyt-066",
+      "q-en-wczyt-067",
+      "q-en-wczyt-068",
+      "q-en-wczyt-069",
+      "q-en-wczyt-070",
+      "q-en-wczyt-071",
+      "q-en-wczyt-072"
+     ]
+    },
+    {
+     "kind": "open-cloze",
+     "group": "g-en-wgram-03",
+     "items": [
+      "q-en-wgram-091",
+      "q-en-wgram-092",
+      "q-en-wgram-093",
+      "q-en-wgram-094",
+      "q-en-wgram-095",
+      "q-en-wgram-096",
+      "q-en-wgram-097",
+      "q-en-wgram-098",
+      "q-en-wgram-099",
+      "q-en-wgram-100",
+      "q-en-wgram-101",
+      "q-en-wgram-102"
+     ]
+    },
+    {
+     "kind": "idiom",
+     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-123",
+      "q-en-wslow-124",
+      "q-en-wslow-125",
+      "q-en-wslow-126",
+      "q-en-wslow-127",
+      "q-en-wslow-128",
+      "q-en-wslow-129",
+      "q-en-wslow-130",
+      "q-en-wslow-131",
+      "q-en-wslow-132"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–12). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-wgram-103",
+      "q-en-wgram-104",
+      "q-en-wgram-105",
+      "q-en-wgram-106",
+      "q-en-wgram-107",
+      "q-en-wgram-108",
+      "q-en-wgram-109",
+      "q-en-wgram-110",
+      "q-en-wgram-111",
+      "q-en-wgram-112",
+      "q-en-wgram-113",
+      "q-en-wgram-114"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "group": "g-en-wslow-04",
+     "items": [
+      "q-en-wslow-133",
+      "q-en-wslow-134",
+      "q-en-wslow-135",
+      "q-en-wslow-136",
+      "q-en-wslow-137",
+      "q-en-wslow-138",
+      "q-en-wslow-139",
+      "q-en-wslow-140",
+      "q-en-wslow-141",
+      "q-en-wslow-142",
+      "q-en-wslow-143",
+      "q-en-wslow-144"
+     ]
+    },
+    {
+     "kind": "translation-write",
+     "instruction": "Przetłumacz fragmenty zdań (1–13) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-145",
+      "q-en-wslow-146",
+      "q-en-wslow-147",
+      "q-en-wslow-148",
+      "q-en-wslow-149",
+      "q-en-wslow-150",
+      "q-en-wslow-151",
+      "q-en-wslow-152",
+      "q-en-wslow-153",
+      "q-en-wslow-154",
+      "q-en-wslow-155",
+      "q-en-wslow-156",
+      "q-en-wslow-157"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Uzupełnij luki (1–12) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
+     "items": [
+      "q-en-wgram-115",
+      "q-en-wgram-116",
+      "q-en-wgram-117",
+      "q-en-wgram-118",
+      "q-en-wgram-119",
+      "q-en-wgram-120",
+      "q-en-wgram-121",
+      "q-en-wgram-122",
+      "q-en-wgram-123",
+      "q-en-wgram-124",
+      "q-en-wgram-125",
+      "q-en-wgram-126"
+     ]
+    },
+    {
+     "kind": "biography",
+     "instruction": "Przeczytaj pytania (1–12) i wybierz odpowiedź: yes albo no. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wkult-037",
+      "q-en-wkult-035",
+      "q-en-wkult-036",
+      "q-en-wkult-038",
+      "q-en-wkult-040",
+      "q-en-wkult-039",
+      "q-en-wkult-042",
+      "q-en-wkult-041",
+      "q-en-wkult-043",
+      "q-en-wkult-044",
+      "q-en-wkult-046",
+      "q-en-wkult-045"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-en-woj-04",
+   "format": "wojewodzki",
+   "title": "Arkusz 4 – etap wojewódzki",
+   "tasks": [
+    {
+     "kind": "gapped-text",
+     "group": "g-en-wczyt-09",
+     "items": [
+      "q-en-wczyt-073",
+      "q-en-wczyt-074",
+      "q-en-wczyt-075",
+      "q-en-wczyt-076",
+      "q-en-wczyt-077",
+      "q-en-wczyt-078",
+      "q-en-wczyt-079",
+      "q-en-wczyt-080"
+     ]
+    },
+    {
+     "kind": "matching-people",
+     "group": "g-en-wczyt-10",
+     "items": [
+      "q-en-wczyt-081",
+      "q-en-wczyt-082",
+      "q-en-wczyt-083",
+      "q-en-wczyt-084",
+      "q-en-wczyt-085",
+      "q-en-wczyt-086",
+      "q-en-wczyt-087",
+      "q-en-wczyt-088",
+      "q-en-wczyt-089",
+      "q-en-wczyt-090",
+      "q-en-wczyt-091",
+      "q-en-wczyt-092",
+      "q-en-wczyt-093",
+      "q-en-wczyt-094",
+      "q-en-wczyt-095"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–10). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-wgram-127",
+      "q-en-wgram-128",
+      "q-en-wgram-129",
+      "q-en-wgram-130",
+      "q-en-wgram-131",
+      "q-en-wgram-132",
+      "q-en-wgram-133",
+      "q-en-wgram-134",
+      "q-en-wgram-135",
+      "q-en-wgram-136"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "instruction": "Uzupełnij luki (1–10) odpowiednią formą wyrazu utworzonego od wyrazu podanego na końcu zdania. Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-158",
+      "q-en-wslow-159",
+      "q-en-wslow-160",
+      "q-en-wslow-161",
+      "q-en-wslow-162",
+      "q-en-wslow-163",
+      "q-en-wslow-164",
+      "q-en-wslow-165",
+      "q-en-wslow-166",
+      "q-en-wslow-167"
+     ]
+    },
+    {
+     "kind": "triple-gap",
+     "instruction": "Uzupełnij luki w każdej trójce zdań (1–7) tym samym wyrazem, tak by zachować poprawność gramatyczną, ortograficzną i logiczną. Wpisywane słowo musi mieć taką samą formę we wszystkich trzech zdaniach. Przykład (0): make – I need to make the bed every morning. / Let's make a cake. / She will make a good teacher.",
+     "items": [
+      "q-en-wslow-168",
+      "q-en-wslow-169",
+      "q-en-wslow-170",
+      "q-en-wslow-171",
+      "q-en-wslow-172",
+      "q-en-wslow-173",
+      "q-en-wslow-174"
+     ]
+    },
+    {
+     "kind": "word-box",
+     "group": "g-en-wslow-05",
+     "items": [
+      "q-en-wslow-175",
+      "q-en-wslow-176",
+      "q-en-wslow-177",
+      "q-en-wslow-178",
+      "q-en-wslow-179",
+      "q-en-wslow-180",
+      "q-en-wslow-181",
+      "q-en-wslow-182",
+      "q-en-wslow-183",
+      "q-en-wslow-184"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Uzupełnij luki (1–10) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
+     "items": [
+      "q-en-wgram-137",
+      "q-en-wgram-138",
+      "q-en-wgram-139",
+      "q-en-wgram-140",
+      "q-en-wgram-141",
+      "q-en-wgram-142",
+      "q-en-wgram-143",
+      "q-en-wgram-144",
+      "q-en-wgram-145",
+      "q-en-wgram-146"
+     ]
+    },
+    {
+     "kind": "idiom",
+     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-185",
+      "q-en-wslow-186",
+      "q-en-wslow-187",
+      "q-en-wslow-188",
+      "q-en-wslow-189",
+      "q-en-wslow-190",
+      "q-en-wslow-191",
+      "q-en-wslow-192",
+      "q-en-wslow-193",
+      "q-en-wslow-194"
+     ]
+    },
+    {
+     "kind": "translation-write",
+     "instruction": "Przetłumacz fragmenty zdań (1–10) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-195",
+      "q-en-wslow-196",
+      "q-en-wslow-197",
+      "q-en-wslow-198",
+      "q-en-wslow-199",
+      "q-en-wslow-200",
+      "q-en-wslow-201",
+      "q-en-wslow-202",
+      "q-en-wslow-203",
+      "q-en-wslow-204"
+     ]
+    },
+    {
+     "kind": "biography",
+     "instruction": "W podanych punktach (1–10) wybierz odpowiedź, która poprawnie uzupełnia informację o sławnej osobie lub o kraju anglojęzycznym. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wkult-047",
+      "q-en-wkult-048",
+      "q-en-wkult-049",
+      "q-en-wkult-050",
+      "q-en-wkult-051",
+      "q-en-wkult-052",
+      "q-en-wkult-053",
+      "q-en-wkult-054",
+      "q-en-wkult-055",
+      "q-en-wkult-056"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-en-woj-05",
+   "format": "wojewodzki",
+   "title": "Arkusz 5 – etap wojewódzki",
+   "tasks": [
+    {
+     "kind": "choice-text",
+     "group": "g-en-wczyt-11",
+     "items": [
+      "q-en-wczyt-096",
+      "q-en-wczyt-097",
+      "q-en-wczyt-098",
+      "q-en-wczyt-099",
+      "q-en-wczyt-100",
+      "q-en-wczyt-101",
+      "q-en-wczyt-102",
+      "q-en-wczyt-103"
+     ]
+    },
+    {
+     "kind": "gapped-text",
+     "group": "g-en-wczyt-12",
+     "items": [
+      "q-en-wczyt-104",
+      "q-en-wczyt-105",
+      "q-en-wczyt-106",
+      "q-en-wczyt-107",
+      "q-en-wczyt-108",
+      "q-en-wczyt-109",
+      "q-en-wczyt-110"
+     ]
+    },
+    {
+     "kind": "open-cloze",
+     "group": "g-en-wgram-04",
+     "items": [
+      "q-en-wgram-147",
+      "q-en-wgram-148",
+      "q-en-wgram-149",
+      "q-en-wgram-150",
+      "q-en-wgram-151",
+      "q-en-wgram-152",
+      "q-en-wgram-153",
+      "q-en-wgram-154",
+      "q-en-wgram-155",
+      "q-en-wgram-156",
+      "q-en-wgram-157",
+      "q-en-wgram-158"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "group": "g-en-wslow-06",
+     "items": [
+      "q-en-wslow-205",
+      "q-en-wslow-206",
+      "q-en-wslow-207",
+      "q-en-wslow-208",
+      "q-en-wslow-209",
+      "q-en-wslow-210",
+      "q-en-wslow-211",
+      "q-en-wslow-212",
+      "q-en-wslow-213",
+      "q-en-wslow-214"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–12). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-wgram-159",
+      "q-en-wgram-160",
+      "q-en-wgram-161",
+      "q-en-wgram-162",
+      "q-en-wgram-163",
+      "q-en-wgram-164",
+      "q-en-wgram-165",
+      "q-en-wgram-166",
+      "q-en-wgram-167",
+      "q-en-wgram-168",
+      "q-en-wgram-169",
+      "q-en-wgram-170"
+     ]
+    },
+    {
+     "kind": "triple-gap",
+     "instruction": "Uzupełnij luki w każdej trójce zdań (1–8) tym samym wyrazem, tak by zachować poprawność gramatyczną, ortograficzną i logiczną. Wpisywane słowo musi mieć taką samą formę we wszystkich trzech zdaniach. Przykład (0): make – I need to make the bed every morning. / Let's make a cake. / She will make a good teacher.",
+     "items": [
+      "q-en-wslow-215",
+      "q-en-wslow-216",
+      "q-en-wslow-217",
+      "q-en-wslow-218",
+      "q-en-wslow-219",
+      "q-en-wslow-220",
+      "q-en-wslow-221",
+      "q-en-wslow-222"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Uzupełnij luki (1–12) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
+     "items": [
+      "q-en-wgram-171",
+      "q-en-wgram-172",
+      "q-en-wgram-173",
+      "q-en-wgram-174",
+      "q-en-wgram-175",
+      "q-en-wgram-176",
+      "q-en-wgram-177",
+      "q-en-wgram-178",
+      "q-en-wgram-179",
+      "q-en-wgram-180",
+      "q-en-wgram-181",
+      "q-en-wgram-182"
+     ]
+    },
+    {
+     "kind": "idiom",
+     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-223",
+      "q-en-wslow-224",
+      "q-en-wslow-225",
+      "q-en-wslow-226",
+      "q-en-wslow-227",
+      "q-en-wslow-228",
+      "q-en-wslow-229",
+      "q-en-wslow-230",
+      "q-en-wslow-231",
+      "q-en-wslow-232"
+     ]
+    },
+    {
+     "kind": "translation-write",
+     "instruction": "Przetłumacz fragmenty zdań (1–11) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-233",
+      "q-en-wslow-234",
+      "q-en-wslow-235",
+      "q-en-wslow-236",
+      "q-en-wslow-237",
+      "q-en-wslow-238",
+      "q-en-wslow-239",
+      "q-en-wslow-240",
+      "q-en-wslow-241",
+      "q-en-wslow-242",
+      "q-en-wslow-243"
+     ]
+    },
+    {
+     "kind": "biography",
+     "instruction": "W podanych punktach (1–10) wybierz odpowiedź, która poprawnie uzupełnia informację o sławnej osobie lub o kraju anglojęzycznym. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wkult-057",
+      "q-en-wkult-058",
+      "q-en-wkult-059",
+      "q-en-wkult-060",
+      "q-en-wkult-061",
+      "q-en-wkult-062",
+      "q-en-wkult-063",
+      "q-en-wkult-064",
+      "q-en-wkult-065",
+      "q-en-wkult-066"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-en-woj-06",
+   "format": "wojewodzki",
+   "title": "Arkusz 6 – etap wojewódzki",
+   "tasks": [
+    {
+     "kind": "choice-text",
+     "group": "g-en-wczyt-13",
+     "items": [
+      "q-en-wczyt-111",
+      "q-en-wczyt-112",
+      "q-en-wczyt-113",
+      "q-en-wczyt-114",
+      "q-en-wczyt-115",
+      "q-en-wczyt-116",
+      "q-en-wczyt-117",
+      "q-en-wczyt-118"
+     ]
+    },
+    {
+     "kind": "paragraph-matching",
+     "group": "g-en-wczyt-14",
+     "items": [
+      "q-en-wczyt-119",
+      "q-en-wczyt-120",
+      "q-en-wczyt-121",
+      "q-en-wczyt-122",
+      "q-en-wczyt-123",
+      "q-en-wczyt-124",
+      "q-en-wczyt-125",
+      "q-en-wczyt-126",
+      "q-en-wczyt-127"
+     ]
+    },
+    {
+     "kind": "open-cloze",
+     "group": "g-en-wgram-05",
+     "items": [
+      "q-en-wgram-183",
+      "q-en-wgram-184",
+      "q-en-wgram-185",
+      "q-en-wgram-186",
+      "q-en-wgram-187",
+      "q-en-wgram-188",
+      "q-en-wgram-189",
+      "q-en-wgram-190",
+      "q-en-wgram-191",
+      "q-en-wgram-192",
+      "q-en-wgram-193",
+      "q-en-wgram-194"
+     ]
+    },
+    {
+     "kind": "idiom",
+     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-244",
+      "q-en-wslow-245",
+      "q-en-wslow-246",
+      "q-en-wslow-247",
+      "q-en-wslow-248",
+      "q-en-wslow-249",
+      "q-en-wslow-250",
+      "q-en-wslow-251",
+      "q-en-wslow-252",
+      "q-en-wslow-253"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–12). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-wgram-195",
+      "q-en-wgram-196",
+      "q-en-wgram-197",
+      "q-en-wgram-198",
+      "q-en-wgram-199",
+      "q-en-wgram-200",
+      "q-en-wgram-201",
+      "q-en-wgram-202",
+      "q-en-wgram-203",
+      "q-en-wgram-204",
+      "q-en-wgram-205",
+      "q-en-wgram-206"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "group": "g-en-wslow-07",
+     "items": [
+      "q-en-wslow-254",
+      "q-en-wslow-255",
+      "q-en-wslow-256",
+      "q-en-wslow-257",
+      "q-en-wslow-258",
+      "q-en-wslow-259",
+      "q-en-wslow-260",
+      "q-en-wslow-261",
+      "q-en-wslow-262",
+      "q-en-wslow-263",
+      "q-en-wslow-264",
+      "q-en-wslow-265"
+     ]
+    },
+    {
+     "kind": "translation-write",
+     "instruction": "Przetłumacz fragmenty zdań (1–13) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-266",
+      "q-en-wslow-267",
+      "q-en-wslow-268",
+      "q-en-wslow-269",
+      "q-en-wslow-270",
+      "q-en-wslow-271",
+      "q-en-wslow-272",
+      "q-en-wslow-273",
+      "q-en-wslow-274",
+      "q-en-wslow-275",
+      "q-en-wslow-276",
+      "q-en-wslow-277",
+      "q-en-wslow-278"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Uzupełnij luki (1–12) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
+     "items": [
+      "q-en-wgram-207",
+      "q-en-wgram-208",
+      "q-en-wgram-209",
+      "q-en-wgram-210",
+      "q-en-wgram-211",
+      "q-en-wgram-212",
+      "q-en-wgram-213",
+      "q-en-wgram-214",
+      "q-en-wgram-215",
+      "q-en-wgram-216",
+      "q-en-wgram-217",
+      "q-en-wgram-218"
+     ]
+    },
+    {
+     "kind": "biography",
+     "instruction": "Przeczytaj pytania (1–12) i wybierz odpowiedź: yes albo no. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wkult-067",
+      "q-en-wkult-068",
+      "q-en-wkult-069",
+      "q-en-wkult-070",
+      "q-en-wkult-071",
+      "q-en-wkult-072",
+      "q-en-wkult-073",
+      "q-en-wkult-074",
+      "q-en-wkult-075",
+      "q-en-wkult-076",
+      "q-en-wkult-077",
+      "q-en-wkult-078"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-en-woj-07",
+   "format": "wojewodzki",
+   "title": "Arkusz 7 – etap wojewódzki",
+   "tasks": [
+    {
+     "kind": "gapped-text",
+     "group": "g-en-wczyt-15",
+     "items": [
+      "q-en-wczyt-128",
+      "q-en-wczyt-129",
+      "q-en-wczyt-130",
+      "q-en-wczyt-131",
+      "q-en-wczyt-132",
+      "q-en-wczyt-133",
+      "q-en-wczyt-134",
+      "q-en-wczyt-135"
+     ]
+    },
+    {
+     "kind": "matching-people",
+     "group": "g-en-wczyt-16",
+     "items": [
+      "q-en-wczyt-136",
+      "q-en-wczyt-137",
+      "q-en-wczyt-138",
+      "q-en-wczyt-139",
+      "q-en-wczyt-140",
+      "q-en-wczyt-141",
+      "q-en-wczyt-142",
+      "q-en-wczyt-143",
+      "q-en-wczyt-144",
+      "q-en-wczyt-145",
+      "q-en-wczyt-146",
+      "q-en-wczyt-147",
+      "q-en-wczyt-148",
+      "q-en-wczyt-149",
+      "q-en-wczyt-150"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–10). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-wgram-219",
+      "q-en-wgram-220",
+      "q-en-wgram-221",
+      "q-en-wgram-222",
+      "q-en-wgram-223",
+      "q-en-wgram-224",
+      "q-en-wgram-225",
+      "q-en-wgram-226",
+      "q-en-wgram-227",
+      "q-en-wgram-228"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "instruction": "Uzupełnij luki (1–10) odpowiednią formą wyrazu utworzonego od wyrazu podanego na końcu zdania. Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-279",
+      "q-en-wslow-280",
+      "q-en-wslow-281",
+      "q-en-wslow-282",
+      "q-en-wslow-283",
+      "q-en-wslow-284",
+      "q-en-wslow-285",
+      "q-en-wslow-286",
+      "q-en-wslow-287",
+      "q-en-wslow-288"
+     ]
+    },
+    {
+     "kind": "triple-gap",
+     "instruction": "Uzupełnij luki w każdej trójce zdań (1–7) tym samym wyrazem, tak by zachować poprawność gramatyczną, ortograficzną i logiczną. Wpisywane słowo musi mieć taką samą formę we wszystkich trzech zdaniach. Przykład (0): make – I need to make the bed every morning. / Let's make a cake. / She will make a good teacher.",
+     "items": [
+      "q-en-wslow-289",
+      "q-en-wslow-290",
+      "q-en-wslow-291",
+      "q-en-wslow-292",
+      "q-en-wslow-293",
+      "q-en-wslow-294",
+      "q-en-wslow-295"
+     ]
+    },
+    {
+     "kind": "word-box",
+     "group": "g-en-wslow-08",
+     "items": [
+      "q-en-wslow-296",
+      "q-en-wslow-297",
+      "q-en-wslow-298",
+      "q-en-wslow-299",
+      "q-en-wslow-300",
+      "q-en-wslow-301",
+      "q-en-wslow-302",
+      "q-en-wslow-303",
+      "q-en-wslow-304",
+      "q-en-wslow-305"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Uzupełnij luki (1–10) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
+     "items": [
+      "q-en-wgram-229",
+      "q-en-wgram-230",
+      "q-en-wgram-231",
+      "q-en-wgram-232",
+      "q-en-wgram-233",
+      "q-en-wgram-234",
+      "q-en-wgram-235",
+      "q-en-wgram-236",
+      "q-en-wgram-237",
+      "q-en-wgram-238"
+     ]
+    },
+    {
+     "kind": "idiom",
+     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-306",
+      "q-en-wslow-307",
+      "q-en-wslow-308",
+      "q-en-wslow-309",
+      "q-en-wslow-310",
+      "q-en-wslow-311",
+      "q-en-wslow-312",
+      "q-en-wslow-313",
+      "q-en-wslow-314",
+      "q-en-wslow-315"
+     ]
+    },
+    {
+     "kind": "translation-write",
+     "instruction": "Przetłumacz fragmenty zdań (1–10) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-316",
+      "q-en-wslow-317",
+      "q-en-wslow-318",
+      "q-en-wslow-319",
+      "q-en-wslow-320",
+      "q-en-wslow-321",
+      "q-en-wslow-322",
+      "q-en-wslow-323",
+      "q-en-wslow-324",
+      "q-en-wslow-325"
+     ]
+    },
+    {
+     "kind": "biography",
+     "instruction": "W podanych punktach (1–10) wybierz odpowiedź, która poprawnie uzupełnia informację o sławnej osobie lub o kraju anglojęzycznym. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wkult-079",
+      "q-en-wkult-080",
+      "q-en-wkult-081",
+      "q-en-wkult-082",
+      "q-en-wkult-083",
+      "q-en-wkult-084",
+      "q-en-wkult-085",
+      "q-en-wkult-086",
+      "q-en-wkult-087",
+      "q-en-wkult-088"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-en-woj-08",
+   "format": "wojewodzki",
+   "title": "Arkusz 8 – etap wojewódzki",
+   "tasks": [
+    {
+     "kind": "choice-text",
+     "group": "g-en-wczyt-17",
+     "items": [
+      "q-en-wczyt-151",
+      "q-en-wczyt-152",
+      "q-en-wczyt-153",
+      "q-en-wczyt-154",
+      "q-en-wczyt-155",
+      "q-en-wczyt-156",
+      "q-en-wczyt-157",
+      "q-en-wczyt-158"
+     ]
+    },
+    {
+     "kind": "gapped-text",
+     "group": "g-en-wczyt-18",
+     "items": [
+      "q-en-wczyt-159",
+      "q-en-wczyt-160",
+      "q-en-wczyt-161",
+      "q-en-wczyt-162",
+      "q-en-wczyt-163",
+      "q-en-wczyt-164",
+      "q-en-wczyt-165"
+     ]
+    },
+    {
+     "kind": "open-cloze",
+     "group": "g-en-wgram-06",
+     "items": [
+      "q-en-wgram-239",
+      "q-en-wgram-240",
+      "q-en-wgram-241",
+      "q-en-wgram-242",
+      "q-en-wgram-243",
+      "q-en-wgram-244",
+      "q-en-wgram-245",
+      "q-en-wgram-246",
+      "q-en-wgram-247",
+      "q-en-wgram-248",
+      "q-en-wgram-249",
+      "q-en-wgram-250"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "group": "g-en-wslow-09",
+     "items": [
+      "q-en-wslow-326",
+      "q-en-wslow-327",
+      "q-en-wslow-328",
+      "q-en-wslow-329",
+      "q-en-wslow-330",
+      "q-en-wslow-331",
+      "q-en-wslow-332",
+      "q-en-wslow-333",
+      "q-en-wslow-334",
+      "q-en-wslow-335"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–12). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-wgram-251",
+      "q-en-wgram-252",
+      "q-en-wgram-253",
+      "q-en-wgram-254",
+      "q-en-wgram-255",
+      "q-en-wgram-256",
+      "q-en-wgram-257",
+      "q-en-wgram-258",
+      "q-en-wgram-259",
+      "q-en-wgram-260",
+      "q-en-wgram-261",
+      "q-en-wgram-262"
+     ]
+    },
+    {
+     "kind": "triple-gap",
+     "instruction": "Uzupełnij luki w każdej trójce zdań (1–8) tym samym wyrazem, tak by zachować poprawność gramatyczną, ortograficzną i logiczną. Wpisywane słowo musi mieć taką samą formę we wszystkich trzech zdaniach. Przykład (0): make – I need to make the bed every morning. / Let's make a cake. / She will make a good teacher.",
+     "items": [
+      "q-en-wslow-336",
+      "q-en-wslow-337",
+      "q-en-wslow-338",
+      "q-en-wslow-339",
+      "q-en-wslow-340",
+      "q-en-wslow-341",
+      "q-en-wslow-342",
+      "q-en-wslow-343"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Uzupełnij luki (1–12) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
+     "items": [
+      "q-en-wgram-263",
+      "q-en-wgram-264",
+      "q-en-wgram-265",
+      "q-en-wgram-266",
+      "q-en-wgram-267",
+      "q-en-wgram-268",
+      "q-en-wgram-269",
+      "q-en-wgram-270",
+      "q-en-wgram-271",
+      "q-en-wgram-272",
+      "q-en-wgram-273",
+      "q-en-wgram-274"
+     ]
+    },
+    {
+     "kind": "idiom",
+     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-344",
+      "q-en-wslow-345",
+      "q-en-wslow-346",
+      "q-en-wslow-347",
+      "q-en-wslow-348",
+      "q-en-wslow-349",
+      "q-en-wslow-350",
+      "q-en-wslow-351",
+      "q-en-wslow-352",
+      "q-en-wslow-353"
+     ]
+    },
+    {
+     "kind": "translation-write",
+     "instruction": "Przetłumacz fragmenty zdań (1–11) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-354",
+      "q-en-wslow-355",
+      "q-en-wslow-356",
+      "q-en-wslow-357",
+      "q-en-wslow-358",
+      "q-en-wslow-359",
+      "q-en-wslow-360",
+      "q-en-wslow-361",
+      "q-en-wslow-362",
+      "q-en-wslow-363",
+      "q-en-wslow-364"
+     ]
+    },
+    {
+     "kind": "biography",
+     "instruction": "W podanych punktach (1–10) wybierz odpowiedź, która poprawnie uzupełnia informację o sławnej osobie lub o kraju anglojęzycznym. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wkult-089",
+      "q-en-wkult-090",
+      "q-en-wkult-091",
+      "q-en-wkult-092",
+      "q-en-wkult-093",
+      "q-en-wkult-094",
+      "q-en-wkult-095",
+      "q-en-wkult-096",
+      "q-en-wkult-097",
+      "q-en-wkult-098"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-en-woj-09",
+   "format": "wojewodzki",
+   "title": "Arkusz 9 – etap wojewódzki",
+   "tasks": [
+    {
+     "kind": "choice-text",
+     "group": "g-en-wczyt-19",
+     "items": [
+      "q-en-wczyt-166",
+      "q-en-wczyt-167",
+      "q-en-wczyt-168",
+      "q-en-wczyt-169",
+      "q-en-wczyt-170",
+      "q-en-wczyt-171",
+      "q-en-wczyt-172",
+      "q-en-wczyt-173"
+     ]
+    },
+    {
+     "kind": "paragraph-matching",
+     "group": "g-en-wczyt-20",
+     "items": [
+      "q-en-wczyt-174",
+      "q-en-wczyt-175",
+      "q-en-wczyt-176",
+      "q-en-wczyt-177",
+      "q-en-wczyt-178",
+      "q-en-wczyt-179",
+      "q-en-wczyt-180",
+      "q-en-wczyt-181",
+      "q-en-wczyt-182"
+     ]
+    },
+    {
+     "kind": "open-cloze",
+     "group": "g-en-wgram-07",
+     "items": [
+      "q-en-wgram-275",
+      "q-en-wgram-276",
+      "q-en-wgram-277",
+      "q-en-wgram-278",
+      "q-en-wgram-279",
+      "q-en-wgram-280",
+      "q-en-wgram-281",
+      "q-en-wgram-282",
+      "q-en-wgram-283",
+      "q-en-wgram-284",
+      "q-en-wgram-285",
+      "q-en-wgram-286"
+     ]
+    },
+    {
+     "kind": "idiom",
+     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-365",
+      "q-en-wslow-366",
+      "q-en-wslow-367",
+      "q-en-wslow-368",
+      "q-en-wslow-369",
+      "q-en-wslow-370",
+      "q-en-wslow-371",
+      "q-en-wslow-372",
+      "q-en-wslow-373",
+      "q-en-wslow-374"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–12). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-wgram-287",
+      "q-en-wgram-288",
+      "q-en-wgram-289",
+      "q-en-wgram-290",
+      "q-en-wgram-291",
+      "q-en-wgram-292",
+      "q-en-wgram-293",
+      "q-en-wgram-294",
+      "q-en-wgram-295",
+      "q-en-wgram-296",
+      "q-en-wgram-297",
+      "q-en-wgram-298"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "group": "g-en-wslow-10",
+     "items": [
+      "q-en-wslow-375",
+      "q-en-wslow-376",
+      "q-en-wslow-377",
+      "q-en-wslow-378",
+      "q-en-wslow-379",
+      "q-en-wslow-380",
+      "q-en-wslow-381",
+      "q-en-wslow-382",
+      "q-en-wslow-383",
+      "q-en-wslow-384",
+      "q-en-wslow-385",
+      "q-en-wslow-386"
+     ]
+    },
+    {
+     "kind": "translation-write",
+     "instruction": "Przetłumacz fragmenty zdań (1–13) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-387",
+      "q-en-wslow-388",
+      "q-en-wslow-389",
+      "q-en-wslow-390",
+      "q-en-wslow-391",
+      "q-en-wslow-392",
+      "q-en-wslow-393",
+      "q-en-wslow-394",
+      "q-en-wslow-395",
+      "q-en-wslow-396",
+      "q-en-wslow-397",
+      "q-en-wslow-398",
+      "q-en-wslow-399"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Uzupełnij luki (1–12) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
+     "items": [
+      "q-en-wgram-299",
+      "q-en-wgram-300",
+      "q-en-wgram-301",
+      "q-en-wgram-302",
+      "q-en-wgram-303",
+      "q-en-wgram-304",
+      "q-en-wgram-305",
+      "q-en-wgram-306",
+      "q-en-wgram-307",
+      "q-en-wgram-308",
+      "q-en-wgram-309",
+      "q-en-wgram-310"
+     ]
+    },
+    {
+     "kind": "biography",
+     "instruction": "Przeczytaj pytania (1–12) i wybierz odpowiedź: yes albo no. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wkult-099",
+      "q-en-wkult-100",
+      "q-en-wkult-101",
+      "q-en-wkult-102",
+      "q-en-wkult-103",
+      "q-en-wkult-104",
+      "q-en-wkult-105",
+      "q-en-wkult-106",
+      "q-en-wkult-107",
+      "q-en-wkult-108",
+      "q-en-wkult-109",
+      "q-en-wkult-110"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-en-woj-10",
+   "format": "wojewodzki",
+   "title": "Arkusz 10 – etap wojewódzki",
+   "tasks": [
+    {
+     "kind": "gapped-text",
+     "group": "g-en-wczyt-21",
+     "items": [
+      "q-en-wczyt-183",
+      "q-en-wczyt-184",
+      "q-en-wczyt-185",
+      "q-en-wczyt-186",
+      "q-en-wczyt-187",
+      "q-en-wczyt-188",
+      "q-en-wczyt-189",
+      "q-en-wczyt-190"
+     ]
+    },
+    {
+     "kind": "matching-people",
+     "group": "g-en-wczyt-22",
+     "items": [
+      "q-en-wczyt-191",
+      "q-en-wczyt-192",
+      "q-en-wczyt-193",
+      "q-en-wczyt-194",
+      "q-en-wczyt-195",
+      "q-en-wczyt-196",
+      "q-en-wczyt-197",
+      "q-en-wczyt-198",
+      "q-en-wczyt-199",
+      "q-en-wczyt-200",
+      "q-en-wczyt-201",
+      "q-en-wczyt-202",
+      "q-en-wczyt-203",
+      "q-en-wczyt-204",
+      "q-en-wczyt-205"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–10). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-wgram-311",
+      "q-en-wgram-312",
+      "q-en-wgram-313",
+      "q-en-wgram-314",
+      "q-en-wgram-315",
+      "q-en-wgram-316",
+      "q-en-wgram-317",
+      "q-en-wgram-318",
+      "q-en-wgram-319",
+      "q-en-wgram-320"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "instruction": "Uzupełnij luki (1–10) odpowiednią formą wyrazu utworzonego od wyrazu podanego na końcu zdania. Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-400",
+      "q-en-wslow-401",
+      "q-en-wslow-402",
+      "q-en-wslow-403",
+      "q-en-wslow-404",
+      "q-en-wslow-405",
+      "q-en-wslow-406",
+      "q-en-wslow-407",
+      "q-en-wslow-408",
+      "q-en-wslow-409"
+     ]
+    },
+    {
+     "kind": "triple-gap",
+     "instruction": "Uzupełnij luki w każdej trójce zdań (1–7) tym samym wyrazem, tak by zachować poprawność gramatyczną, ortograficzną i logiczną. Wpisywane słowo musi mieć taką samą formę we wszystkich trzech zdaniach. Przykład (0): make – I need to make the bed every morning. / Let's make a cake. / She will make a good teacher.",
+     "items": [
+      "q-en-wslow-410",
+      "q-en-wslow-411",
+      "q-en-wslow-412",
+      "q-en-wslow-413",
+      "q-en-wslow-414",
+      "q-en-wslow-415",
+      "q-en-wslow-416"
+     ]
+    },
+    {
+     "kind": "word-box",
+     "group": "g-en-wslow-11",
+     "items": [
+      "q-en-wslow-417",
+      "q-en-wslow-418",
+      "q-en-wslow-419",
+      "q-en-wslow-420",
+      "q-en-wslow-421",
+      "q-en-wslow-422",
+      "q-en-wslow-423",
+      "q-en-wslow-424",
+      "q-en-wslow-425",
+      "q-en-wslow-426"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Uzupełnij luki (1–10) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
+     "items": [
+      "q-en-wgram-321",
+      "q-en-wgram-322",
+      "q-en-wgram-323",
+      "q-en-wgram-324",
+      "q-en-wgram-325",
+      "q-en-wgram-326",
+      "q-en-wgram-327",
+      "q-en-wgram-328",
+      "q-en-wgram-329",
+      "q-en-wgram-330"
+     ]
+    },
+    {
+     "kind": "idiom",
+     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-427",
+      "q-en-wslow-428",
+      "q-en-wslow-429",
+      "q-en-wslow-430",
+      "q-en-wslow-431",
+      "q-en-wslow-432",
+      "q-en-wslow-433",
+      "q-en-wslow-434",
+      "q-en-wslow-435",
+      "q-en-wslow-436"
+     ]
+    },
+    {
+     "kind": "translation-write",
+     "instruction": "Przetłumacz fragmenty zdań (1–10) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-437",
+      "q-en-wslow-438",
+      "q-en-wslow-439",
+      "q-en-wslow-440",
+      "q-en-wslow-441",
+      "q-en-wslow-442",
+      "q-en-wslow-443",
+      "q-en-wslow-444",
+      "q-en-wslow-445",
+      "q-en-wslow-446"
+     ]
+    },
+    {
+     "kind": "biography",
+     "instruction": "W podanych punktach (1–10) wybierz odpowiedź, która poprawnie uzupełnia informację o sławnej osobie lub o kraju anglojęzycznym. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wkult-111",
+      "q-en-wkult-112",
+      "q-en-wkult-113",
+      "q-en-wkult-114",
+      "q-en-wkult-115",
+      "q-en-wkult-116",
+      "q-en-wkult-117",
+      "q-en-wkult-118",
+      "q-en-wkult-119",
+      "q-en-wkult-120"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-en-woj-11",
+   "format": "wojewodzki",
+   "title": "Arkusz 11 – etap wojewódzki",
+   "tasks": [
+    {
+     "kind": "choice-text",
+     "group": "g-en-wczyt-23",
+     "items": [
+      "q-en-wczyt-206",
+      "q-en-wczyt-207",
+      "q-en-wczyt-208",
+      "q-en-wczyt-209",
+      "q-en-wczyt-210",
+      "q-en-wczyt-211",
+      "q-en-wczyt-212",
+      "q-en-wczyt-213"
+     ]
+    },
+    {
+     "kind": "gapped-text",
+     "group": "g-en-wczyt-24",
+     "items": [
+      "q-en-wczyt-214",
+      "q-en-wczyt-215",
+      "q-en-wczyt-216",
+      "q-en-wczyt-217",
+      "q-en-wczyt-218",
+      "q-en-wczyt-219",
+      "q-en-wczyt-220"
+     ]
+    },
+    {
+     "kind": "open-cloze",
+     "group": "g-en-wgram-08",
+     "items": [
+      "q-en-wgram-331",
+      "q-en-wgram-332",
+      "q-en-wgram-333",
+      "q-en-wgram-334",
+      "q-en-wgram-335",
+      "q-en-wgram-336",
+      "q-en-wgram-337",
+      "q-en-wgram-338",
+      "q-en-wgram-339",
+      "q-en-wgram-340",
+      "q-en-wgram-341",
+      "q-en-wgram-342"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "group": "g-en-wslow-12",
+     "items": [
+      "q-en-wslow-447",
+      "q-en-wslow-448",
+      "q-en-wslow-449",
+      "q-en-wslow-450",
+      "q-en-wslow-451",
+      "q-en-wslow-452",
+      "q-en-wslow-453",
+      "q-en-wslow-454",
+      "q-en-wslow-455",
+      "q-en-wslow-456"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–12). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-wgram-343",
+      "q-en-wgram-344",
+      "q-en-wgram-345",
+      "q-en-wgram-346",
+      "q-en-wgram-347",
+      "q-en-wgram-348",
+      "q-en-wgram-349",
+      "q-en-wgram-350",
+      "q-en-wgram-351",
+      "q-en-wgram-352",
+      "q-en-wgram-353",
+      "q-en-wgram-354"
+     ]
+    },
+    {
+     "kind": "triple-gap",
+     "instruction": "Uzupełnij luki w każdej trójce zdań (1–8) tym samym wyrazem, tak by zachować poprawność gramatyczną, ortograficzną i logiczną. Wpisywane słowo musi mieć taką samą formę we wszystkich trzech zdaniach. Przykład (0): make – I need to make the bed every morning. / Let's make a cake. / She will make a good teacher.",
+     "items": [
+      "q-en-wslow-457",
+      "q-en-wslow-458",
+      "q-en-wslow-459",
+      "q-en-wslow-460",
+      "q-en-wslow-461",
+      "q-en-wslow-462",
+      "q-en-wslow-463",
+      "q-en-wslow-464"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Uzupełnij luki (1–12) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
+     "items": [
+      "q-en-wgram-355",
+      "q-en-wgram-356",
+      "q-en-wgram-357",
+      "q-en-wgram-358",
+      "q-en-wgram-359",
+      "q-en-wgram-360",
+      "q-en-wgram-361",
+      "q-en-wgram-362",
+      "q-en-wgram-363",
+      "q-en-wgram-364",
+      "q-en-wgram-365",
+      "q-en-wgram-366"
+     ]
+    },
+    {
+     "kind": "idiom",
+     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-465",
+      "q-en-wslow-466",
+      "q-en-wslow-467",
+      "q-en-wslow-468",
+      "q-en-wslow-469",
+      "q-en-wslow-470",
+      "q-en-wslow-471",
+      "q-en-wslow-472",
+      "q-en-wslow-473",
+      "q-en-wslow-474"
+     ]
+    },
+    {
+     "kind": "translation-write",
+     "instruction": "Przetłumacz fragmenty zdań (1–11) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-475",
+      "q-en-wslow-476",
+      "q-en-wslow-477",
+      "q-en-wslow-478",
+      "q-en-wslow-479",
+      "q-en-wslow-480",
+      "q-en-wslow-481",
+      "q-en-wslow-482",
+      "q-en-wslow-483",
+      "q-en-wslow-484",
+      "q-en-wslow-485"
+     ]
+    },
+    {
+     "kind": "biography",
+     "instruction": "W podanych punktach (1–10) wybierz odpowiedź, która poprawnie uzupełnia informację o sławnej osobie lub o kraju anglojęzycznym. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wkult-121",
+      "q-en-wkult-122",
+      "q-en-wkult-123",
+      "q-en-wkult-124",
+      "q-en-wkult-125",
+      "q-en-wkult-126",
+      "q-en-wkult-127",
+      "q-en-wkult-128",
+      "q-en-wkult-129",
+      "q-en-wkult-130"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-en-woj-12",
+   "format": "wojewodzki",
+   "title": "Arkusz 12 – etap wojewódzki",
+   "tasks": [
+    {
+     "kind": "choice-text",
+     "group": "g-en-wczyt-25",
+     "items": [
+      "q-en-wczyt-221",
+      "q-en-wczyt-222",
+      "q-en-wczyt-223",
+      "q-en-wczyt-224",
+      "q-en-wczyt-225",
+      "q-en-wczyt-226",
+      "q-en-wczyt-227",
+      "q-en-wczyt-228"
+     ]
+    },
+    {
+     "kind": "paragraph-matching",
+     "group": "g-en-wczyt-26",
+     "items": [
+      "q-en-wczyt-229",
+      "q-en-wczyt-230",
+      "q-en-wczyt-231",
+      "q-en-wczyt-232",
+      "q-en-wczyt-233",
+      "q-en-wczyt-234",
+      "q-en-wczyt-235",
+      "q-en-wczyt-236",
+      "q-en-wczyt-237"
+     ]
+    },
+    {
+     "kind": "open-cloze",
+     "group": "g-en-wgram-09",
+     "items": [
+      "q-en-wgram-367",
+      "q-en-wgram-368",
+      "q-en-wgram-369",
+      "q-en-wgram-370",
+      "q-en-wgram-371",
+      "q-en-wgram-372",
+      "q-en-wgram-373",
+      "q-en-wgram-374",
+      "q-en-wgram-375",
+      "q-en-wgram-376",
+      "q-en-wgram-377",
+      "q-en-wgram-378"
+     ]
+    },
+    {
+     "kind": "idiom",
+     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-486",
+      "q-en-wslow-487",
+      "q-en-wslow-488",
+      "q-en-wslow-489",
+      "q-en-wslow-490",
+      "q-en-wslow-491",
+      "q-en-wslow-492",
+      "q-en-wslow-493",
+      "q-en-wslow-494",
+      "q-en-wslow-495"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–12). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-wgram-379",
+      "q-en-wgram-380",
+      "q-en-wgram-381",
+      "q-en-wgram-382",
+      "q-en-wgram-383",
+      "q-en-wgram-384",
+      "q-en-wgram-385",
+      "q-en-wgram-386",
+      "q-en-wgram-387",
+      "q-en-wgram-388",
+      "q-en-wgram-389",
+      "q-en-wgram-390"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "group": "g-en-wslow-13",
+     "items": [
+      "q-en-wslow-496",
+      "q-en-wslow-497",
+      "q-en-wslow-498",
+      "q-en-wslow-499",
+      "q-en-wslow-500",
+      "q-en-wslow-501",
+      "q-en-wslow-502",
+      "q-en-wslow-503",
+      "q-en-wslow-504",
+      "q-en-wslow-505",
+      "q-en-wslow-506",
+      "q-en-wslow-507"
+     ]
+    },
+    {
+     "kind": "translation-write",
+     "instruction": "Przetłumacz fragmenty zdań (1–13) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-508",
+      "q-en-wslow-509",
+      "q-en-wslow-510",
+      "q-en-wslow-511",
+      "q-en-wslow-512",
+      "q-en-wslow-513",
+      "q-en-wslow-514",
+      "q-en-wslow-515",
+      "q-en-wslow-516",
+      "q-en-wslow-517",
+      "q-en-wslow-518",
+      "q-en-wslow-519",
+      "q-en-wslow-520"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Uzupełnij luki (1–12) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
+     "items": [
+      "q-en-wgram-391",
+      "q-en-wgram-392",
+      "q-en-wgram-393",
+      "q-en-wgram-394",
+      "q-en-wgram-395",
+      "q-en-wgram-396",
+      "q-en-wgram-397",
+      "q-en-wgram-398",
+      "q-en-wgram-399",
+      "q-en-wgram-400",
+      "q-en-wgram-401",
+      "q-en-wgram-402"
+     ]
+    },
+    {
+     "kind": "biography",
+     "instruction": "Przeczytaj pytania (1–12) i wybierz odpowiedź: yes albo no. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wkult-131",
+      "q-en-wkult-132",
+      "q-en-wkult-133",
+      "q-en-wkult-134",
+      "q-en-wkult-135",
+      "q-en-wkult-136",
+      "q-en-wkult-137",
+      "q-en-wkult-138",
+      "q-en-wkult-139",
+      "q-en-wkult-140",
+      "q-en-wkult-141",
+      "q-en-wkult-142"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-en-woj-13",
+   "format": "wojewodzki",
+   "title": "Arkusz 13 – etap wojewódzki",
+   "tasks": [
+    {
+     "kind": "gapped-text",
+     "group": "g-en-wczyt-27",
+     "items": [
+      "q-en-wczyt-238",
+      "q-en-wczyt-239",
+      "q-en-wczyt-240",
+      "q-en-wczyt-241",
+      "q-en-wczyt-242",
+      "q-en-wczyt-243",
+      "q-en-wczyt-244",
+      "q-en-wczyt-245"
+     ]
+    },
+    {
+     "kind": "matching-people",
+     "group": "g-en-wczyt-28",
+     "items": [
+      "q-en-wczyt-246",
+      "q-en-wczyt-247",
+      "q-en-wczyt-248",
+      "q-en-wczyt-249",
+      "q-en-wczyt-250",
+      "q-en-wczyt-251",
+      "q-en-wczyt-252",
+      "q-en-wczyt-253",
+      "q-en-wczyt-254",
+      "q-en-wczyt-255",
+      "q-en-wczyt-256",
+      "q-en-wczyt-257",
+      "q-en-wczyt-258",
+      "q-en-wczyt-259",
+      "q-en-wczyt-260"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–10). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-wgram-403",
+      "q-en-wgram-404",
+      "q-en-wgram-405",
+      "q-en-wgram-406",
+      "q-en-wgram-407",
+      "q-en-wgram-408",
+      "q-en-wgram-409",
+      "q-en-wgram-410",
+      "q-en-wgram-411",
+      "q-en-wgram-412"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "instruction": "Uzupełnij luki (1–10) odpowiednią formą wyrazu utworzonego od wyrazu podanego na końcu zdania. Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-521",
+      "q-en-wslow-522",
+      "q-en-wslow-523",
+      "q-en-wslow-524",
+      "q-en-wslow-525",
+      "q-en-wslow-526",
+      "q-en-wslow-527",
+      "q-en-wslow-528",
+      "q-en-wslow-529",
+      "q-en-wslow-530"
+     ]
+    },
+    {
+     "kind": "triple-gap",
+     "instruction": "Uzupełnij luki w każdej trójce zdań (1–7) tym samym wyrazem, tak by zachować poprawność gramatyczną, ortograficzną i logiczną. Wpisywane słowo musi mieć taką samą formę we wszystkich trzech zdaniach. Przykład (0): make – I need to make the bed every morning. / Let's make a cake. / She will make a good teacher.",
+     "items": [
+      "q-en-wslow-531",
+      "q-en-wslow-532",
+      "q-en-wslow-533",
+      "q-en-wslow-534",
+      "q-en-wslow-535",
+      "q-en-wslow-536",
+      "q-en-wslow-537"
+     ]
+    },
+    {
+     "kind": "word-box",
+     "group": "g-en-wslow-14",
+     "items": [
+      "q-en-wslow-538",
+      "q-en-wslow-539",
+      "q-en-wslow-540",
+      "q-en-wslow-541",
+      "q-en-wslow-542",
+      "q-en-wslow-543",
+      "q-en-wslow-544",
+      "q-en-wslow-545",
+      "q-en-wslow-546",
+      "q-en-wslow-547"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Uzupełnij luki (1–10) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
+     "items": [
+      "q-en-wgram-413",
+      "q-en-wgram-414",
+      "q-en-wgram-415",
+      "q-en-wgram-416",
+      "q-en-wgram-417",
+      "q-en-wgram-418",
+      "q-en-wgram-419",
+      "q-en-wgram-420",
+      "q-en-wgram-421",
+      "q-en-wgram-422"
+     ]
+    },
+    {
+     "kind": "idiom",
+     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-548",
+      "q-en-wslow-549",
+      "q-en-wslow-550",
+      "q-en-wslow-551",
+      "q-en-wslow-552",
+      "q-en-wslow-553",
+      "q-en-wslow-554",
+      "q-en-wslow-555",
+      "q-en-wslow-556",
+      "q-en-wslow-557"
+     ]
+    },
+    {
+     "kind": "translation-write",
+     "instruction": "Przetłumacz fragmenty zdań (1–10) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-558",
+      "q-en-wslow-559",
+      "q-en-wslow-560",
+      "q-en-wslow-561",
+      "q-en-wslow-562",
+      "q-en-wslow-563",
+      "q-en-wslow-564",
+      "q-en-wslow-565",
+      "q-en-wslow-566",
+      "q-en-wslow-567"
+     ]
+    },
+    {
+     "kind": "biography",
+     "instruction": "W podanych punktach (1–10) wybierz odpowiedź, która poprawnie uzupełnia informację o sławnej osobie lub o kraju anglojęzycznym. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wkult-143",
+      "q-en-wkult-144",
+      "q-en-wkult-145",
+      "q-en-wkult-146",
+      "q-en-wkult-147",
+      "q-en-wkult-148",
+      "q-en-wkult-149",
+      "q-en-wkult-150",
+      "q-en-wkult-151",
+      "q-en-wkult-152"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-en-woj-14",
+   "format": "wojewodzki",
+   "title": "Arkusz 14 – etap wojewódzki",
+   "tasks": [
+    {
+     "kind": "choice-text",
+     "group": "g-en-wczyt-29",
+     "items": [
+      "q-en-wczyt-261",
+      "q-en-wczyt-262",
+      "q-en-wczyt-263",
+      "q-en-wczyt-264",
+      "q-en-wczyt-265",
+      "q-en-wczyt-266",
+      "q-en-wczyt-267",
+      "q-en-wczyt-268"
+     ]
+    },
+    {
+     "kind": "gapped-text",
+     "group": "g-en-wczyt-30",
+     "items": [
+      "q-en-wczyt-269",
+      "q-en-wczyt-270",
+      "q-en-wczyt-271",
+      "q-en-wczyt-272",
+      "q-en-wczyt-273",
+      "q-en-wczyt-274",
+      "q-en-wczyt-275"
+     ]
+    },
+    {
+     "kind": "open-cloze",
+     "group": "g-en-wgram-10",
+     "items": [
+      "q-en-wgram-423",
+      "q-en-wgram-424",
+      "q-en-wgram-425",
+      "q-en-wgram-426",
+      "q-en-wgram-427",
+      "q-en-wgram-428",
+      "q-en-wgram-429",
+      "q-en-wgram-430",
+      "q-en-wgram-431",
+      "q-en-wgram-432",
+      "q-en-wgram-433",
+      "q-en-wgram-434"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "group": "g-en-wslow-15",
+     "items": [
+      "q-en-wslow-568",
+      "q-en-wslow-569",
+      "q-en-wslow-570",
+      "q-en-wslow-571",
+      "q-en-wslow-572",
+      "q-en-wslow-573",
+      "q-en-wslow-574",
+      "q-en-wslow-575",
+      "q-en-wslow-576",
+      "q-en-wslow-577"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–12). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-wgram-435",
+      "q-en-wgram-436",
+      "q-en-wgram-437",
+      "q-en-wgram-438",
+      "q-en-wgram-439",
+      "q-en-wgram-440",
+      "q-en-wgram-441",
+      "q-en-wgram-442",
+      "q-en-wgram-443",
+      "q-en-wgram-444",
+      "q-en-wgram-445",
+      "q-en-wgram-446"
+     ]
+    },
+    {
+     "kind": "triple-gap",
+     "instruction": "Uzupełnij luki w każdej trójce zdań (1–8) tym samym wyrazem, tak by zachować poprawność gramatyczną, ortograficzną i logiczną. Wpisywane słowo musi mieć taką samą formę we wszystkich trzech zdaniach. Przykład (0): make – I need to make the bed every morning. / Let's make a cake. / She will make a good teacher.",
+     "items": [
+      "q-en-wslow-578",
+      "q-en-wslow-579",
+      "q-en-wslow-580",
+      "q-en-wslow-581",
+      "q-en-wslow-582",
+      "q-en-wslow-583",
+      "q-en-wslow-584",
+      "q-en-wslow-585"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Uzupełnij luki (1–12) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
+     "items": [
+      "q-en-wgram-447",
+      "q-en-wgram-448",
+      "q-en-wgram-449",
+      "q-en-wgram-450",
+      "q-en-wgram-451",
+      "q-en-wgram-452",
+      "q-en-wgram-453",
+      "q-en-wgram-454",
+      "q-en-wgram-455",
+      "q-en-wgram-456",
+      "q-en-wgram-457",
+      "q-en-wgram-458"
+     ]
+    },
+    {
+     "kind": "idiom",
+     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-586",
+      "q-en-wslow-587",
+      "q-en-wslow-588",
+      "q-en-wslow-589",
+      "q-en-wslow-590",
+      "q-en-wslow-591",
+      "q-en-wslow-592",
+      "q-en-wslow-593",
+      "q-en-wslow-594",
+      "q-en-wslow-595"
+     ]
+    },
+    {
+     "kind": "translation-write",
+     "instruction": "Przetłumacz fragmenty zdań (1–11) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-596",
+      "q-en-wslow-597",
+      "q-en-wslow-598",
+      "q-en-wslow-599",
+      "q-en-wslow-600",
+      "q-en-wslow-601",
+      "q-en-wslow-602",
+      "q-en-wslow-603",
+      "q-en-wslow-604",
+      "q-en-wslow-605",
+      "q-en-wslow-606"
+     ]
+    },
+    {
+     "kind": "biography",
+     "instruction": "W podanych punktach (1–10) wybierz odpowiedź, która poprawnie uzupełnia informację o sławnej osobie lub o kraju anglojęzycznym. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wkult-153",
+      "q-en-wkult-154",
+      "q-en-wkult-155",
+      "q-en-wkult-156",
+      "q-en-wkult-157",
+      "q-en-wkult-158",
+      "q-en-wkult-159",
+      "q-en-wkult-160",
+      "q-en-wkult-161",
+      "q-en-wkult-162"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-en-woj-15",
+   "format": "wojewodzki",
+   "title": "Arkusz 15 – etap wojewódzki",
+   "tasks": [
+    {
+     "kind": "choice-text",
+     "group": "g-en-wczyt-31",
+     "items": [
+      "q-en-wczyt-276",
+      "q-en-wczyt-277",
+      "q-en-wczyt-278",
+      "q-en-wczyt-279",
+      "q-en-wczyt-280",
+      "q-en-wczyt-281",
+      "q-en-wczyt-282",
+      "q-en-wczyt-283"
+     ]
+    },
+    {
+     "kind": "paragraph-matching",
+     "group": "g-en-wczyt-32",
+     "items": [
+      "q-en-wczyt-284",
+      "q-en-wczyt-285",
+      "q-en-wczyt-286",
+      "q-en-wczyt-287",
+      "q-en-wczyt-288",
+      "q-en-wczyt-289",
+      "q-en-wczyt-290",
+      "q-en-wczyt-291",
+      "q-en-wczyt-292"
+     ]
+    },
+    {
+     "kind": "open-cloze",
+     "group": "g-en-wgram-11",
+     "items": [
+      "q-en-wgram-459",
+      "q-en-wgram-460",
+      "q-en-wgram-461",
+      "q-en-wgram-462",
+      "q-en-wgram-463",
+      "q-en-wgram-464",
+      "q-en-wgram-465",
+      "q-en-wgram-466",
+      "q-en-wgram-467",
+      "q-en-wgram-468",
+      "q-en-wgram-469",
+      "q-en-wgram-470"
+     ]
+    },
+    {
+     "kind": "idiom",
+     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-607",
+      "q-en-wslow-608",
+      "q-en-wslow-609",
+      "q-en-wslow-610",
+      "q-en-wslow-611",
+      "q-en-wslow-612",
+      "q-en-wslow-613",
+      "q-en-wslow-614",
+      "q-en-wslow-615",
+      "q-en-wslow-616"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–12). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-wgram-471",
+      "q-en-wgram-472",
+      "q-en-wgram-473",
+      "q-en-wgram-474",
+      "q-en-wgram-475",
+      "q-en-wgram-476",
+      "q-en-wgram-477",
+      "q-en-wgram-478",
+      "q-en-wgram-479",
+      "q-en-wgram-480",
+      "q-en-wgram-481",
+      "q-en-wgram-482"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "group": "g-en-wslow-16",
+     "items": [
+      "q-en-wslow-617",
+      "q-en-wslow-618",
+      "q-en-wslow-619",
+      "q-en-wslow-620",
+      "q-en-wslow-621",
+      "q-en-wslow-622",
+      "q-en-wslow-623",
+      "q-en-wslow-624",
+      "q-en-wslow-625",
+      "q-en-wslow-626",
+      "q-en-wslow-627",
+      "q-en-wslow-628"
+     ]
+    },
+    {
+     "kind": "translation-write",
+     "instruction": "Przetłumacz fragmenty zdań (1–13) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-629",
+      "q-en-wslow-630",
+      "q-en-wslow-631",
+      "q-en-wslow-632",
+      "q-en-wslow-633",
+      "q-en-wslow-634",
+      "q-en-wslow-635",
+      "q-en-wslow-636",
+      "q-en-wslow-637",
+      "q-en-wslow-638",
+      "q-en-wslow-639",
+      "q-en-wslow-640",
+      "q-en-wslow-641"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Uzupełnij luki (1–12) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
+     "items": [
+      "q-en-wgram-483",
+      "q-en-wgram-484",
+      "q-en-wgram-485",
+      "q-en-wgram-486",
+      "q-en-wgram-487",
+      "q-en-wgram-488",
+      "q-en-wgram-489",
+      "q-en-wgram-490",
+      "q-en-wgram-491",
+      "q-en-wgram-492",
+      "q-en-wgram-493",
+      "q-en-wgram-494"
+     ]
+    },
+    {
+     "kind": "biography",
+     "instruction": "Przeczytaj pytania (1–12) i wybierz odpowiedź: yes albo no. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wkult-163",
+      "q-en-wkult-164",
+      "q-en-wkult-165",
+      "q-en-wkult-166",
+      "q-en-wkult-167",
+      "q-en-wkult-168",
+      "q-en-wkult-169",
+      "q-en-wkult-170",
+      "q-en-wkult-171",
+      "q-en-wkult-172",
+      "q-en-wkult-173",
+      "q-en-wkult-174"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-en-woj-16",
+   "format": "wojewodzki",
+   "title": "Arkusz 16 – etap wojewódzki",
+   "tasks": [
+    {
+     "kind": "gapped-text",
+     "group": "g-en-wczyt-33",
+     "items": [
+      "q-en-wczyt-293",
+      "q-en-wczyt-294",
+      "q-en-wczyt-295",
+      "q-en-wczyt-296",
+      "q-en-wczyt-297",
+      "q-en-wczyt-298",
+      "q-en-wczyt-299",
+      "q-en-wczyt-300"
+     ]
+    },
+    {
+     "kind": "matching-people",
+     "group": "g-en-wczyt-34",
+     "items": [
+      "q-en-wczyt-301",
+      "q-en-wczyt-302",
+      "q-en-wczyt-303",
+      "q-en-wczyt-304",
+      "q-en-wczyt-305",
+      "q-en-wczyt-306",
+      "q-en-wczyt-307",
+      "q-en-wczyt-308",
+      "q-en-wczyt-309",
+      "q-en-wczyt-310",
+      "q-en-wczyt-311",
+      "q-en-wczyt-312",
+      "q-en-wczyt-313",
+      "q-en-wczyt-314",
+      "q-en-wczyt-315"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–10). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-wgram-495",
+      "q-en-wgram-496",
+      "q-en-wgram-497",
+      "q-en-wgram-498",
+      "q-en-wgram-499",
+      "q-en-wgram-500",
+      "q-en-wgram-501",
+      "q-en-wgram-502",
+      "q-en-wgram-503",
+      "q-en-wgram-504"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "instruction": "Uzupełnij luki (1–10) odpowiednią formą wyrazu utworzonego od wyrazu podanego na końcu zdania. Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-642",
+      "q-en-wslow-643",
+      "q-en-wslow-644",
+      "q-en-wslow-645",
+      "q-en-wslow-646",
+      "q-en-wslow-647",
+      "q-en-wslow-648",
+      "q-en-wslow-649",
+      "q-en-wslow-650",
+      "q-en-wslow-651"
+     ]
+    },
+    {
+     "kind": "triple-gap",
+     "instruction": "Uzupełnij luki w każdej trójce zdań (1–7) tym samym wyrazem, tak by zachować poprawność gramatyczną, ortograficzną i logiczną. Wpisywane słowo musi mieć taką samą formę we wszystkich trzech zdaniach. Przykład (0): make – I need to make the bed every morning. / Let's make a cake. / She will make a good teacher.",
+     "items": [
+      "q-en-wslow-652",
+      "q-en-wslow-653",
+      "q-en-wslow-654",
+      "q-en-wslow-655",
+      "q-en-wslow-656",
+      "q-en-wslow-657",
+      "q-en-wslow-658"
+     ]
+    },
+    {
+     "kind": "word-box",
+     "group": "g-en-wslow-17",
+     "items": [
+      "q-en-wslow-659",
+      "q-en-wslow-660",
+      "q-en-wslow-661",
+      "q-en-wslow-662",
+      "q-en-wslow-663",
+      "q-en-wslow-664",
+      "q-en-wslow-665",
+      "q-en-wslow-666",
+      "q-en-wslow-667",
+      "q-en-wslow-668"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Uzupełnij luki (1–10) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
+     "items": [
+      "q-en-wgram-505",
+      "q-en-wgram-506",
+      "q-en-wgram-507",
+      "q-en-wgram-508",
+      "q-en-wgram-509",
+      "q-en-wgram-510",
+      "q-en-wgram-511",
+      "q-en-wgram-512",
+      "q-en-wgram-513",
+      "q-en-wgram-514"
+     ]
+    },
+    {
+     "kind": "idiom",
+     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-669",
+      "q-en-wslow-670",
+      "q-en-wslow-671",
+      "q-en-wslow-672",
+      "q-en-wslow-673",
+      "q-en-wslow-674",
+      "q-en-wslow-675",
+      "q-en-wslow-676",
+      "q-en-wslow-677",
+      "q-en-wslow-678"
+     ]
+    },
+    {
+     "kind": "translation-write",
+     "instruction": "Przetłumacz fragmenty zdań (1–10) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-679",
+      "q-en-wslow-680",
+      "q-en-wslow-681",
+      "q-en-wslow-682",
+      "q-en-wslow-683",
+      "q-en-wslow-684",
+      "q-en-wslow-685",
+      "q-en-wslow-686",
+      "q-en-wslow-687",
+      "q-en-wslow-688"
+     ]
+    },
+    {
+     "kind": "biography",
+     "instruction": "W podanych punktach (1–10) wybierz odpowiedź, która poprawnie uzupełnia informację o sławnej osobie lub o kraju anglojęzycznym. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wkult-175",
+      "q-en-wkult-176",
+      "q-en-wkult-177",
+      "q-en-wkult-178",
+      "q-en-wkult-179",
+      "q-en-wkult-180",
+      "q-en-wkult-181",
+      "q-en-wkult-182",
+      "q-en-wkult-183",
+      "q-en-wkult-184"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-en-woj-17",
+   "format": "wojewodzki",
+   "title": "Arkusz 17 – etap wojewódzki",
+   "tasks": [
+    {
+     "kind": "choice-text",
+     "group": "g-en-wczyt-35",
+     "items": [
+      "q-en-wczyt-316",
+      "q-en-wczyt-317",
+      "q-en-wczyt-318",
+      "q-en-wczyt-319",
+      "q-en-wczyt-320",
+      "q-en-wczyt-321",
+      "q-en-wczyt-322",
+      "q-en-wczyt-323"
+     ]
+    },
+    {
+     "kind": "gapped-text",
+     "group": "g-en-wczyt-36",
+     "items": [
+      "q-en-wczyt-324",
+      "q-en-wczyt-325",
+      "q-en-wczyt-326",
+      "q-en-wczyt-327",
+      "q-en-wczyt-328",
+      "q-en-wczyt-329",
+      "q-en-wczyt-330"
+     ]
+    },
+    {
+     "kind": "open-cloze",
+     "group": "g-en-wgram-12",
+     "items": [
+      "q-en-wgram-515",
+      "q-en-wgram-516",
+      "q-en-wgram-517",
+      "q-en-wgram-518",
+      "q-en-wgram-519",
+      "q-en-wgram-520",
+      "q-en-wgram-521",
+      "q-en-wgram-522",
+      "q-en-wgram-523",
+      "q-en-wgram-524",
+      "q-en-wgram-525",
+      "q-en-wgram-526"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "group": "g-en-wslow-18",
+     "items": [
+      "q-en-wslow-689",
+      "q-en-wslow-690",
+      "q-en-wslow-691",
+      "q-en-wslow-692",
+      "q-en-wslow-693",
+      "q-en-wslow-694",
+      "q-en-wslow-695",
+      "q-en-wslow-696",
+      "q-en-wslow-697",
+      "q-en-wslow-698"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–12). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-wgram-527",
+      "q-en-wgram-528",
+      "q-en-wgram-529",
+      "q-en-wgram-530",
+      "q-en-wgram-531",
+      "q-en-wgram-532",
+      "q-en-wgram-533",
+      "q-en-wgram-534",
+      "q-en-wgram-535",
+      "q-en-wgram-536",
+      "q-en-wgram-537",
+      "q-en-wgram-538"
+     ]
+    },
+    {
+     "kind": "triple-gap",
+     "instruction": "Uzupełnij luki w każdej trójce zdań (1–8) tym samym wyrazem, tak by zachować poprawność gramatyczną, ortograficzną i logiczną. Wpisywane słowo musi mieć taką samą formę we wszystkich trzech zdaniach. Przykład (0): make – I need to make the bed every morning. / Let's make a cake. / She will make a good teacher.",
+     "items": [
+      "q-en-wslow-699",
+      "q-en-wslow-700",
+      "q-en-wslow-701",
+      "q-en-wslow-702",
+      "q-en-wslow-703",
+      "q-en-wslow-704",
+      "q-en-wslow-705",
+      "q-en-wslow-706"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Uzupełnij luki (1–12) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
+     "items": [
+      "q-en-wgram-539",
+      "q-en-wgram-540",
+      "q-en-wgram-541",
+      "q-en-wgram-542",
+      "q-en-wgram-543",
+      "q-en-wgram-544",
+      "q-en-wgram-545",
+      "q-en-wgram-546",
+      "q-en-wgram-547",
+      "q-en-wgram-548",
+      "q-en-wgram-549",
+      "q-en-wgram-550"
+     ]
+    },
+    {
+     "kind": "idiom",
+     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-707",
+      "q-en-wslow-708",
+      "q-en-wslow-709",
+      "q-en-wslow-710",
+      "q-en-wslow-711",
+      "q-en-wslow-712",
+      "q-en-wslow-713",
+      "q-en-wslow-714",
+      "q-en-wslow-715",
+      "q-en-wslow-716"
+     ]
+    },
+    {
+     "kind": "translation-write",
+     "instruction": "Przetłumacz fragmenty zdań (1–11) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-717",
+      "q-en-wslow-718",
+      "q-en-wslow-719",
+      "q-en-wslow-720",
+      "q-en-wslow-721",
+      "q-en-wslow-722",
+      "q-en-wslow-723",
+      "q-en-wslow-724",
+      "q-en-wslow-725",
+      "q-en-wslow-726",
+      "q-en-wslow-727"
+     ]
+    },
+    {
+     "kind": "biography",
+     "instruction": "W podanych punktach (1–10) wybierz odpowiedź, która poprawnie uzupełnia informację o sławnej osobie lub o kraju anglojęzycznym. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wkult-185",
+      "q-en-wkult-186",
+      "q-en-wkult-187",
+      "q-en-wkult-188",
+      "q-en-wkult-189",
+      "q-en-wkult-190",
+      "q-en-wkult-191",
+      "q-en-wkult-192",
+      "q-en-wkult-193",
+      "q-en-wkult-194"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-en-woj-18",
+   "format": "wojewodzki",
+   "title": "Arkusz 18 – etap wojewódzki",
+   "tasks": [
+    {
+     "kind": "choice-text",
+     "group": "g-en-wczyt-37",
+     "items": [
+      "q-en-wczyt-331",
+      "q-en-wczyt-332",
+      "q-en-wczyt-333",
+      "q-en-wczyt-334",
+      "q-en-wczyt-335",
+      "q-en-wczyt-336",
+      "q-en-wczyt-337",
+      "q-en-wczyt-338"
+     ]
+    },
+    {
+     "kind": "paragraph-matching",
+     "group": "g-en-wczyt-38",
+     "items": [
+      "q-en-wczyt-339",
+      "q-en-wczyt-340",
+      "q-en-wczyt-341",
+      "q-en-wczyt-342",
+      "q-en-wczyt-343",
+      "q-en-wczyt-344",
+      "q-en-wczyt-345",
+      "q-en-wczyt-346",
+      "q-en-wczyt-347"
+     ]
+    },
+    {
+     "kind": "open-cloze",
+     "group": "g-en-wgram-13",
+     "items": [
+      "q-en-wgram-551",
+      "q-en-wgram-552",
+      "q-en-wgram-553",
+      "q-en-wgram-554",
+      "q-en-wgram-555",
+      "q-en-wgram-556",
+      "q-en-wgram-557",
+      "q-en-wgram-558",
+      "q-en-wgram-559",
+      "q-en-wgram-560",
+      "q-en-wgram-561",
+      "q-en-wgram-562"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "group": "g-en-wslow-19",
+     "items": [
+      "q-en-wslow-728",
+      "q-en-wslow-729",
+      "q-en-wslow-730",
+      "q-en-wslow-731",
+      "q-en-wslow-732",
+      "q-en-wslow-733",
+      "q-en-wslow-734",
+      "q-en-wslow-735",
+      "q-en-wslow-736",
+      "q-en-wslow-737",
+      "q-en-wslow-738",
+      "q-en-wslow-739"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–12). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-wgram-563",
+      "q-en-wgram-564",
+      "q-en-wgram-565",
+      "q-en-wgram-566",
+      "q-en-wgram-567",
+      "q-en-wgram-568",
+      "q-en-wgram-569",
+      "q-en-wgram-570",
+      "q-en-wgram-571",
+      "q-en-wgram-572",
+      "q-en-wgram-573",
+      "q-en-wgram-574"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Uzupełnij luki (1–12) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
+     "items": [
+      "q-en-wgram-575",
+      "q-en-wgram-576",
+      "q-en-wgram-577",
+      "q-en-wgram-578",
+      "q-en-wgram-579",
+      "q-en-wgram-580",
+      "q-en-wgram-581",
+      "q-en-wgram-582",
+      "q-en-wgram-583",
+      "q-en-wgram-584",
+      "q-en-wgram-585",
+      "q-en-wgram-586"
+     ]
+    },
+    {
+     "kind": "idiom",
+     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-740",
+      "q-en-wslow-741",
+      "q-en-wslow-742",
+      "q-en-wslow-743",
+      "q-en-wslow-744",
+      "q-en-wslow-745",
+      "q-en-wslow-746",
+      "q-en-wslow-747",
+      "q-en-wslow-748",
+      "q-en-wslow-749"
+     ]
+    },
+    {
+     "kind": "translation-write",
+     "instruction": "Przetłumacz fragmenty zdań (1–13) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-750",
+      "q-en-wslow-751",
+      "q-en-wslow-752",
+      "q-en-wslow-753",
+      "q-en-wslow-754",
+      "q-en-wslow-755",
+      "q-en-wslow-756",
+      "q-en-wslow-757",
+      "q-en-wslow-758",
+      "q-en-wslow-759",
+      "q-en-wslow-760",
+      "q-en-wslow-761",
+      "q-en-wslow-762"
+     ]
+    },
+    {
+     "kind": "biography",
+     "instruction": "Przeczytaj pytania (1–12) i wybierz odpowiedź: yes albo no. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wkult-195",
+      "q-en-wkult-196",
+      "q-en-wkult-197",
+      "q-en-wkult-198",
+      "q-en-wkult-199",
+      "q-en-wkult-200",
+      "q-en-wkult-201",
+      "q-en-wkult-202",
+      "q-en-wkult-203",
+      "q-en-wkult-204",
+      "q-en-wkult-205",
+      "q-en-wkult-206"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-en-woj-19",
+   "format": "wojewodzki",
+   "title": "Arkusz 19 – etap wojewódzki",
+   "tasks": [
+    {
+     "kind": "gapped-text",
+     "group": "g-en-wczyt-39",
+     "items": [
+      "q-en-wczyt-348",
+      "q-en-wczyt-349",
+      "q-en-wczyt-350",
+      "q-en-wczyt-351",
+      "q-en-wczyt-352",
+      "q-en-wczyt-353",
+      "q-en-wczyt-354",
+      "q-en-wczyt-355"
+     ]
+    },
+    {
+     "kind": "matching-people",
+     "group": "g-en-wczyt-40",
+     "items": [
+      "q-en-wczyt-356",
+      "q-en-wczyt-357",
+      "q-en-wczyt-358",
+      "q-en-wczyt-359",
+      "q-en-wczyt-360",
+      "q-en-wczyt-361",
+      "q-en-wczyt-362",
+      "q-en-wczyt-363",
+      "q-en-wczyt-364",
+      "q-en-wczyt-365",
+      "q-en-wczyt-366",
+      "q-en-wczyt-367",
+      "q-en-wczyt-368",
+      "q-en-wczyt-369",
+      "q-en-wczyt-370"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–10). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-wgram-587",
+      "q-en-wgram-588",
+      "q-en-wgram-589",
+      "q-en-wgram-590",
+      "q-en-wgram-591",
+      "q-en-wgram-592",
+      "q-en-wgram-593",
+      "q-en-wgram-594",
+      "q-en-wgram-595",
+      "q-en-wgram-596"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "instruction": "Uzupełnij luki (1–10) odpowiednią formą wyrazu utworzonego od wyrazu podanego na końcu zdania. Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-763",
+      "q-en-wslow-764",
+      "q-en-wslow-765",
+      "q-en-wslow-766",
+      "q-en-wslow-767",
+      "q-en-wslow-768",
+      "q-en-wslow-769",
+      "q-en-wslow-770",
+      "q-en-wslow-771",
+      "q-en-wslow-772"
+     ]
+    },
+    {
+     "kind": "triple-gap",
+     "instruction": "Uzupełnij luki w każdej trójce zdań (1–7) tym samym wyrazem, tak by zachować poprawność gramatyczną, ortograficzną i logiczną. Wpisywane słowo musi mieć taką samą formę we wszystkich trzech zdaniach. Przykład (0): make – I need to make the bed every morning. / Let's make a cake. / She will make a good teacher.",
+     "items": [
+      "q-en-wslow-773",
+      "q-en-wslow-774",
+      "q-en-wslow-775",
+      "q-en-wslow-776",
+      "q-en-wslow-777",
+      "q-en-wslow-778",
+      "q-en-wslow-779"
+     ]
+    },
+    {
+     "kind": "word-box",
+     "group": "g-en-wslow-20",
+     "items": [
+      "q-en-wslow-780",
+      "q-en-wslow-781",
+      "q-en-wslow-782",
+      "q-en-wslow-783",
+      "q-en-wslow-784",
+      "q-en-wslow-785",
+      "q-en-wslow-786",
+      "q-en-wslow-787",
+      "q-en-wslow-788",
+      "q-en-wslow-789"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Uzupełnij luki (1–10) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
+     "items": [
+      "q-en-wgram-597",
+      "q-en-wgram-598",
+      "q-en-wgram-599",
+      "q-en-wgram-600",
+      "q-en-wgram-601",
+      "q-en-wgram-602",
+      "q-en-wgram-603",
+      "q-en-wgram-604",
+      "q-en-wgram-605",
+      "q-en-wgram-606"
+     ]
+    },
+    {
+     "kind": "idiom",
+     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-790",
+      "q-en-wslow-791",
+      "q-en-wslow-792",
+      "q-en-wslow-793",
+      "q-en-wslow-794",
+      "q-en-wslow-795",
+      "q-en-wslow-796",
+      "q-en-wslow-797",
+      "q-en-wslow-798",
+      "q-en-wslow-799"
+     ]
+    },
+    {
+     "kind": "translation-write",
+     "instruction": "Przetłumacz fragmenty zdań (1–10) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-800",
+      "q-en-wslow-801",
+      "q-en-wslow-802",
+      "q-en-wslow-803",
+      "q-en-wslow-804",
+      "q-en-wslow-805",
+      "q-en-wslow-806",
+      "q-en-wslow-807",
+      "q-en-wslow-808",
+      "q-en-wslow-809"
+     ]
+    },
+    {
+     "kind": "biography",
+     "instruction": "W podanych punktach (1–10) wybierz odpowiedź, która poprawnie uzupełnia informację o sławnej osobie lub o kraju anglojęzycznym. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wkult-207",
+      "q-en-wkult-208",
+      "q-en-wkult-209",
+      "q-en-wkult-210",
+      "q-en-wkult-211",
+      "q-en-wkult-212",
+      "q-en-wkult-213",
+      "q-en-wkult-214",
+      "q-en-wkult-215",
+      "q-en-wkult-216"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-en-woj-20",
+   "format": "wojewodzki",
+   "title": "Arkusz 20 – etap wojewódzki",
+   "tasks": [
+    {
+     "kind": "choice-text",
+     "group": "g-en-wczyt-41",
+     "items": [
+      "q-en-wczyt-371",
+      "q-en-wczyt-372",
+      "q-en-wczyt-373",
+      "q-en-wczyt-374",
+      "q-en-wczyt-375",
+      "q-en-wczyt-376",
+      "q-en-wczyt-377",
+      "q-en-wczyt-378"
+     ]
+    },
+    {
+     "kind": "gapped-text",
+     "group": "g-en-wczyt-42",
+     "items": [
+      "q-en-wczyt-379",
+      "q-en-wczyt-380",
+      "q-en-wczyt-381",
+      "q-en-wczyt-382",
+      "q-en-wczyt-383",
+      "q-en-wczyt-384",
+      "q-en-wczyt-385"
+     ]
+    },
+    {
+     "kind": "open-cloze",
+     "group": "g-en-wgram-14",
+     "items": [
+      "q-en-wgram-607",
+      "q-en-wgram-608",
+      "q-en-wgram-609",
+      "q-en-wgram-610",
+      "q-en-wgram-611",
+      "q-en-wgram-612",
+      "q-en-wgram-613",
+      "q-en-wgram-614",
+      "q-en-wgram-615",
+      "q-en-wgram-616",
+      "q-en-wgram-617",
+      "q-en-wgram-618"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–12). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-wgram-619",
+      "q-en-wgram-620",
+      "q-en-wgram-621",
+      "q-en-wgram-622",
+      "q-en-wgram-623",
+      "q-en-wgram-624",
+      "q-en-wgram-625",
+      "q-en-wgram-626",
+      "q-en-wgram-627",
+      "q-en-wgram-628",
+      "q-en-wgram-629",
+      "q-en-wgram-630"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "group": "g-en-wslow-21",
+     "items": [
+      "q-en-wslow-810",
+      "q-en-wslow-811",
+      "q-en-wslow-812",
+      "q-en-wslow-813",
+      "q-en-wslow-814",
+      "q-en-wslow-815",
+      "q-en-wslow-816",
+      "q-en-wslow-817",
+      "q-en-wslow-818",
+      "q-en-wslow-819"
+     ]
+    },
+    {
+     "kind": "triple-gap",
+     "instruction": "Uzupełnij luki w każdej trójce zdań (1–8) tym samym wyrazem, tak by zachować poprawność gramatyczną, ortograficzną i logiczną. Wpisywane słowo musi mieć taką samą formę we wszystkich trzech zdaniach. Przykład (0): make – I need to make the bed every morning. / Let's make a cake. / She will make a good teacher.",
+     "items": [
+      "q-en-wslow-820",
+      "q-en-wslow-821",
+      "q-en-wslow-822",
+      "q-en-wslow-823",
+      "q-en-wslow-824",
+      "q-en-wslow-825",
+      "q-en-wslow-826",
+      "q-en-wslow-827"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Uzupełnij luki (1–12) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
+     "items": [
+      "q-en-wgram-631",
+      "q-en-wgram-632",
+      "q-en-wgram-633",
+      "q-en-wgram-634",
+      "q-en-wgram-635",
+      "q-en-wgram-636",
+      "q-en-wgram-637",
+      "q-en-wgram-638",
+      "q-en-wgram-639",
+      "q-en-wgram-640",
+      "q-en-wgram-641",
+      "q-en-wgram-642"
+     ]
+    },
+    {
+     "kind": "idiom",
+     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-828",
+      "q-en-wslow-829",
+      "q-en-wslow-830",
+      "q-en-wslow-831",
+      "q-en-wslow-832",
+      "q-en-wslow-833",
+      "q-en-wslow-834",
+      "q-en-wslow-835",
+      "q-en-wslow-836",
+      "q-en-wslow-837"
+     ]
+    },
+    {
+     "kind": "translation-write",
+     "instruction": "Przetłumacz fragmenty zdań (1–11) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-838",
+      "q-en-wslow-839",
+      "q-en-wslow-840",
+      "q-en-wslow-841",
+      "q-en-wslow-842",
+      "q-en-wslow-843",
+      "q-en-wslow-844",
+      "q-en-wslow-845",
+      "q-en-wslow-846",
+      "q-en-wslow-847",
+      "q-en-wslow-848"
+     ]
+    },
+    {
+     "kind": "biography",
+     "instruction": "W podanych punktach (1–10) wybierz odpowiedź, która poprawnie uzupełnia informację o sławnej osobie lub o kraju anglojęzycznym. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wkult-217",
+      "q-en-wkult-218",
+      "q-en-wkult-219",
+      "q-en-wkult-220",
+      "q-en-wkult-221",
+      "q-en-wkult-222",
+      "q-en-wkult-223",
+      "q-en-wkult-224",
+      "q-en-wkult-225",
+      "q-en-wkult-226"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-en-woj-21",
+   "format": "wojewodzki",
+   "title": "Arkusz 21 – etap wojewódzki",
+   "tasks": [
+    {
+     "kind": "choice-text",
+     "group": "g-en-wczyt-43",
+     "items": [
+      "q-en-wczyt-386",
+      "q-en-wczyt-387",
+      "q-en-wczyt-388",
+      "q-en-wczyt-389",
+      "q-en-wczyt-390",
+      "q-en-wczyt-391",
+      "q-en-wczyt-392",
+      "q-en-wczyt-393"
+     ]
+    },
+    {
+     "kind": "paragraph-matching",
+     "group": "g-en-wczyt-44",
+     "items": [
+      "q-en-wczyt-394",
+      "q-en-wczyt-395",
+      "q-en-wczyt-396",
+      "q-en-wczyt-397",
+      "q-en-wczyt-398",
+      "q-en-wczyt-399",
+      "q-en-wczyt-400",
+      "q-en-wczyt-401",
+      "q-en-wczyt-402"
+     ]
+    },
+    {
+     "kind": "open-cloze",
+     "group": "g-en-wgram-15",
+     "items": [
+      "q-en-wgram-643",
+      "q-en-wgram-644",
+      "q-en-wgram-645",
+      "q-en-wgram-646",
+      "q-en-wgram-647",
+      "q-en-wgram-648",
+      "q-en-wgram-649",
+      "q-en-wgram-650",
+      "q-en-wgram-651",
+      "q-en-wgram-652",
+      "q-en-wgram-653",
+      "q-en-wgram-654"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–12). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-wgram-655",
+      "q-en-wgram-656",
+      "q-en-wgram-657",
+      "q-en-wgram-658",
+      "q-en-wgram-659",
+      "q-en-wgram-660",
+      "q-en-wgram-661",
+      "q-en-wgram-662",
+      "q-en-wgram-663",
+      "q-en-wgram-664",
+      "q-en-wgram-665",
+      "q-en-wgram-666"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Uzupełnij luki (1–12) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
+     "items": [
+      "q-en-wgram-667",
+      "q-en-wgram-668",
+      "q-en-wgram-669",
+      "q-en-wgram-670",
+      "q-en-wgram-671",
+      "q-en-wgram-672",
+      "q-en-wgram-673",
+      "q-en-wgram-674",
+      "q-en-wgram-675",
+      "q-en-wgram-676",
+      "q-en-wgram-677",
+      "q-en-wgram-678"
+     ]
+    },
+    {
+     "kind": "idiom",
+     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-849",
+      "q-en-wslow-850",
+      "q-en-wslow-851",
+      "q-en-wslow-852",
+      "q-en-wslow-853",
+      "q-en-wslow-854",
+      "q-en-wslow-855",
+      "q-en-wslow-856",
+      "q-en-wslow-857",
+      "q-en-wslow-858"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "group": "g-en-wslow-22",
+     "items": [
+      "q-en-wslow-859",
+      "q-en-wslow-860",
+      "q-en-wslow-861",
+      "q-en-wslow-862",
+      "q-en-wslow-863",
+      "q-en-wslow-864",
+      "q-en-wslow-865",
+      "q-en-wslow-866",
+      "q-en-wslow-867",
+      "q-en-wslow-868",
+      "q-en-wslow-869",
+      "q-en-wslow-870"
+     ]
+    },
+    {
+     "kind": "translation-write",
+     "instruction": "Przetłumacz fragmenty zdań (1–13) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-871",
+      "q-en-wslow-872",
+      "q-en-wslow-873",
+      "q-en-wslow-874",
+      "q-en-wslow-875",
+      "q-en-wslow-876",
+      "q-en-wslow-877",
+      "q-en-wslow-878",
+      "q-en-wslow-879",
+      "q-en-wslow-880",
+      "q-en-wslow-881",
+      "q-en-wslow-882",
+      "q-en-wslow-883"
+     ]
+    },
+    {
+     "kind": "biography",
+     "instruction": "Przeczytaj pytania (1–12) i wybierz odpowiedź: yes albo no. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wkult-227",
+      "q-en-wkult-228",
+      "q-en-wkult-229",
+      "q-en-wkult-230",
+      "q-en-wkult-231",
+      "q-en-wkult-232",
+      "q-en-wkult-233",
+      "q-en-wkult-234",
+      "q-en-wkult-235",
+      "q-en-wkult-236",
+      "q-en-wkult-237",
+      "q-en-wkult-238"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-en-woj-22",
+   "format": "wojewodzki",
+   "title": "Arkusz 22 – etap wojewódzki",
+   "tasks": [
+    {
+     "kind": "gapped-text",
+     "group": "g-en-wczyt-45",
+     "items": [
+      "q-en-wczyt-403",
+      "q-en-wczyt-404",
+      "q-en-wczyt-405",
+      "q-en-wczyt-406",
+      "q-en-wczyt-407",
+      "q-en-wczyt-408",
+      "q-en-wczyt-409",
+      "q-en-wczyt-410"
+     ]
+    },
+    {
+     "kind": "matching-people",
+     "group": "g-en-wczyt-46",
+     "items": [
+      "q-en-wczyt-411",
+      "q-en-wczyt-412",
+      "q-en-wczyt-413",
+      "q-en-wczyt-414",
+      "q-en-wczyt-415",
+      "q-en-wczyt-416",
+      "q-en-wczyt-417",
+      "q-en-wczyt-418",
+      "q-en-wczyt-419",
+      "q-en-wczyt-420",
+      "q-en-wczyt-421",
+      "q-en-wczyt-422",
+      "q-en-wczyt-423",
+      "q-en-wczyt-424",
+      "q-en-wczyt-425"
+     ]
+    },
+    {
+     "kind": "key-word",
+     "instruction": "Przeczytaj zdania (1–10). Wykorzystując wyraz podany wielkimi literami, uzupełnij drugie zdanie z luką tak, aby precyzyjnie oddać sens zdania wyjściowego. Wymagana jest całkowita poprawność pisowni i gramatyki. Nie zmieniaj formy podanego wyrazu. W każdą lukę możesz wpisać maksymalnie pięć wyrazów, wliczając w to wyraz już podany. Formy skrócone (np. mustn't) liczą się jako jedno słowo.",
+     "items": [
+      "q-en-wgram-679",
+      "q-en-wgram-680",
+      "q-en-wgram-681",
+      "q-en-wgram-682",
+      "q-en-wgram-683",
+      "q-en-wgram-684",
+      "q-en-wgram-685",
+      "q-en-wgram-686",
+      "q-en-wgram-687",
+      "q-en-wgram-688"
+     ]
+    },
+    {
+     "kind": "word-formation",
+     "instruction": "Uzupełnij luki (1–10) odpowiednią formą wyrazu utworzonego od wyrazu podanego na końcu zdania. Wymagana jest całkowita poprawność pisowni wpisywanych słów. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-884",
+      "q-en-wslow-885",
+      "q-en-wslow-886",
+      "q-en-wslow-887",
+      "q-en-wslow-888",
+      "q-en-wslow-889",
+      "q-en-wslow-890",
+      "q-en-wslow-891",
+      "q-en-wslow-892",
+      "q-en-wslow-893"
+     ]
+    },
+    {
+     "kind": "triple-gap",
+     "instruction": "Uzupełnij luki w każdej trójce zdań (1–7) tym samym wyrazem, tak by zachować poprawność gramatyczną, ortograficzną i logiczną. Wpisywane słowo musi mieć taką samą formę we wszystkich trzech zdaniach. Przykład (0): make – I need to make the bed every morning. / Let's make a cake. / She will make a good teacher.",
+     "items": [
+      "q-en-wslow-894",
+      "q-en-wslow-895",
+      "q-en-wslow-896",
+      "q-en-wslow-897",
+      "q-en-wslow-898",
+      "q-en-wslow-899",
+      "q-en-wslow-900"
+     ]
+    },
+    {
+     "kind": "word-box",
+     "group": "g-en-wslow-23",
+     "items": [
+      "q-en-wslow-901",
+      "q-en-wslow-902",
+      "q-en-wslow-903",
+      "q-en-wslow-904",
+      "q-en-wslow-905",
+      "q-en-wslow-906",
+      "q-en-wslow-907",
+      "q-en-wslow-908",
+      "q-en-wslow-909",
+      "q-en-wslow-910"
+     ]
+    },
+    {
+     "kind": "mc-cloze",
+     "instruction": "Uzupełnij luki (1–10) jedną z podanych możliwości (A, B, C lub D), tak aby otrzymać zdania poprawne pod względem gramatycznym i logicznym.",
+     "items": [
+      "q-en-wgram-689",
+      "q-en-wgram-690",
+      "q-en-wgram-691",
+      "q-en-wgram-692",
+      "q-en-wgram-693",
+      "q-en-wgram-694",
+      "q-en-wgram-695",
+      "q-en-wgram-696",
+      "q-en-wgram-697",
+      "q-en-wgram-698"
+     ]
+    },
+    {
+     "kind": "idiom",
+     "instruction": "W podanych punktach (1–10) wybierz wyrażenie, które poprawnie uzupełnia zdanie. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-911",
+      "q-en-wslow-912",
+      "q-en-wslow-913",
+      "q-en-wslow-914",
+      "q-en-wslow-915",
+      "q-en-wslow-916",
+      "q-en-wslow-917",
+      "q-en-wslow-918",
+      "q-en-wslow-919",
+      "q-en-wslow-920"
+     ]
+    },
+    {
+     "kind": "translation-write",
+     "instruction": "Przetłumacz fragmenty zdań (1–10) podane w nawiasach na język angielski tak, aby otrzymać zdania poprawne pod względem gramatycznym i logicznym. Za każdą prawidłową odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wslow-921",
+      "q-en-wslow-922",
+      "q-en-wslow-923",
+      "q-en-wslow-924",
+      "q-en-wslow-925",
+      "q-en-wslow-926",
+      "q-en-wslow-927",
+      "q-en-wslow-928",
+      "q-en-wslow-929",
+      "q-en-wslow-930"
+     ]
+    },
+    {
+     "kind": "biography",
+     "instruction": "W podanych punktach (1–10) wybierz odpowiedź, która poprawnie uzupełnia informację o sławnej osobie lub o kraju anglojęzycznym. Za każdą poprawną odpowiedź otrzymasz 1 punkt.",
+     "items": [
+      "q-en-wkult-239",
+      "q-en-wkult-240",
+      "q-en-wkult-241",
+      "q-en-wkult-242",
+      "q-en-wkult-243",
+      "q-en-wkult-244",
+      "q-en-wkult-245",
+      "q-en-wkult-246",
+      "q-en-wkult-247",
+      "q-en-wkult-248"
      ]
     }
    ]

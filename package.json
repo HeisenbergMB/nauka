@@ -1,6 +1,6 @@
 {
   "name": "chemia-8",
-  "version": "1.14.31",
+  "version": "1.14.63",
   "private": true,
   "type": "module",
   "scripts": {
@@ -8,6 +8,7 @@
     "bump": "node tools/build.js --bump patch",
     "check": "node tools/check-data.js",
     "lint:content": "node tools/lint-content.js",
+    "req": "node tools/req-coverage.js",
     "next-id": "node tools/next-id.js",
     "lock": "node tools/lock-ids.js",
     "test": "node --test \"tests/*.test.js\"",

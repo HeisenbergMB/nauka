@@ -1,7 +1,7 @@
 # Powtórka 8 – wskazówki dla Claude
 
 PWA (czysty HTML/CSS/JS, ES modules, bez bibliotek i backendu) do powtórek do sprawdzianów i konkursów dla ucznia klasy 8.
-Przedmioty: chemia (gotowa) i angielski (konkurs kuratoryjny: etap szkolny, rejonowy i wojewódzki: arkusz 1 każdego gotowy – `ROADMAP.md` Faza 5, wzorzec: `docs/angielski-wzorzec-konkursu.md`). Pytania do arkuszy piszemy własne i na poziomie oficjalnych arkuszy; arkusze z kuratorium nie trafiają do repo.
+Przedmioty: chemia (gotowa) i angielski (konkurs kuratoryjny: etap szkolny: 2 arkusze, rejonowy: 13, wojewódzki: 20 (`s-en-woj-03`…`22`; stare 01–02 usunięte decyzją użytkownika, ich pytania zostały jako ćwiczeniowe) – `ROADMAP.md` Faza 5, wzorzec: `docs/angielski-wzorzec-konkursu.md`). Pytania do arkuszy piszemy własne i na poziomie oficjalnych arkuszy; arkusze z kuratorium nie trafiają do repo.
 Działa offline, postęp w `localStorage`. Szczegóły formatu danych: `README.md`. Plan prac: `ROADMAP.md`.
 
 ## Komendy
@@ -12,6 +12,7 @@ Działa offline, postęp w `localStorage`. Szczegóły formatu danych: `README.m
 - `npm run build` – regeneruje `js/version.js` oraz `VERSION`/`ASSETS` w `sw.js`.
 - `npm run bump` – podbija wersję patch w `package.json` i buduje. **Po każdej zmianie plików aplikacji** (`js/`, `css/`, `data/`, `index.html`) – także po refaktorze, inaczej stary cache offline zostaje na urządzeniu.
 - `npm run lock` – dopisuje nowe id pytań/fiszek do `data/ids.lock.json`.
+- `npm run req` – raport pokrycia wymagań z PDF (pole `req` w pytaniach, słownik `tools/requirements-angielski.json`; `--strict` w razie braków kończy błędem). Pokrycie pilnuje też `tests/requirements.test.js`.
 - `npm run lint:content` – mechaniczna kontrola jakości treści (część `verify`): błędy w słowie kluczowym i wzorach liter, skrócenia w lukach, rozkład i długość odpowiedzi, ujawnianie kluczy arkuszy w kartach. `node tools/next-id.js <przedmiot> <dział>` podaje następne wolne id; `node tools/blind-sheet.js` wypisuje zadania bez kluczy do niezależnego sprawdzenia.
 - Serwer lokalnie: `python3 -m http.server 8000`.
 

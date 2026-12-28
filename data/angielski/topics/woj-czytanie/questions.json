@@ -864,5 +864,7019 @@
   ],
   "answer": 4,
   "explain": "Julia wyprowadza psy w schronisku dla zwierząt."
+ },
+ {
+  "id": "q-en-wczyt-056",
+  "type": "choice",
+  "level": 2,
+  "q": "What is the main idea of the article?",
+  "group": "g-en-wczyt-07",
+  "options": [
+   "Artificial intelligence will soon make most researchers in laboratories unnecessary.",
+   "Cheap sensors are far more accurate than the equipment which schools have used so far.",
+   "New technology helps in science and in school, but people must still judge its results.",
+   "Experienced biologists should stop using their microscopes when analysing cells."
+  ],
+  "answer": 2,
+  "explain": "Cały tekst pokazuje zalety technologii (laboratorium, szkoła) i stale podkreśla potrzebę własnej oceny wyników; to jest główna myśl, a nie zastąpienie badaczy czy wyższość czujników.",
+  "req": [
+   "C1",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-057",
+  "type": "choice",
+  "level": 1,
+  "q": "How did Dr Marsh feel about artificial intelligence at the beginning?",
+  "group": "g-en-wczyt-07",
+  "options": [
+   "She feared that machines would soon take her job away.",
+   "She doubted that a program could equal human experience.",
+   "She was keen to try it as soon as it became available.",
+   "She had no opinion because she knew nothing about it."
+  ],
+  "answer": 1,
+  "explain": "Marsh mówi: \"I was sceptical\" i zakładała, że żaden program nie dorówna jej wieloletniemu doświadczeniu.",
+  "req": [
+   "C4",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-058",
+  "type": "choice",
+  "level": 3,
+  "q": "What did the software discover in Dr Marsh's laboratory?",
+  "group": "g-en-wczyt-07",
+  "options": [
+   "A serious mistake in a study which had already been published.",
+   "A cheaper way of producing equipment for microscopes.",
+   "A method of teaching students to recognise damaged cells.",
+   "Something that led her team to design a new experiment."
+  ],
+  "answer": 3,
+  "explain": "Wzorzec w danych (zmiana kształtu komórek przed śmiercią) skierował zespół ku całkiem nowemu doświadczeniu.",
+  "req": [
+   "C4",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-059",
+  "type": "choice",
+  "level": 3,
+  "q": "Why does the author quote the physics teacher?",
+  "group": "g-en-wczyt-07",
+  "options": [
+   "To show that fast results may stop pupils asking whether they make sense.",
+   "To prove that gadgets are too difficult for the average pupil to use properly.",
+   "To explain why many schools have stopped offering physics lessons today.",
+   "To suggest that science teachers ought to be paid considerably more money."
+  ],
+  "answer": 0,
+  "explain": "Nauczyciel mówi, że uczniowie szybko dostają liczby, ale zapominają zapytać, czy są wiarygodne – cytat ilustruje ten problem.",
+  "req": [
+   "C2",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-060",
+  "type": "choice",
+  "level": 3,
+  "q": "How does the fourth paragraph relate to the third?",
+  "group": "g-en-wczyt-07",
+  "options": [
+   "It contradicts the opinion that Dr Marsh has expressed in the second paragraph.",
+   "It shows that a similar worry exists in education, not only in research.",
+   "It gives a detailed example of a program that made a serious error.",
+   "It describes step by step how the problem developed over many years."
+  ],
+  "answer": 1,
+  "explain": "Akapit 3 mówi o ufaniu wynikom programu bez zrozumienia, akapit 4 – o podobnej obawie w szkole (\"The same debate\"). To związek rozszerzenia.",
+  "req": [
+   "C5",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-061",
+  "type": "choice",
+  "level": 2,
+  "q": "According to the article, what must students do before they switch on a sensor?",
+  "group": "g-en-wczyt-07",
+  "options": [
+   "Compare the new device with an older kind of thermometer.",
+   "Ask their teacher for permission to use a mobile phone.",
+   "Put in writing what result they expect and give a reason.",
+   "Draw by hand a graph from the previous experiment."
+  ],
+  "answer": 2,
+  "explain": "Zasada: najpierw przewidzieć wynik i uzasadnić go na papierze, dopiero potem włączyć czujnik.",
+  "req": [
+   "C4",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-062",
+  "type": "choice",
+  "level": 2,
+  "q": "What do teachers consider the most useful moment of the lesson?",
+  "group": "g-en-wczyt-07",
+  "options": [
+   "The discussion that starts when the expectation proves to be wrong.",
+   "The moment when the graph first appears on the screen of the phone.",
+   "The short written test that takes place at the end of every unit.",
+   "The time when everybody practises reading an ordinary thermometer."
+  ],
+  "answer": 0,
+  "explain": "Nauczyciele uważają za najcenniejszą dyskusję po tym, gdy przewidywanie nie zgadza się z pomiarem.",
+  "req": [
+   "C4",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-063",
+  "type": "choice",
+  "level": 2,
+  "q": "What is the author's attitude to the technology described in the text?",
+  "group": "g-en-wczyt-07",
+  "options": [
+   "Enthusiastic and completely uncritical.",
+   "Positive, but aware of its limits.",
+   "Doubtful about its real usefulness.",
+   "Uninterested in the whole subject."
+  ],
+  "answer": 1,
+  "explain": "Autor opisuje korzyści, ale oddaje głos krytykom i kończy zasadą rozsądnego użycia – postawa życzliwa, lecz ostrożna.",
+  "req": [
+   "C2",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-064",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph says that the people in the study did not misuse their bins on purpose?",
+  "group": "g-en-wczyt-08",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "explain": "Akapit 2: mieszkańcy nie byli niedbali, po prostu nie wiedzieli, co wrzucać do pojemnika.",
+  "req": [
+   "C4",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-065",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph describes a change that was visible to the people who empty the containers?",
+  "group": "g-en-wczyt-08",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explain": "Akapit 3: śmieciarze od razu zauważyli, że pojemniki są lżejsze i czystsze.",
+  "req": [
+   "C4",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-066",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph explains why recycling has limits even when it is done correctly?",
+  "group": "g-en-wczyt-08",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 4,
+  "explain": "Akapit 5: produkcja z surowców wtórnych wymaga energii, a niektóre tworzywa można przetworzyć tylko raz–dwa razy.",
+  "req": [
+   "C2",
+   "C4",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-067",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph quotes a person who compares two ways of dealing with waste?",
+  "group": "g-en-wczyt-08",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 5,
+  "explain": "Akapit 6: burmistrz porównuje ławkę z recyklingu z przedmiotem, który nigdy nie staje się odpadem.",
+  "req": [
+   "C2",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-068",
+  "type": "choice",
+  "level": 1,
+  "q": "Which paragraph says that the authorities pay for the products made from collected plastic?",
+  "group": "g-en-wczyt-08",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "explain": "Akapit 4: rada miasta odkupuje ławki i sprzęt zabawowy od lokalnej fabryki.",
+  "req": [
+   "C4",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-069",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph challenges a widespread belief about what happens to rubbish after it has been thrown away?",
+  "group": "g-en-wczyt-08",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 0,
+  "explain": "Akapit 1 podważa przekonanie, że wrzucenie butelki do kosza kończy sprawę – to dopiero początek drogi.",
+  "req": [
+   "C1",
+   "C2",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-070",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph mentions a way of teaching pupils about the reuse of materials?",
+  "group": "g-en-wczyt-08",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "explain": "Akapit 4: nauczyciele zabierają klasy na plac zabaw, żeby zilustrować gospodarkę o obiegu zamkniętym.",
+  "req": [
+   "C4",
+   "C5",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-071",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph explains how the town helps residents to recognise what may be put into a container?",
+  "group": "g-en-wczyt-08",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explain": "Akapit 3: na pokrywie każdego pojemnika umieszczono rysunki przyjmowanych przedmiotów.",
+  "req": [
+   "C4",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-072",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph says that some items cannot be used again because of their condition?",
+  "group": "g-en-wczyt-08",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 0,
+  "explain": "Akapit 1: duża część odpadów jest zbyt brudna, zbyt zmieszana lub zbyt mała, by wykorzystać ją ponownie.",
+  "req": [
+   "C4",
+   "C5",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-073",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (1)",
+  "group": "g-en-wczyt-09",
+  "gap": 1,
+  "answer": 4,
+  "explain": "Zdanie o rzeczywistości mniej romantycznej niż w broszurze kontrastuje z wyobrażeniami z poprzedniego zdania i prowadzi do awarii (\"On the fourth day...\").",
+  "req": [
+   "C5",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-074",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (2)",
+  "group": "g-en-wczyt-09",
+  "gap": 2,
+  "answer": 1,
+  "explain": "Luka opisuje tatę wpatrującego się w silnik; następne zdanie (\"Mum suggested calling a garage\") pokazuje, że on sam nie umiał go naprawić.",
+  "req": [
+   "C5",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-075",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (3)",
+  "group": "g-en-wczyt-09",
+  "gap": 3,
+  "answer": 7,
+  "explain": "Zdanie o latarce, wodzie i kanapce opisuje przygotowania do marszu; kolejne mówi już o niskim słońcu i zimnym wietrze w drodze.",
+  "req": [
+   "C5",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-076",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (4)",
+  "group": "g-en-wczyt-09",
+  "gap": 4,
+  "answer": 5,
+  "explain": "Zaimek \"He\" w następnym zdaniu wymaga wcześniej wprowadzonej osoby: właściciela stacji, który wyszedł im naprzeciw.",
+  "req": [
+   "C5",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-077",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (5)",
+  "group": "g-en-wczyt-09",
+  "gap": 5,
+  "answer": 0,
+  "explain": "\"But the owner had an idea\" – pomysł to telefon do rolnika, który po 20 minutach przyjeżdża traktorem.",
+  "req": [
+   "C5",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-078",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (6)",
+  "group": "g-en-wczyt-09",
+  "gap": 6,
+  "answer": 8,
+  "explain": "Po powrocie w ciemności zaskakuje spokój mamy i siostry; następne zdanie to potwierdza (herbata, śpiąca siostra).",
+  "req": [
+   "C5",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-079",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (7)",
+  "group": "g-en-wczyt-09",
+  "gap": 7,
+  "answer": 3,
+  "explain": "Ulga po holowaniu i zobaczeniu świateł wsi pasuje do kolejnego zdania o północy w pubie; zdanie dotyczy opisanej chwili (\"street lamps\").",
+  "req": [
+   "C5",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-080",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (8)",
+  "group": "g-en-wczyt-09",
+  "gap": 8,
+  "answer": 6,
+  "explain": "Przyczyna awarii (mała, tania część) wyjaśnia naprawę trwającą godzinę; następne zdanie zaczyna się od \"Since then\".",
+  "req": [
+   "C5",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-081",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person chose the profession because of something that happened to a relative?",
+  "group": "g-en-wczyt-10",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 3,
+  "explain": "Ivan wybrał zawód, bo ratownicy uratowali jego babcię.",
+  "req": [
+   "C4",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-082",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person took another job to be able to afford professional equipment?",
+  "group": "g-en-wczyt-10",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Grace pracowała nocami w kawiarni, żeby uzbierać na aparat.",
+  "req": [
+   "C4",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-083",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person used to work in the same industry in a different role?",
+  "group": "g-en-wczyt-10",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Nadia była stewardesą, zanim została kontrolerem ruchu lotniczego.",
+  "req": [
+   "C4",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-084",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person gives work to young people who are learning the trade?",
+  "group": "g-en-wczyt-10",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Tom ma dwóch uczniów (apprentices) w swojej firmie.",
+  "req": [
+   "C4",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-085",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person disappointed their parents by choosing a career?",
+  "group": "g-en-wczyt-10",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 4,
+  "explain": "Rodzice Lucy chcieli, żeby została prawniczką; w domu zapadła cisza, gdy powiedziała, że woli książki.",
+  "req": [
+   "C2",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-086",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person limits the time of continuous work because concentration is essential?",
+  "group": "g-en-wczyt-10",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Nadia nie pracuje dłużej niż dwie godziny bez przerwy, bo nikt nie skupi się dłużej.",
+  "req": [
+   "C4",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-087",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person is sorry about missing family celebrations?",
+  "group": "g-en-wczyt-10",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 3,
+  "explain": "Ivan opuścił więcej urodzin i świątecznych obiadów, niż potrafi zliczyć.",
+  "req": [
+   "C2",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-088",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person was successful only after being turned down several times?",
+  "group": "g-en-wczyt-10",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Czasopismo przyjęło prace Grace dopiero za piątym razem, po czterech odmowach.",
+  "req": [
+   "C4",
+   "C5",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-089",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person sometimes works for an exceptionally long time when a due date is near?",
+  "group": "g-en-wczyt-10",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 4,
+  "explain": "Lucy przed terminem potrafi siedzieć przy komputerze dwanaście godzin.",
+  "req": [
+   "C4",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-090",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person would refuse a much higher salary in order to return to the earlier type of job?",
+  "group": "g-en-wczyt-10",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Tom nie wróciłby do biura nawet za dwukrotnie wyższą pensję.",
+  "req": [
+   "C2",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-091",
+  "type": "choice",
+  "level": 1,
+  "q": "Which person studies a foreign language only for pleasure?",
+  "group": "g-en-wczyt-10",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Nadia uczy się japońskiego, bo po prostu lubi brzmienie tego języka.",
+  "req": [
+   "C4",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-092",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person uses jokes to cope with a stressful job?",
+  "group": "g-en-wczyt-10",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 3,
+  "explain": "Ivan i koledzy robią sobie żarty między wezwaniami, żeby nie zwariować.",
+  "req": [
+   "C2",
+   "C5",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-093",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person solved the problem of isolation by working among other people?",
+  "group": "g-en-wczyt-10",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 4,
+  "explain": "Lucy dołączyła do wspólnego biura freelancerów po miesiącach samotności.",
+  "req": [
+   "C5",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-094",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person changed profession after many years in a completely different field?",
+  "group": "g-en-wczyt-10",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Tom po dziesięciu latach w banku przekwalifikował się na hydraulika.",
+  "req": [
+   "C4",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-095",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person says that the work requires a lot of patience before a result appears?",
+  "group": "g-en-wczyt-10",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Grace spędziła jedenaście dni w namiocie, czekając na jednego ptaka.",
+  "req": [
+   "C4",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-096",
+  "type": "choice",
+  "level": 1,
+  "q": "What is the relationship between the writer and the reader of Text 1?",
+  "group": "g-en-wczyt-11",
+  "options": [
+   "They are neighbours.",
+   "They are cousins.",
+   "They are classmates.",
+   "They are colleagues."
+  ],
+  "answer": 1,
+  "explain": "Autorka pisze o \"Mum\", \"Granny\" i \"your dad\", a odbiorca ma to samo nazwisko (Hart) – to kuzyni.",
+  "req": [
+   "C3",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-097",
+  "type": "choice",
+  "level": 2,
+  "q": "What does Ellie ask Matt to do?",
+  "group": "g-en-wczyt-11",
+  "options": [
+   "Keep the date of the party secret from his own parents.",
+   "Bring some food for forty guests to the community centre.",
+   "Arrange the slideshow together with his father.",
+   "Look for old pictures at home and send her copies of them."
+  ],
+  "answer": 3,
+  "explain": "Ellie prosi o odnalezienie starych zdjęć (pudło na strychu) i przesłanie zeskanowanych kopii.",
+  "req": [
+   "C4",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-098",
+  "type": "choice",
+  "level": 2,
+  "q": "Where would Text 2 most probably be displayed?",
+  "group": "g-en-wczyt-11",
+  "options": [
+   "On a notice board in the building.",
+   "In the window of a local pub.",
+   "On the door of a private flat.",
+   "In a school newsletter for parents."
+  ],
+  "answer": 0,
+  "explain": "To informacja dla mieszkańców dotycząca wynajmu sali – wisi na tablicy ogłoszeń centrum.",
+  "req": [
+   "C3",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-099",
+  "type": "choice",
+  "level": 3,
+  "q": "According to Text 2, what must hirers do to avoid disturbing the neighbours?",
+  "group": "g-en-wczyt-11",
+  "options": [
+   "Stop any amplified music before ten in the evening.",
+   "Pay the deposit at least four weeks before the event takes place.",
+   "Invite no more than sixty guests to the main hall.",
+   "Hand in the written application to the manager in person."
+  ],
+  "answer": 0,
+  "explain": "Ze względu na sąsiadów muzyka wzmacniana musi się skończyć o 22.00; pozostałe opcje to inne warunki.",
+  "req": [
+   "C4",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-100",
+  "type": "choice",
+  "level": 2,
+  "q": "What is the main idea of Text 3?",
+  "group": "g-en-wczyt-11",
+  "options": [
+   "Video calls are much more difficult to organise than letters.",
+   "Old-fashioned habits are always better than modern ones.",
+   "Letters can help people to stay close to a distant relative.",
+   "Young people should spend less time on the internet today."
+  ],
+  "answer": 2,
+  "explain": "Autor opisuje, jak listy do dziadka pozwalają utrzymać bliską więź mimo słabego internetu.",
+  "req": [
+   "C1",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-101",
+  "type": "choice",
+  "level": 3,
+  "q": "Why does the writer of Text 3 mention the biscuit tin?",
+  "group": "g-en-wczyt-11",
+  "options": [
+   "To explain why his grandad owns such a large collection of tins.",
+   "To complain that sending letters costs more than texting does.",
+   "To suggest that people should always store letters carefully.",
+   "To show that letters have a lasting value which texts lack."
+  ],
+  "answer": 3,
+  "explain": "Dziadek trzyma listy w puszce i czyta je ponownie – to dowód emocjonalnej wartości, której SMS nie ma.",
+  "req": [
+   "C2",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-102",
+  "type": "choice",
+  "level": 3,
+  "q": "How does the style of Text 4 differ from that of Text 1?",
+  "group": "g-en-wczyt-11",
+  "options": [
+   "It contains much more information about the date and the time.",
+   "It is written in far shorter sentences with simpler words.",
+   "It uses polite, formal phrases instead of everyday language.",
+   "It expresses the writer's feelings more openly and warmly."
+  ],
+  "answer": 2,
+  "explain": "Tekst 4 używa zwrotów typu \"I would be grateful if...\" i \"Yours sincerely\", a Tekst 1 – potocznych (\"Guess what\", \"Loads of love\").",
+  "req": [
+   "C7",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-103",
+  "type": "choice",
+  "level": 2,
+  "q": "Why does Mr Reed advise Ms Hart to arrange for two adults to stay after the party?",
+  "group": "g-en-wczyt-11",
+  "options": [
+   "Because the hall must be locked by the hirers themselves.",
+   "Because no member of staff will be there in the evening.",
+   "Because the neighbours might complain about the noise later.",
+   "Because the deposit can be returned only to two people."
+  ],
+  "answer": 1,
+  "explain": "Zdanie z \"as the caretaker cannot be present\" podaje powód: wieczorem nie będzie nikogo z obsługi, więc uporządkować salę muszą goście.",
+  "req": [
+   "C5",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-104",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (1)",
+  "group": "g-en-wczyt-12",
+  "gap": 1,
+  "answer": 5,
+  "explain": "Pierwszy akapit po zapowiedzi zamknięcia gazety opisuje reakcję mieszkańców (\"The announcement caused a shock\").",
+  "req": [
+   "C6",
+   "C5",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-105",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (2)",
+  "group": "g-en-wczyt-12",
+  "gap": 2,
+  "answer": 3,
+  "explain": "\"A week later\" kontynuuje reakcję z akapitu 1 i wprowadza spotkanie w bibliotece, o którym mowa w następnej luce (\"At the meeting\").",
+  "req": [
+   "C6",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-106",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (3)",
+  "group": "g-en-wczyt-12",
+  "gap": 3,
+  "answer": 6,
+  "explain": "Akapit zaczynający się od \"At the meeting\" musi następować tuż po opisie spotkania; podaje pierwszych ochotników.",
+  "req": [
+   "C6",
+   "C5",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-107",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (4)",
+  "group": "g-en-wczyt-12",
+  "gap": 4,
+  "answer": 0,
+  "explain": "Pierwszy numer wydany przez ochotników (\"a month later\") wynika z listy ochotników z poprzedniego akapitu.",
+  "req": [
+   "C6",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-108",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (5)",
+  "group": "g-en-wczyt-12",
+  "gap": 5,
+  "answer": 7,
+  "explain": "\"In the following months\" opisuje rozwój po pierwszym numerze: czytelnicy zaczynają nadsyłać własne historie.",
+  "req": [
+   "C6",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-109",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (6)",
+  "group": "g-en-wczyt-12",
+  "gap": 6,
+  "answer": 4,
+  "explain": "\"Not everything went smoothly, however\" wprowadza kłopoty po okresie sukcesów; kryzys finansowy z tego akapitu jest rozwiązany w następnym.",
+  "req": [
+   "C6",
+   "C5",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-110",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (7)",
+  "group": "g-en-wczyt-12",
+  "gap": 7,
+  "answer": 1,
+  "explain": "\"The crisis ended\" odnosi się do problemów z poprzedniego akapitu; zdanie \"Today the Gazette...\" domyka historię przed cytatem Hildy.",
+  "req": [
+   "C6",
+   "C5",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-111",
+  "type": "choice",
+  "level": 2,
+  "q": "What is the main idea of the text?",
+  "group": "g-en-wczyt-13",
+  "options": [
+   "Sharing information with neighbours can improve safety if it follows sensible rules.",
+   "Technology is the only reliable way of preventing crimes in small towns.",
+   "Police officers should be replaced by groups of local volunteers soon.",
+   "Most people dislike living in streets where everybody knows everybody."
+  ],
+  "answer": 0,
+  "explain": "Tekst pokazuje korzyści grupy sąsiedzkiej, jej błędy (Amina) i wprowadzone zasady; wniosek: pomaga, ale pod warunkiem rozsądnych reguł.",
+  "req": [
+   "C1",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-112",
+  "type": "choice",
+  "level": 2,
+  "q": "Why did Walter Dunn start the messaging group?",
+  "group": "g-en-wczyt-13",
+  "options": [
+   "He had been asked to do so by the local police after a meeting.",
+   "He was looking for a way to meet new neighbours in the street.",
+   "He wanted to react to several thefts before another one happened.",
+   "He had lost his job as a postman and needed an interesting hobby."
+  ],
+  "answer": 2,
+  "explain": "Po serii włamań do szop Walter nie chciał czekać na kolejną kradzież i założył grupę.",
+  "req": [
+   "C4",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-113",
+  "type": "choice",
+  "level": 2,
+  "q": "Besides discussing crime, how did neighbours use the group?",
+  "group": "g-en-wczyt-13",
+  "options": [
+   "They organised noisy street parties for the whole district.",
+   "They exchanged recipes and gardening advice every weekend.",
+   "They collected money for improving the police station.",
+   "They gave each other practical help with everyday things."
+  ],
+  "answer": 3,
+  "explain": "Sąsiedzi pożyczali drabiny, dzielili się podwózką i pilnowali domów na wakacje.",
+  "req": [
+   "C4",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-114",
+  "type": "choice",
+  "level": 3,
+  "q": "Why does Sergeant Cole say \"I would not give all the credit to a phone group\"?",
+  "group": "g-en-wczyt-13",
+  "options": [
+   "She thinks that the phone group is dangerous for residents.",
+   "She believes that other factors also helped to reduce thefts.",
+   "She is annoyed that the police were not asked for advice.",
+   "She doubts that the number of thefts has really fallen."
+  ],
+  "answer": 1,
+  "explain": "Dodaje, że rada miasta poprawiła oświetlenie, a mieszkańcy zamykają szopy – to inne przyczyny spadku kradzieży.",
+  "req": [
+   "C2",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-115",
+  "type": "choice",
+  "level": 2,
+  "q": "Why was Amina Khalid reported to the group?",
+  "group": "g-en-wczyt-13",
+  "options": [
+   "Neighbours misunderstood her reason for taking photographs.",
+   "She had tried to enter a house that was not hers at night.",
+   "She had posted pictures of her neighbours on the internet.",
+   "She had refused to join the group of residents earlier."
+  ],
+  "answer": 0,
+  "explain": "Amina fotografowała swój dom do szkolnego projektu, a sąsiedzi uznali to za podejrzane.",
+  "req": [
+   "C4",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-116",
+  "type": "choice",
+  "level": 3,
+  "q": "How does the fifth paragraph relate to the fourth?",
+  "group": "g-en-wczyt-13",
+  "options": [
+   "It shows that the incident in the fourth paragraph was invented by Amina.",
+   "It gives an opposite opinion to the one expressed by Amina in the text.",
+   "It explains why the incident could not have been prevented by anybody.",
+   "It describes how the group reacted to the problem in the fourth paragraph."
+  ],
+  "answer": 3,
+  "explain": "Akapit 5 zaczyna się od \"After that incident\" i podaje reguły wprowadzone po sytuacji z Aminą.",
+  "req": [
+   "C5",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-117",
+  "type": "choice",
+  "level": 3,
+  "q": "According to the rules, what must a member do in a real emergency?",
+  "group": "g-en-wczyt-13",
+  "options": [
+   "Take a picture of the suspect and post it at once.",
+   "Ask two other neighbours to confirm what happened.",
+   "Contact the police first and write to the group later.",
+   "Describe the situation to the group before anyone else."
+  ],
+  "answer": 2,
+  "explain": "Reguła: w prawdziwej sytuacji zagrożenia najpierw dzwonić na policję, dopiero potem pisać do grupy.",
+  "req": [
+   "C4",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-118",
+  "type": "choice",
+  "level": 3,
+  "q": "What is the purpose of the last paragraph?",
+  "group": "g-en-wczyt-13",
+  "options": [
+   "To warn readers against using any phones in neighbourhood groups.",
+   "To suggest that good relations between people matter more than technology.",
+   "To prove that researchers know less than the residents of Bramley Road.",
+   "To explain how modern devices have replaced old habits completely."
+  ],
+  "answer": 1,
+  "explain": "Badacze twierdzą, że telefon tylko pomaga robić to, co dawniej robiło się przez ogrodzenie – kluczowe są relacje.",
+  "req": [
+   "C2",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-119",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph gives a financial argument used by those who wanted to remove the building?",
+  "group": "g-en-wczyt-14",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explain": "Akapit 3: naprawa miała kosztować prawie trzy razy więcej niż budowa mniejszego bloku.",
+  "req": [
+   "C4",
+   "L2"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-120",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph says that a group of tenants wanted to take over the responsibility for the building?",
+  "group": "g-en-wczyt-14",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 4,
+  "explain": "Akapit 5: lokatorzy zaproponowali, że kupią budynek i będą nim zarządzać jako spółdzielnia.",
+  "req": [
+   "C4",
+   "L2"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-121",
+  "type": "choice",
+  "level": 1,
+  "q": "Which paragraph shows one of the residents having difficulty with a piece of equipment in the building?",
+  "group": "g-en-wczyt-14",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 0,
+  "explain": "Akapit 1: pani Pullman niosła zakupy na jedenaste piętro, bo znów zepsuła się winda.",
+  "req": [
+   "C4",
+   "L2"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-122",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph mentions how the tenants collected money?",
+  "group": "g-en-wczyt-14",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "explain": "Akapit 4: 8000 funtów zebrano podczas charytatywnych kawiarnianych poranków.",
+  "req": [
+   "C4",
+   "L2"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-123",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph suggests that the success of the project has not pleased everybody?",
+  "group": "g-en-wczyt-14",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 5,
+  "explain": "Akapit 6: część młodszych lokatorów skarży się na długie zebrania i surowe zasady.",
+  "req": [
+   "C4",
+   "L2"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-124",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph describes how the building was presented to the public when it was new?",
+  "group": "g-en-wczyt-14",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "explain": "Akapit 2: gazety nazwały budynek \"wioską w niebie\".",
+  "req": [
+   "C4",
+   "L2"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-125",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph says that residents must do some work in exchange for a financial advantage?",
+  "group": "g-en-wczyt-14",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 4,
+  "explain": "Akapit 5: czynsze zamrożono na pięć lat w zamian za kilka godzin pracy miesięcznie.",
+  "req": [
+   "C4",
+   "L2"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-126",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph suggests that the tenants' protest was based on expert opinion and not only on emotions?",
+  "group": "g-en-wczyt-14",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "explain": "Akapit 4: lokatorzy zlecili inżynierom ekspertyzę, która wykazała, że konstrukcja jest zdrowa.",
+  "req": [
+   "C4",
+   "L2"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-127",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph says what the council offered to the residents if the building was demolished?",
+  "group": "g-en-wczyt-14",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explain": "Akapit 3: mieszkańcom proponowano nowe mieszkania w innych częściach miasta.",
+  "req": [
+   "C4",
+   "L2"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-128",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (1)",
+  "group": "g-en-wczyt-15",
+  "gap": 1,
+  "answer": 3,
+  "explain": "Luka 1: „however” przeciwstawia oczekiwania pielęgniarki (plastry) temu, co odkryła; następne zdanie rozwija problemy uczniów.",
+  "req": [
+   "C5",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-129",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (2)",
+  "group": "g-en-wczyt-15",
+  "gap": 2,
+  "answer": 7,
+  "explain": "Luka 2: zdanie opisuje, na czym polega Ten-Minute Club („Anybody could drop in”), a następne zaczyna się od „Nobody had to speak”.",
+  "req": [
+   "C5",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-130",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (3)",
+  "group": "g-en-wczyt-15",
+  "gap": 3,
+  "answer": 1,
+  "explain": "Luka 3: uzasadnienie, dlaczego klub zaczął uczyć (przeszłość pielęgniarki w karetce); „The first lesson” rozwija tę myśl.",
+  "req": [
+   "C5",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-131",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (4)",
+  "group": "g-en-wczyt-15",
+  "gap": 4,
+  "answer": 6,
+  "explain": "Luka 4: zapowiedź „put to the test” wymaga opisu zdarzenia; kolejne zdanie wyjaśnia, kto upadł („A man in his sixties”).",
+  "req": [
+   "C5",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-132",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (5)",
+  "group": "g-en-wczyt-15",
+  "gap": 5,
+  "answer": 0,
+  "explain": "Luka 5: „His arms” odnosi się do Dominica prowadzącego masaż serca; kontynuacja to przybycie ratowników po ośmiu minutach.",
+  "req": [
+   "C5",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-133",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (6)",
+  "group": "g-en-wczyt-15",
+  "gap": 6,
+  "answer": 8,
+  "explain": "Luka 6: skutek zdarzenia (zainteresowanie kursem) prowadzi do wniosku, że klub ma teraz ponad sześćdziesięciu członków.",
+  "req": [
+   "C5",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-134",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (7)",
+  "group": "g-en-wczyt-15",
+  "gap": 7,
+  "answer": 2,
+  "explain": "Luka 7: ilustruje, że rozmowy o uzależnieniu są teraz otwarte; cytat Sandry odnosi się do trudnych tematów.",
+  "req": [
+   "C5",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-135",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (8)",
+  "group": "g-en-wczyt-15",
+  "gap": 8,
+  "answer": 5,
+  "explain": "Luka 8: „he” w cytacie wymaga wskazania mężczyzny wcześniej – Dominica; zdanie zapowiada jego rolę w nowych szkołach.",
+  "req": [
+   "C5",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-136",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person made a decision about education after seeing a child's distress?",
+  "group": "g-en-wczyt-16",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Helen zdecydowała się uczyć syna w domu, bo był bardzo nieszczęśliwy w szkole.",
+  "req": [
+   "C4",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-137",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person was surprised by how informally teachers and pupils address each other abroad?",
+  "group": "g-en-wczyt-16",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Marta była zdziwiona, że uczniowie mówią do nauczycieli po imieniu.",
+  "req": [
+   "C4",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-138",
+  "type": "choice",
+  "level": 1,
+  "q": "Which person receives a salary while studying for a profession?",
+  "group": "g-en-wczyt-16",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 4,
+  "explain": "Jonas dostaje pensję od pierwszego miesiąca nauki zawodu.",
+  "req": [
+   "C4",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-139",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person has noticed that talented young people are afraid to express their own views?",
+  "group": "g-en-wczyt-16",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 3,
+  "explain": "Rashid mówi, że studenci o świetnych wynikach wyglądają na przestraszonych, gdy prosi o własną opinię.",
+  "req": [
+   "C4",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-140",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person had far fewer subjects at the host school than at home?",
+  "group": "g-en-wczyt-16",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Marta: w Anglii uczyła się tylko pięciu przedmiotów, a w domu ma dwanaście.",
+  "req": [
+   "C4",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-141",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person is practically sure of employment after completing the course?",
+  "group": "g-en-wczyt-16",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 4,
+  "explain": "Szef obiecał Jonasowi stałą umowę po zdaniu egzaminu końcowego.",
+  "req": [
+   "C4",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-142",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person is pleased that former pupils have taken up the same career?",
+  "group": "g-en-wczyt-16",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Dwoje byłych uczniów wróciło do szkoły Kofiego jako nauczyciele.",
+  "req": [
+   "C4",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-143",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person was expected to look for information without the teacher's help?",
+  "group": "g-en-wczyt-16",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Nauczyciele oczekiwali, że Marta sama poczyta o tematach.",
+  "req": [
+   "C4",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-144",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person would like continuous assessment to count for more than final tests?",
+  "group": "g-en-wczyt-16",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 3,
+  "explain": "Rashid chciałby nadać większą wagę pracom semestralnym i projektom.",
+  "req": [
+   "C4",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-145",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person finds official checks slightly stressful, although they are accepted?",
+  "group": "g-en-wczyt-16",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Helen uważa coroczną wizytę inspektora za trochę stresującą, ale sprawiedliwą.",
+  "req": [
+   "C4",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-146",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person stopped attending a regular school at the age of sixteen?",
+  "group": "g-en-wczyt-16",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 4,
+  "explain": "Jonas opuścił szkołę w wieku szesnastu lat.",
+  "req": [
+   "C4",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-147",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person thinks that the problem lies in the design of examinations rather than in the people involved?",
+  "group": "g-en-wczyt-16",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 3,
+  "explain": "Rashid: „I do not blame the schools; the final exams … are designed to reward memory”.",
+  "req": [
+   "C4",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-148",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person believes that their language skills have progressed faster abroad than at home?",
+  "group": "g-en-wczyt-16",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Angielski Marty poprawił się bardziej w dziesięć miesięcy niż w sześć lat lekcji w kraju.",
+  "req": [
+   "C4",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-149",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person is worried that the pupils may have too few friends?",
+  "group": "g-en-wczyt-16",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Helen martwi się, że dzieci stracą na przyjaźniach, dlatego organizuje spotkania rodzin.",
+  "req": [
+   "C4",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-150",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person is mainly trying to show that a school can achieve good results in spite of poor conditions?",
+  "group": "g-en-wczyt-16",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Kofi opisuje braki (podręczniki, drogę do szkoły), ale kończy dumą z wyników.",
+  "req": [
+   "C2",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-151",
+  "type": "choice",
+  "level": 2,
+  "q": "What is the reviewer's overall opinion of the play?",
+  "group": "g-en-wczyt-17",
+  "options": [
+   "It is too slow to be interesting.",
+   "It is worth seeing, although it has some weaknesses.",
+   "It is a typical blockbuster with a sentimental ending.",
+   "It is a good play, but only for people who know the theatre well."
+  ],
+  "answer": 1,
+  "explain": "Recenzentka zaczyna od zastrzeżenia („sounds dull on paper”), ale ocenia spektakl pozytywnie i wskazuje wady (zakończenie, drugi akt); mimo to poleca bilet.",
+  "req": [
+   "C1",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-152",
+  "type": "choice",
+  "level": 3,
+  "q": "Why does the reviewer write that the play \"sounds dull on paper\"?",
+  "group": "g-en-wczyt-17",
+  "options": [
+   "To warn readers that the production is not suitable for everybody.",
+   "To explain why the theatre sold few tickets.",
+   "To show that her real impression was better than she had expected.",
+   "To criticise the writer for choosing a boring subject."
+  ],
+  "answer": 2,
+  "explain": "Zwrot służy kontrastowi: sztuka brzmi nudno, a „yet from the first minute I could not look away” pokazuje, że wrażenie było lepsze od oczekiwań.",
+  "req": [
+   "C2",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-153",
+  "type": "choice",
+  "level": 2,
+  "q": "How did Daniel Ibarra come up with the idea of building instruments from rubbish?",
+  "group": "g-en-wczyt-17",
+  "options": [
+   "He wanted to save money after leaving his orchestra for good.",
+   "His grandfather asked him to repair a bicycle before he sold the garage.",
+   "A friend challenged him to make music with nothing but a spoon.",
+   "He was struck by the sound of an old object he found by chance."
+  ],
+  "answer": 3,
+  "explain": "Ibarra znalazł rower w garażu dziadka, uderzył w koło łyżką i dźwięk go zatrzymał; to był przypadek („By accident”).",
+  "req": [
+   "C4",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-154",
+  "type": "choice",
+  "level": 3,
+  "q": "What point does Ibarra make by mentioning the first drums?",
+  "group": "g-en-wczyt-17",
+  "options": [
+   "Early musicians had much better instruments than modern composers have today.",
+   "Audiences should learn more about the long history of drums and violins.",
+   "Hollow logs produce a much better sound than any bucket or other kind of metal.",
+   "Instruments made of unusual materials are as valuable as traditional ones."
+  ],
+  "answer": 3,
+  "explain": "Przykład pierwszych bębnów (puste pnie) ma pokazać, że wiadro nie jest gorsze od drogich skrzypiec – jest tylko mniej znane.",
+  "req": [
+   "C2",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-155",
+  "type": "choice",
+  "level": 3,
+  "q": "According to Ibarra, what is the most difficult part of his work?",
+  "group": "g-en-wczyt-17",
+  "options": [
+   "Finding a piece of rubbish that produces exactly the right note.",
+   "Persuading musicians to join his orchestra.",
+   "Collecting enough rubbish to build instruments for a whole concert hall.",
+   "Learning how to play traditional instruments as well as professional players."
+  ],
+  "answer": 0,
+  "explain": "Najtrudniejsze jest strojenie: Ibarra może tydzień szukać jednej pokrywki o właściwym dźwięku.",
+  "req": [
+   "C4",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-156",
+  "type": "choice",
+  "level": 3,
+  "q": "A visitor reaches the Library Room at 16.40. What will probably happen?",
+  "group": "g-en-wczyt-17",
+  "options": [
+   "She will be able to join the reading, but she will pay less.",
+   "The reading will be moved to the Main Hall.",
+   "She will not be allowed to enter the poetry reading.",
+   "She will have to wait for the next session."
+  ],
+  "answer": 2,
+  "explain": "Program mówi, że wydarzenia zaczynają się punktualnie, a spóźnialscy nie wejdą na warsztaty ani na wieczór poezji (start 16.30).",
+  "req": [
+   "C4",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-157",
+  "type": "choice",
+  "level": 3,
+  "q": "Which of these sentences from the texts is written in the most formal style?",
+  "group": "g-en-wczyt-17",
+  "options": [
+   "In case of rain, the screening will be moved to the Main Hall.",
+   "Meet me at the gate at 1.45 and DON'T be late – Rita won't wait!",
+   "LOL you're 15, not 8!! There's a photo walk, though – way cooler.",
+   "No worries, I'll lend you the cash."
+  ],
+  "answer": 0,
+  "explain": "Zdanie z programu jest bezosobowe i używa strony biernej; pozostałe pochodzą z wiadomości przyjaciół (wielkie litery, skróty, potoczne zwroty).",
+  "req": [
+   "C7",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-158",
+  "type": "choice",
+  "level": 1,
+  "q": "Who is probably exchanging the messages in Text 4?",
+  "group": "g-en-wczyt-17",
+  "options": [
+   "A teacher and one of her pupils.",
+   "Two friends of about the same age.",
+   "Two festival organisers.",
+   "A mother and her teenage daughter."
+  ],
+  "answer": 1,
+  "explain": "Rozmówcy używają slangu, żartują i pożyczają sobie pieniądze; Jade pisze do 15-letniej Kim jak do rówieśniczki.",
+  "req": [
+   "C3",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-159",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (1)",
+  "group": "g-en-wczyt-18",
+  "gap": 1,
+  "answer": 6,
+  "explain": "Akapit 1: wyjaśnia, skąd wziął się pomysł (wstęp mówił o decyzji uczniów); kolejny akapit zaczyna się od „The first obstacle”.",
+  "req": [
+   "C6",
+   "C5",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-160",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (2)",
+  "group": "g-en-wczyt-18",
+  "gap": 2,
+  "answer": 3,
+  "explain": "Akapit 2: „The first obstacle was money” – pierwsza przeszkoda po pomyśle; następny akapit zaczyna się od „With the money secured”.",
+  "req": [
+   "C6",
+   "C5",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-161",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (3)",
+  "group": "g-en-wczyt-18",
+  "gap": 3,
+  "answer": 0,
+  "explain": "Akapit 3: „With the money secured” nawiązuje do funduszy z poprzedniego akapitu, a „eighteen months” poprzedza „a month before the deadline”.",
+  "req": [
+   "C6",
+   "C5",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-162",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (4)",
+  "group": "g-en-wczyt-18",
+  "gap": 4,
+  "answer": 7,
+  "explain": "Akapit 4: „The worst moment … a month before the deadline” następuje po osiemnastu miesiącach pracy; potem start rakiety.",
+  "req": [
+   "C6",
+   "C5",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-163",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (5)",
+  "group": "g-en-wczyt-18",
+  "gap": 5,
+  "answer": 5,
+  "explain": "Akapit 5: „On launch day” – kulminacja po testach; kolejny akapit zaczyna się od „Then came the longest night” (po starcie).",
+  "req": [
+   "C6",
+   "C5",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-164",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (6)",
+  "group": "g-en-wczyt-18",
+  "gap": 6,
+  "answer": 1,
+  "explain": "Akapit 6: „Then came the longest night” opisuje oczekiwanie na sygnał po wypuszczeniu satelity; wynik opisuje akapit 7.",
+  "req": [
+   "C6",
+   "C5",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-165",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (7)",
+  "group": "g-en-wczyt-18",
+  "gap": 7,
+  "answer": 2,
+  "explain": "Akapit 7: „Today” – efekt końcowy (satelita krąży), po którym następuje wypowiedź nauczyciela podsumowująca całość.",
+  "req": [
+   "C6",
+   "C5",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-166",
+  "type": "choice",
+  "level": 2,
+  "q": "What does the writer want readers to understand from the family's experience?",
+  "group": "g-en-wczyt-19",
+  "options": [
+   "Teenagers should be given more say than their parents.",
+   "Seeing a situation from another person's point of view can reduce family conflict.",
+   "A professional counsellor is the only person who can solve family quarrels completely.",
+   "Housework is the commonest cause of arguments."
+  ],
+  "answer": 1,
+  "explain": "Cały tekst opisuje eksperyment zamiany ról, po którym rodzina rozumie się lepiej; końcowy cytat Ruth („walked in their shoes”) podsumowuje myśl.",
+  "req": [
+   "C1",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-167",
+  "type": "choice",
+  "level": 2,
+  "q": "Who suggested that the family should swap roles?",
+  "group": "g-en-wczyt-19",
+  "options": [
+   "Mrs Henderson herself.",
+   "A friend of the family.",
+   "One of the two teenagers.",
+   "A teacher from school."
+  ],
+  "answer": 1,
+  "explain": "Pomysł zgłosił znajomy rodziny, który pracuje jako doradca („a family friend who works as a counsellor”).",
+  "req": [
+   "C4",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-168",
+  "type": "choice",
+  "level": 2,
+  "q": "Why was the fridge almost empty on Wednesday?",
+  "group": "g-en-wczyt-19",
+  "options": [
+   "The children had spent the budget on one meal.",
+   "The parents refused the food.",
+   "Nobody had thought of buying food.",
+   "The bills had been paid from the money."
+  ],
+  "answer": 2,
+  "explain": "Tekst mówi wprost: nikt nie pamiętał o zakupach („nobody had remembered to go shopping”).",
+  "req": [
+   "C4",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-169",
+  "type": "choice",
+  "level": 2,
+  "q": "Why does the writer mention that Ruth burned the first dinner?",
+  "group": "g-en-wczyt-19",
+  "options": [
+   "To show how little experience she had of the job.",
+   "To suggest that she was a careless and lazy person by nature.",
+   "To explain why the smoke alarm was repaired.",
+   "To prove that the experiment was a mistake."
+  ],
+  "answer": 0,
+  "explain": "Zdanie zaczyna się od informacji, że Ruth nigdy nie gotowała nic poza tostami – spalony obiad ilustruje jej brak doświadczenia.",
+  "req": [
+   "C2",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-170",
+  "type": "choice",
+  "level": 3,
+  "q": "What is the function of the fourth paragraph in the text?",
+  "group": "g-en-wczyt-19",
+  "options": [
+   "It shows that the adults also discovered something about the other side.",
+   "It contradicts everything that the children had said about the housework.",
+   "It explains why the children disliked it.",
+   "It describes the life of the family before the experiment began."
+  ],
+  "answer": 0,
+  "explain": "Akapit 3 opisuje lekcję dzieci, a akapit 4 zaczyna się od „The parents, meanwhile, learnt a lesson of their own” – to rozwinięcie tej samej myśli z perspektywy dorosłych.",
+  "req": [
+   "C5",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-171",
+  "type": "choice",
+  "level": 3,
+  "q": "What did Mr Henderson understand during the week?",
+  "group": "g-en-wczyt-19",
+  "options": [
+   "Teenagers usually need less sleep than most adults do.",
+   "A timetable prevents most arguments.",
+   "Children are quite able to manage a household budget.",
+   "Giving orders without reasons is not good parenting."
+  ],
+  "answer": 3,
+  "explain": "Pan Henderson przyznaje, że jego „because I said so” nie było dobrym rodzicielstwem.",
+  "req": [
+   "C2",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-172",
+  "type": "choice",
+  "level": 3,
+  "q": "Which sequence shows the correct order of events?",
+  "group": "g-en-wczyt-19",
+  "options": [
+   "Leo phoned the energy company, the children cancelled their parents' alarm clock, Mr Henderson changed his view, the family agreed on a timetable.",
+   "The children cancelled their parents' alarm clock, Mr Henderson changed his view, Leo phoned the energy company, the family agreed on a timetable.",
+   "The children cancelled their parents' alarm clock, Leo phoned the energy company, Mr Henderson changed his view, the family agreed on a timetable.",
+   "The family agreed on a timetable, the children cancelled their parents' alarm clock, Leo phoned the energy company, Mr Henderson changed his view."
+  ],
+  "answer": 2,
+  "explain": "Poniedziałek: zegar; czwartek: telefon do firmy energetycznej; piątek: refleksja pana Hendersona; niedziela: nowy system.",
+  "req": [
+   "C6",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-173",
+  "type": "choice",
+  "level": 3,
+  "q": "What is the writer's attitude to the outcome of the experiment?",
+  "group": "g-en-wczyt-19",
+  "options": [
+   "Doubtful: in the writer's view, the new system is very unlikely to last.",
+   "Enthusiastic: all the arguments in the family have ended.",
+   "Critical: the parents gave up too early.",
+   "Mildly optimistic: the family has improved, but not totally."
+  ],
+  "answer": 3,
+  "explain": "Autor mówi o krótszych kłótniach, a nie o ich końcu („still argue, as all families do”); to ostrożny optymizm.",
+  "req": [
+   "C2",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-174",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph says that many supporters can no longer afford to go to matches?",
+  "group": "g-en-wczyt-20",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explain": "Akapit 3: ceny biletów wzrosły tak, że rodziny oglądają mecze w domu.",
+  "req": [
+   "C4",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-175",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph says that sportsmen are reluctant to admit emotional difficulties because they do not want to seem weak?",
+  "group": "g-en-wczyt-20",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 4,
+  "explain": "Akapit 5: sportowcy boją się wyglądać na słabych w oczach trenerów, sponsorów i kibiców.",
+  "req": [
+   "C4",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-176",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph mentions that children are asked to concentrate on one sport very early?",
+  "group": "g-en-wczyt-20",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 0,
+  "explain": "Akapit 1: wybór jednej dyscypliny w wieku ośmiu–dziewięciu lat.",
+  "req": [
+   "C4",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-177",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph describes how old samples are kept to be tested again with newer techniques?",
+  "group": "g-en-wczyt-20",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "explain": "Akapit 4: próbki przechowuje się dziesięć lat, aby zbadać je lepszymi metodami.",
+  "req": [
+   "C4",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-178",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph explains why the start times of matches are sometimes inconvenient for local fans?",
+  "group": "g-en-wczyt-20",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explain": "Akapit 3: telewizje wymagają godzin rozpoczęcia pasujących widzom w innych strefach czasowych.",
+  "req": [
+   "C4",
+   "C5",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-179",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph warns that overtraining can cause permanent physical damage?",
+  "group": "g-en-wczyt-20",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "explain": "Akapit 2: powtarzalne ruchy bez odpoczynku; część urazów nigdy się całkiem nie goi.",
+  "req": [
+   "C4",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-180",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph refers to clubs that offer their athletes regular professional help with mental health?",
+  "group": "g-en-wczyt-20",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 4,
+  "explain": "Akapit 5: kluby zatrudniają psychologów na pełny etat.",
+  "req": [
+   "C4",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-181",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph suggests a way of making sport for young people more enjoyable?",
+  "group": "g-en-wczyt-20",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 5,
+  "explain": "Akapit 6: kilka dyscyplin, mniej nacisku na wynik, brak tabel dla dzieci do 12 lat.",
+  "req": [
+   "C2",
+   "C4",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-182",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph mentions adults who go to great trouble to support a child's sporting career?",
+  "group": "g-en-wczyt-20",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 0,
+  "explain": "Akapit 1: rodzice jeżdżą setki kilometrów co weekend.",
+  "req": [
+   "C4",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-183",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (1)",
+  "group": "g-en-wczyt-21",
+  "gap": 1,
+  "answer": 4,
+  "explain": "Luka 1: zdanie opisuje tradycyjną obserwację linii lodu; kolejne zaczyna się od „This year the line”.",
+  "req": [
+   "C5",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-184",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (2)",
+  "group": "g-en-wczyt-21",
+  "gap": 2,
+  "answer": 7,
+  "explain": "Luka 2: „The idea came to him” rozwija zapowiedź pomysłu; następne zdanie wyjaśnia, co zobaczył pod namiotem.",
+  "req": [
+   "C5",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-185",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (3)",
+  "group": "g-en-wczyt-21",
+  "gap": 3,
+  "answer": 0,
+  "explain": "Luka 3: wyjaśnia, po co polar; kolejne zdanie opisuje rozkładanie arkuszy.",
+  "req": [
+   "C5",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-186",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (4)",
+  "group": "g-en-wczyt-21",
+  "gap": 4,
+  "answer": 6,
+  "explain": "Luka 4: po „Scientists were doubtful” następuje ich ostrożna zgoda; „however” przeciwstawia jej ograniczenie (mały kawałek lodu).",
+  "req": [
+   "C5",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-187",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (5)",
+  "group": "g-en-wczyt-21",
+  "gap": 5,
+  "answer": 3,
+  "explain": "Luka 5: wynik po „By September the results were clear”; „The rest of the glacier, meanwhile” przeciwstawia mu resztę lodowca.",
+  "req": [
+   "C5",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-188",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (6)",
+  "group": "g-en-wczyt-21",
+  "gap": 6,
+  "answer": 8,
+  "explain": "Luka 6: po „Not all the villagers” musi paść powód sprzeciwu; cytat piekarza kontynuuje sceptycyzm.",
+  "req": [
+   "C5",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-189",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (7)",
+  "group": "g-en-wczyt-21",
+  "gap": 7,
+  "answer": 5,
+  "explain": "Luka 7: „no illusions” wyjaśnia zdanie o ograniczonych możliwościach polaru; cytat Franza mówi o „czasie na przyzwyczajenie”.",
+  "req": [
+   "C5",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-190",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (8)",
+  "group": "g-en-wczyt-21",
+  "gap": 8,
+  "answer": 1,
+  "explain": "Luka 8: kolejny sezon – większa liczba wolontariuszy; cytat Franza nawiązuje do zmiany nastawienia.",
+  "req": [
+   "C5",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-191",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person says that careful medical preparation before the journey is something travellers must not neglect?",
+  "group": "g-en-wczyt-22",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 3,
+  "explain": "Camille przypomina klientom o koniecznych szczepieniach przed wyjazdem.",
+  "req": [
+   "C4",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-192",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person finds it easier to relax when other people organise the trip?",
+  "group": "g-en-wczyt-22",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Grace jedzie w grupie, bo ktoś inny dba o bilety i hotele.",
+  "req": [
+   "C4",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-193",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person warns that it can be dangerous to climb up too quickly?",
+  "group": "g-en-wczyt-22",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Tomasz tłumaczy, że organizm potrzebuje czasu, by przyzwyczaić się do wysokości.",
+  "req": [
+   "C4",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-194",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person checks the state of the roads each day before setting off?",
+  "group": "g-en-wczyt-22",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 4,
+  "explain": "Owen każdego ranka sprawdza stronę o drogach i pogodzie.",
+  "req": [
+   "C4",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-195",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person tries to avoid places where prices are raised because of tourists?",
+  "group": "g-en-wczyt-22",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Idris unika kawiarni obok zabytków, bo wszystko jest tam dwa razy droższe.",
+  "req": [
+   "C4",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-196",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person keeps copies of documents because of a theft that happened to a friend?",
+  "group": "g-en-wczyt-22",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Grace nosi ksero paszportu po kradzieży portmonetki koleżanki.",
+  "req": [
+   "C4",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-197",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person was given a warning by a local resident about a danger from the water?",
+  "group": "g-en-wczyt-22",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 4,
+  "explain": "Właściciel pensjonatu ostrzegł Owena, by nie odwracał się plecami do morza.",
+  "req": [
+   "C4",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-198",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person defends a restriction that protects a place rather than the travellers themselves?",
+  "group": "g-en-wczyt-22",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 3,
+  "explain": "Camille uzasadnia limit odwiedzających tym, że ruiny są niszczone przez miliony stóp.",
+  "req": [
+   "C2",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-199",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person thinks that a local expert is essential to avoid losing the way?",
+  "group": "g-en-wczyt-22",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Tomasz uważa, że nikt nie powinien chodzić sam, bo miejscowy przewodnik zna każdy kamień.",
+  "req": [
+   "C4",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-200",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person was ill for a short time after eating something bought on the street?",
+  "group": "g-en-wczyt-22",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Idris zjadł przekąskę w Wietnamie i dwa dni przeleżał w łóżku.",
+  "req": [
+   "C4",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-201",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person says that holiday insurance should cover a very expensive form of rescue?",
+  "group": "g-en-wczyt-22",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Tomasz radzi sprawdzić, czy polisa obejmuje ratunek helikopterem.",
+  "req": [
+   "C4",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-202",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person shares a room with several strangers in order to save money?",
+  "group": "g-en-wczyt-22",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Idris mieszka w hostelach i dzieli pokój z pięcioma osobami.",
+  "req": [
+   "C4",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-203",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person uses a mobile application and the opinions of other travellers to choose where to eat?",
+  "group": "g-en-wczyt-22",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Idris używa aplikacji i czyta, co inni napisali o lokalach.",
+  "req": [
+   "C4",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-204",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person bought outdated printed information that turned out to be unreliable?",
+  "group": "g-en-wczyt-22",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Grace kupiła przewodnik sprzed dwudziestu pięciu lat; opisywana restauracja już nie istniała.",
+  "req": [
+   "C4",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-205",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person spends most of the summer travelling by car?",
+  "group": "g-en-wczyt-22",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 4,
+  "explain": "Owen spędza większość lata, jeżdżąc samochodem po Islandii.",
+  "req": [
+   "C4",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-206",
+  "type": "choice",
+  "level": 2,
+  "q": "Why did Elena Ferreira write her e-mail?",
+  "group": "g-en-wczyt-23",
+  "options": [
+   "To cancel an order before the goods were delivered.",
+   "To find out when an engineer could visit her flat.",
+   "To complain about the way the helpline staff treated her.",
+   "To ask the company to solve a problem with a product."
+  ],
+  "answer": 3,
+  "explain": "Elena opisuje usterkę i prosi o wymianę lub zwrot pieniędzy – chce naprawy sytuacji. Nie anuluje zamówienia i nie pyta o termin wizyty.",
+  "req": [
+   "C2",
+   "L7"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-207",
+  "type": "choice",
+  "level": 2,
+  "q": "What is required when a twelve-year-old wants to open a Youth Saver account?",
+  "group": "g-en-wczyt-23",
+  "options": [
+   "He has to show a school report together with proof of identity.",
+   "A parent or guardian must open the account on his behalf.",
+   "He has to keep at least £10 in the account at all times.",
+   "He has to wait until he is allowed to have a cash card."
+  ],
+  "answer": 1,
+  "explain": "Ulotka: konta dla dzieci poniżej 14 lat musi założyć rodzic lub opiekun. Minimum 10 funtów dotyczy tylko odsetek, a karta jest od 14 lat.",
+  "req": [
+   "C4",
+   "L7"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-208",
+  "type": "choice",
+  "level": 3,
+  "q": "Mia, 16, took out £20 in February and has not touched her account since. What does the leaflet suggest?",
+  "group": "g-en-wczyt-23",
+  "options": [
+   "She will not receive the bonus for this calendar year.",
+   "She will receive a lower bonus than other savers.",
+   "She will receive the bonus, as £20 is below the weekly limit.",
+   "She will lose her cash card until the end of the year."
+  ],
+  "answer": 0,
+  "explain": "Premia (0,5%) należy się tylko tym, którzy w roku kalendarzowym nie wypłacili żadnych pieniędzy. Limit tygodniowy nie ma tu znaczenia.",
+  "req": [
+   "C4",
+   "L7"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-209",
+  "type": "choice",
+  "level": 1,
+  "q": "Who wrote Text 4, and who is the text meant for?",
+  "group": "g-en-wczyt-23",
+  "options": [
+   "A customer, writing to other customers of the firm.",
+   "An employee, writing to colleagues in the helpline team.",
+   "A journalist, writing to readers of a consumer magazine.",
+   "A driver, writing to his managers at the company."
+  ],
+  "answer": 0,
+  "explain": "Wpis na forum („Posted by”, „anyone else had problems?”) pisze klient do innych klientów firmy; potoczny styl wyklucza raport czy artykuł.",
+  "req": [
+   "C3",
+   "L7"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-210",
+  "type": "choice",
+  "level": 3,
+  "q": "How does Text 3 respond to the request made in Text 1?",
+  "group": "g-en-wczyt-23",
+  "options": [
+   "It rejects the complaint but promises that an engineer will call.",
+   "It offers a replacement only, because a refund is not possible.",
+   "It asks Ms Ferreira to describe the fault in greater detail.",
+   "It gives Ms Ferreira the choice she wanted and adds extra money."
+  ],
+  "answer": 3,
+  "explain": "W Text 1 klientka prosi o wymianę albo zwrot ceny; Text 3 daje oba warianty i dodaje zwrot kosztów dostawy oraz 30 funtów za sprzątanie.",
+  "req": [
+   "C5",
+   "L7"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-211",
+  "type": "choice",
+  "level": 3,
+  "q": "Why is 'Please accept our apologies for the inconvenience caused' used in Text 3 rather than 'Sorry for the hassle'?",
+  "group": "g-en-wczyt-23",
+  "options": [
+   "The second expression would not be understood by the reader.",
+   "The first expression suits a formal written reply from a firm.",
+   "The first expression admits that the helpline gave wrong advice.",
+   "The second expression is too short to be accepted as an apology."
+  ],
+  "answer": 1,
+  "explain": "Pierwsze zdanie jest typowym zwrotem oficjalnej korespondencji; drugie jest potoczne. Nie chodzi o zrozumiałość ani o przyznanie się do błędu helpline.",
+  "req": [
+   "C7",
+   "L7"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-212",
+  "type": "choice",
+  "level": 2,
+  "q": "What is the main message of Text 4?",
+  "group": "g-en-wczyt-23",
+  "options": [
+   "Delivery is the weakest part of the firm's service.",
+   "Customers should stay away from the company for the time being.",
+   "The goods seem reliable, but the helpline is a problem.",
+   "Writing to the company is slower than telephoning it."
+  ],
+  "answer": 2,
+  "explain": "Autor chwali dostawców i lodówkę, a krytykuje infolinię („it's the helpline that's rubbish”) i radzi pisać e-mailem – to myśl główna wpisu.",
+  "req": [
+   "C1",
+   "L7"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-213",
+  "type": "choice",
+  "level": 2,
+  "q": "Whichever option Ms Ferreira chooses, what will she receive according to Text 3?",
+  "group": "g-en-wczyt-23",
+  "options": [
+   "A free repair of the floor and a discount on a new order.",
+   "A visit from an engineer within five working days.",
+   "A refund of the delivery charge and money for cleaning.",
+   "A written apology signed by the managing director."
+  ],
+  "answer": 2,
+  "explain": "Tekst 3: bez względu na wybór firma zwróci koszt dostawy i dołoży 30 funtów na sprzątanie. Inżynier ani zniżka nie są wspomniane.",
+  "req": [
+   "C4",
+   "L7"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-214",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (1)",
+  "group": "g-en-wczyt-24",
+  "gap": 1,
+  "answer": 1,
+  "explain": "Akapit 1: wyjaśnia „the one thing she had avoided” – skąd wziął się strach przed wodą; kolejny akapit zaczyna się od „What changed her mind”.",
+  "req": [
+   "C6",
+   "C5",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-215",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (2)",
+  "group": "g-en-wczyt-24",
+  "gap": 2,
+  "answer": 6,
+  "explain": "Akapit 2: „What changed her mind” przeciwstawia się latom unikania wody z akapitu 1; kończy go pytanie o lekcje, po którym następuje „The first class”.",
+  "req": [
+   "C6",
+   "C5",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-216",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (3)",
+  "group": "g-en-wczyt-24",
+  "gap": 3,
+  "answer": 4,
+  "explain": "Akapit 3: „The first class” opisuje pierwszą lekcję i miesiąc ćwiczeń z bąbelkami, po którym następuje „Progress”.",
+  "req": [
+   "C6",
+   "C5",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-217",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (4)",
+  "group": "g-en-wczyt-24",
+  "gap": 4,
+  "answer": 0,
+  "explain": "Akapit 4: „Progress, when it came” – przełom po miesiącu bezruchu; „the float she had been clinging to” nawiązuje do trzymania się brzegu.",
+  "req": [
+   "C6",
+   "C5",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-218",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (5)",
+  "group": "g-en-wczyt-24",
+  "gap": 5,
+  "answer": 7,
+  "explain": "Akapit 5: „By June … by August” kontynuuje chronologię od marca i prowadzi do sceny z wakacji.",
+  "req": [
+   "C6",
+   "C5",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-219",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (6)",
+  "group": "g-en-wczyt-24",
+  "gap": 6,
+  "answer": 2,
+  "explain": "Akapit 6: „The real test was the holiday” wraca do zaproszenia z akapitu 2; „her granddaughter” łączy się z wcześniejszym wątkiem.",
+  "req": [
+   "C6",
+   "C5",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-220",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (7)",
+  "group": "g-en-wczyt-24",
+  "gap": 7,
+  "answer": 5,
+  "explain": "Akapit 7: „These days” podsumowuje efekt po wakacjach i prowadzi do zdania o zegarku; zbędny akapit z „By then” i rezygnacją z pływania przeczy całej historii.",
+  "req": [
+   "C6",
+   "C5",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-221",
+  "type": "choice",
+  "level": 2,
+  "q": "What is the article mainly about?",
+  "group": "g-en-wczyt-25",
+  "options": [
+   "Blind people can learn to move around any flat if they practise long enough.",
+   "A house can be designed so that a blind person can find her way around it.",
+   "Architects usually ignore the needs of people with a disability.",
+   "Houses designed for blind people are cheaper than ordinary ones."
+  ],
+  "answer": 1,
+  "explain": "Cały tekst opisuje dom zaprojektowany tak, by niewidoma Ines rozumiała przestrzeń dzięki dźwiękowi, dotykowi i ciepłu słońca.",
+  "req": [
+   "C1",
+   "L2"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-222",
+  "type": "choice",
+  "level": 2,
+  "q": "Why did Albright spend a week blindfolded in his own kitchen?",
+  "group": "g-en-wczyt-25",
+  "options": [
+   "To prove that blind people can cook as well as other people.",
+   "To experience a familiar room without being able to see it.",
+   "To test whether his plan for the kitchen surfaces would work well.",
+   "To prepare himself for a competition for young architects."
+  ],
+  "answer": 1,
+  "explain": "Architekt spędził tydzień z zasłoniętymi oczami w znanej kuchni, żeby przekonać się, jak jest ją odbierać bez wzroku (wnioski o dźwięku wyciągnął dopiero potem).",
+  "req": [
+   "C4",
+   "L2"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-223",
+  "type": "choice",
+  "level": 2,
+  "q": "Why are the floors in the house made of different materials?",
+  "group": "g-en-wczyt-25",
+  "options": [
+   "So that the rooms look different to visitors who can see.",
+   "Because each material was cheaper in the room where it is used.",
+   "So that Ines can tell from the sound of her steps where she is.",
+   "To protect the floors from heat in some rooms and damp in others."
+  ],
+  "answer": 2,
+  "explain": "Kamień, drewno i dywany brzmią inaczej pod stopami, więc Ines rozpoznaje pomieszczenie po trzech krokach.",
+  "req": [
+   "C4",
+   "L2"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-224",
+  "type": "choice",
+  "level": 2,
+  "q": "What is the reason for the size of the windows?",
+  "group": "g-en-wczyt-25",
+  "options": [
+   "They give guests the best possible view of the garden.",
+   "They make the rooms look less like those in a hospital.",
+   "They allow more daylight so that she can read in the evening.",
+   "They let Ines work out directions from the warmth of the sun."
+  ],
+  "answer": 3,
+  "explain": "Okna nie służą widokowi: ciepło słońca na skórze mówi Ines, gdzie jest południe.",
+  "req": [
+   "C4",
+   "L2"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-225",
+  "type": "choice",
+  "level": 3,
+  "q": "How does the fourth paragraph differ from the third?",
+  "group": "g-en-wczyt-25",
+  "options": [
+   "It describes what went wrong, while the third describes what worked.",
+   "It gives the reasons for the decisions listed in the third paragraph.",
+   "It compares Ines's opinions with those of the architect.",
+   "It lists the costs of all the solutions mentioned in the third paragraph."
+  ],
+  "answer": 0,
+  "explain": "Akapit 3 wylicza pomysły (klamki, poręcz, ścieżka), a akapit 4 – porażki: hałaśliwą łazienkę i śliską poręcz.",
+  "req": [
+   "C5",
+   "L2"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-226",
+  "type": "choice",
+  "level": 2,
+  "q": "What had to be done after the first winter?",
+  "group": "g-en-wczyt-25",
+  "options": [
+   "The wooden rail on the staircase had to be replaced.",
+   "The garden path had to be rebuilt because it hummed.",
+   "The bathroom tiles were removed after complaints from guests.",
+   "The windows were made smaller to keep the house warm."
+  ],
+  "answer": 0,
+  "explain": "Poręcz zrobiła się śliska od wilgoci i po pierwszej zimie ją wymieniono; kafelki łazienkowe zostały skrytykowane przez gości, ale bez wzmianki o zimie.",
+  "req": [
+   "C4",
+   "L2"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-227",
+  "type": "choice",
+  "level": 3,
+  "q": "What is the writer's attitude to the project?",
+  "group": "g-en-wczyt-25",
+  "options": [
+   "Doubtful about whether such houses are really needed.",
+   "Critical of how much money and time it required.",
+   "Generally admiring, but aware of some weaknesses.",
+   "Amused by the architect's rather unusual methods."
+  ],
+  "answer": 2,
+  "explain": "Autor opisuje pomysły z uznaniem, ale uczciwie wymienia wady (hałas, śliska poręcz, zapach farby).",
+  "req": [
+   "C2",
+   "L2"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-228",
+  "type": "choice",
+  "level": 3,
+  "q": "What does Albright mean by \"The person who taught me most is the one who lives there\"?",
+  "group": "g-en-wczyt-25",
+  "options": [
+   "He thinks that clients should be allowed to draw their own plans.",
+   "He believes that clients always know more than architects.",
+   "He wants to give credit to the builders of the house.",
+   "Ines's experience told him more than his own experiments did."
+  ],
+  "answer": 3,
+  "explain": "Albright przyznaje, że więcej niż eksperymenty z zawiązanymi oczami nauczyła go sama mieszkanka domu.",
+  "req": [
+   "C2",
+   "L2"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-229",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph says that information about the hours when a family is away was passed to another firm?",
+  "group": "g-en-wczyt-26",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "explain": "Akapit 4: harmonogram ogrzewania, a więc godziny nieobecności rodziny, trafił do firmy reklamowej.",
+  "req": [
+   "C4",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-230",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph describes a project in which many homes are being equipped with the new technology?",
+  "group": "g-en-wczyt-26",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 0,
+  "explain": "Akapit 1: projekt pilotażowy w Aldwick – dwieście mieszkań wyposażonych w czujniki i asystenta głosowego.",
+  "req": [
+   "C4",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-231",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph says how much a household might save on heating?",
+  "group": "g-en-wczyt-26",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explain": "Akapit 3: inteligentny termostat może obniżyć rachunki nawet o jedną piątą.",
+  "req": [
+   "C4",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-232",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph reports on tests carried out by researchers on the security of devices?",
+  "group": "g-en-wczyt-26",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 4,
+  "explain": "Akapit 5: eksperci uniwersytetu przetestowali czterdzieści urządzeń; jedną trzecią można było przejąć w mniej niż dziesięć minut.",
+  "req": [
+   "C4",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-233",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph explains why such systems have become easier to buy?",
+  "group": "g-en-wczyt-26",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "explain": "Akapit 2: cena czujników spadła do poziomu konsoli do gier.",
+  "req": [
+   "C4",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-234",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph says that the weakest devices in a security test belonged to people who had ignored a basic step?",
+  "group": "g-en-wczyt-26",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 4,
+  "explain": "Akapit 5: najsłabsze były tanie kamery, których właściciele nigdy nie zmienili fabrycznego hasła.",
+  "req": [
+   "C4",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-235",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph mentions a way in which a system can help to prevent damage to the building?",
+  "group": "g-en-wczyt-26",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explain": "Akapit 3: czujnik pod wanną ostrzega o nieszczelnej rurze, zanim zawali się sufit.",
+  "req": [
+   "C4",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-236",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph describes an emergency in which a device helped an older person?",
+  "group": "g-en-wczyt-26",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 0,
+  "explain": "Akapit 1: pan Lindgren upadł w kuchni, a głośnik wezwał jego córkę.",
+  "req": [
+   "C4",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-237",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph gives advice to people who are thinking of buying such equipment?",
+  "group": "g-en-wczyt-26",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 5,
+  "explain": "Akapit 6: rzeczoznawcy radzą kupować od firm ujawniających zasady wykorzystania danych i zmieniać hasła.",
+  "req": [
+   "C4",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-238",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (1)",
+  "group": "g-en-wczyt-27",
+  "gap": 1,
+  "answer": 3,
+  "explain": "Luka 1: „the end of a journey” zamyka relację o przyjeździe, a kolejne zdanie („He had set out alone…”) cofa się do początku wyprawy.",
+  "req": [
+   "C5",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-239",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (2)",
+  "group": "g-en-wczyt-27",
+  "gap": 2,
+  "answer": 1,
+  "explain": "Luka 2: pożyczony rower i treningi tłumaczą, jak Callum przygotował się do wyprawy; następne zdanie cytuje wujka o pierwszej przejażdżce.",
+  "req": [
+   "C5",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-240",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (3)",
+  "group": "g-en-wczyt-27",
+  "gap": 3,
+  "answer": 6,
+  "explain": "Luka 3: ciężki bagaż i strome drogi uzasadniają zdanie „never easy” i poprzedzają opis silnych wiatrów.",
+  "req": [
+   "C5",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-241",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (4)",
+  "group": "g-en-wczyt-27",
+  "gap": 4,
+  "answer": 8,
+  "explain": "Luka 4: zdanie o każdym długim podjeździe podsumowuje, jak Callum polubił wzniesienia; kolejny akapit zaczyna się od złego planowania.",
+  "req": [
+   "C5",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-242",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (5)",
+  "group": "g-en-wczyt-27",
+  "gap": 5,
+  "answer": 0,
+  "explain": "Luka 5: „Yet” przeciwstawia liczne kłopoty (mapa, telefon, opona) postawie Callum; potem obcy rowerzysta pożycza oponę.",
+  "req": [
+   "C5",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-243",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (6)",
+  "group": "g-en-wczyt-27",
+  "gap": 6,
+  "answer": 5,
+  "explain": "Luka 6: ostrzeżenie prognostyków wyjaśnia, dlaczego test był największy; następne zdanie zaczyna się od rolnika.",
+  "req": [
+   "C5",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-244",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (7)",
+  "group": "g-en-wczyt-27",
+  "gap": 7,
+  "answer": 7,
+  "explain": "Luka 7: „He pointed out” – Callum odpowiada na ostrzeżenie rolnika, więc podaje własne argumenty; potem pada cytat.",
+  "req": [
+   "C5",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-245",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (8)",
+  "group": "g-en-wczyt-27",
+  "gap": 8,
+  "answer": 2,
+  "explain": "Luka 8: „It is not a huge sum” odnosi się do ośmiu tysięcy funtów z poprzedniego zdania; ostatnie zdanie opisuje zakończenie wyprawy.",
+  "req": [
+   "C5",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-246",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person got advice from a colleague at the beginning of their career and still follows it?",
+  "group": "g-en-wczyt-28",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Ivan: rada starego kucharza na pierwszym statku („never to whistle on deck”), której przestrzega do dziś.",
+  "req": [
+   "C4",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-247",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person uses a routine to tell their mind that something important is starting?",
+  "group": "g-en-wczyt-28",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Leon: rytuał z rękawicą to „a way of telling my head that the game has started”.",
+  "req": [
+   "C4",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-248",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person says that a belief was passed on by an older member of the family?",
+  "group": "g-en-wczyt-28",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 4,
+  "explain": "Tomás: o dniu sadzenia decydował według księżyca dziadek, a on robił to samo przez czterdzieści lat.",
+  "req": [
+   "C4",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-249",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person has decided not to tell a friend what they think about her habit?",
+  "group": "g-en-wczyt-28",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Lena: „I have decided to say nothing” o kamieniu przyjaciółki.",
+  "req": [
+   "C4",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-250",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person says that customs shared by a group matter more than any luck they may bring?",
+  "group": "g-en-wczyt-28",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 3,
+  "explain": "Aisha: „It is not really about luck” – wspólne reguły tworzą rodzinę zespołu.",
+  "req": [
+   "C4",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-251",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person mentions scientific research to explain why a lucky object may improve results?",
+  "group": "g-en-wczyt-28",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Lena: badacze wyjaśnili, że talizman tylko zmniejsza zdenerwowanie.",
+  "req": [
+   "C4",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-252",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person is trying to stop a child from imitating their behaviour?",
+  "group": "g-en-wczyt-28",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Leon tłumaczy sześcioletniemu synowi, że nie musi skakać trzy razy przed wyjściem z domu.",
+  "req": [
+   "C4",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-253",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person ignores official information that a belief has no practical basis?",
+  "group": "g-en-wczyt-28",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Ivan: firma twierdzi, że piątek nie ma znaczenia dla rozkładu, ale on i tak go unika; Tomás wierzy naukowcom.",
+  "req": [
+   "C4",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-254",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person gives an example of a habit that is completely free?",
+  "group": "g-en-wczyt-28",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 4,
+  "explain": "Tomás: zostawianie ostatniego jabłka na drzewie „costs nothing”.",
+  "req": [
+   "C4",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-255",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person describes what people should do after saying something forbidden?",
+  "group": "g-en-wczyt-28",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 3,
+  "explain": "Aisha: po wypowiedzeniu zakazanej nazwy trzeba wyjść, obrócić się trzy razy i zapukać.",
+  "req": [
+   "C4",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-256",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person prepares for an important test by working in conditions similar to the real one?",
+  "group": "g-en-wczyt-28",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Lena rozwiązuje stary arkusz egzaminacyjny w takim samym limicie czasu.",
+  "req": [
+   "C4",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-257",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person thinks that it is wiser to accept what cannot be explained than to show off your intelligence?",
+  "group": "g-en-wczyt-28",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Ivan: „the sea is not the place to prove how clever you are. I respect what I cannot explain”.",
+  "req": [
+   "C2",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-258",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person says that newcomers begin to treat a custom seriously after an accident?",
+  "group": "g-en-wczyt-28",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 3,
+  "explain": "Aisha: nowi aktorzy przestają żartować, gdy w czasie prób spada ciężka lampa.",
+  "req": [
+   "C4",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-259",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person would delay an important event in order to repeat a habit?",
+  "group": "g-en-wczyt-28",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Leon zaczyna od nowa nawet wtedy, gdy sędzia już na niego czeka.",
+  "req": [
+   "C4",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-260",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person admits that a younger family member now achieves better results than they ever did?",
+  "group": "g-en-wczyt-28",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 4,
+  "explain": "Tomás: żniwa córki, która korzysta z komputera, są większe niż jego kiedykolwiek.",
+  "req": [
+   "C4",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-261",
+  "type": "choice",
+  "level": 2,
+  "q": "Why has Oliver Grant written to Mrs Whitfield?",
+  "group": "g-en-wczyt-29",
+  "options": [
+   "To complain about the high prices in the vending machine at lunch.",
+   "To invite her to a charity event that pupils have organised.",
+   "To ask her to change a decision about the school's facilities.",
+   "To report a problem with the old pipes in the school building."
+  ],
+  "answer": 2,
+  "explain": "List dotyczy decyzji o usunięciu poidełka i prosi adresatkę, panią Whitfield, o jej ponowne rozważenie.",
+  "req": [
+   "C2",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-262",
+  "type": "choice",
+  "level": 1,
+  "q": "Who is Oliver Grant?",
+  "group": "g-en-wczyt-29",
+  "options": [
+   "A pupil who represents the other pupils.",
+   "A teacher who looks after the school sports hall.",
+   "A parent who raised money for the school.",
+   "A member of the staff working in the canteen office."
+  ],
+  "answer": 0,
+  "explain": "Oliver pisze „on behalf of the Year 8 student council” i jest jej przewodniczącym.",
+  "req": [
+   "C3",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-263",
+  "type": "choice",
+  "level": 2,
+  "q": "What does Oliver offer to do?",
+  "group": "g-en-wczyt-29",
+  "options": [
+   "Repair the old pipes with help from his friends.",
+   "Ask the vending machine company for a refund.",
+   "Take the signatures to a meeting of the council.",
+   "Help to pay for the fountain by raising money."
+  ],
+  "answer": 3,
+  "explain": "Rada uczniów zbierze część kosztów na kiermaszu ciast, jeśli dyrektorka się zgodzi.",
+  "req": [
+   "C4",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-264",
+  "type": "choice",
+  "level": 2,
+  "q": "Who is the canteen notice mainly written for?",
+  "group": "g-en-wczyt-29",
+  "options": [
+   "Teachers who plan their lessons at school.",
+   "Pupils at the school and their parents.",
+   "Cooks who prepare meals in the canteen.",
+   "Visitors who come to the school to look round."
+  ],
+  "answer": 1,
+  "explain": "Ogłoszenie podaje ceny dla uczniów oraz informacje o wnioskach rodziców o darmowe posiłki.",
+  "req": [
+   "C3",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-265",
+  "type": "choice",
+  "level": 2,
+  "q": "What must parents do if they want their child to have free meals?",
+  "group": "g-en-wczyt-29",
+  "options": [
+   "Pay the canteen manager a deposit before the new menu starts.",
+   "Get an application form from the school office in time.",
+   "Send a message to the dietitian who designed the menu.",
+   "Bring a packed lunch to the dining hall for a week."
+  ],
+  "answer": 1,
+  "explain": "Formularz trzeba odebrać w sekretariacie przed 28 lutego.",
+  "req": [
+   "C4",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-266",
+  "type": "choice",
+  "level": 2,
+  "q": "What is the main idea of the blog post?",
+  "group": "g-en-wczyt-29",
+  "options": [
+   "Vegetarian food should be served in every school every day of the week.",
+   "School canteens should stop offering any desserts to their pupils.",
+   "Friends often disagree about what tastes good and what does not.",
+   "The writer has partly changed his or her mind about a school meal."
+  ],
+  "answer": 3,
+  "explain": "Autor/ka był(a) sceptyczny/a, ale burger mu smakował; nie zamierza jednak jeść wegetariańsko codziennie.",
+  "req": [
+   "C1",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-267",
+  "type": "choice",
+  "level": 2,
+  "q": "What makes the style of Text 3 different from that of Text 1?",
+  "group": "g-en-wczyt-29",
+  "options": [
+   "It uses everyday expressions, as if the writer were talking to friends.",
+   "It consists of much shorter sentences and contains no questions at all.",
+   "It gives many more facts about the cost of the school meals offered.",
+   "It is written in the third person and uses a lot of polite phrases."
+  ],
+  "answer": 0,
+  "explain": "Blog używa potocznych zwrotów i pytań retorycznych; list do dyrektorki jest formalny.",
+  "req": [
+   "C7",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-268",
+  "type": "choice",
+  "level": 3,
+  "q": "How does the last sentence of the blog post differ from the rest of it?",
+  "group": "g-en-wczyt-29",
+  "options": [
+   "It introduces a completely new topic that has not been mentioned.",
+   "It repeats the question that was asked in the first sentence.",
+   "It expresses a negative opinion after mostly positive comments.",
+   "It gives advice to readers who disagree with the writer's view."
+  ],
+  "answer": 2,
+  "explain": "Ostatnie zdanie krytykuje deser, choć wcześniej autor/ka chwali burgera i frytki.",
+  "req": [
+   "C5",
+   "L3"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-269",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (1)",
+  "group": "g-en-wczyt-30",
+  "gap": 1,
+  "answer": 4,
+  "explain": "Akapit 1: „The story starts in 1881” odpowiada na zdanie „Few people know how it got its name”; kończy się wzmianką o żonach górników.",
+  "req": [
+   "C6",
+   "C5",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-270",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (2)",
+  "group": "g-en-wczyt-30",
+  "gap": 2,
+  "answer": 1,
+  "explain": "Akapit 2: „One of those wives” nawiązuje do „miners' wives” z akapitu 1.",
+  "req": [
+   "C6",
+   "C5",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-271",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (3)",
+  "group": "g-en-wczyt-30",
+  "gap": 3,
+  "answer": 6,
+  "explain": "Akapit 3: „Her neighbours” – chodzi o Ann z akapitu 2; „the recipe” to przepis na danie opisane wcześniej.",
+  "req": [
+   "C6",
+   "C5",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-272",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (4)",
+  "group": "g-en-wczyt-30",
+  "gap": 4,
+  "answer": 3,
+  "explain": "Akapit 4: „In 1889 the pie almost disappeared” – po latach popularności z akapitu 3; Ann organizuje kuchnię w kaplicy.",
+  "req": [
+   "C6",
+   "C5",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-273",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (5)",
+  "group": "g-en-wczyt-30",
+  "gap": 5,
+  "answer": 7,
+  "explain": "Akapit 5: „The next century” – chronologia po 1889 roku; zamknięcie kopalni w 1968 roku.",
+  "req": [
+   "C6",
+   "C5",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-274",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (6)",
+  "group": "g-en-wczyt-30",
+  "gap": 6,
+  "answer": 0,
+  "explain": "Akapit 6: „The revival came in 2003” przeciwstawia się niemal zapomnianemu daniu z akapitu 5.",
+  "req": [
+   "C6",
+   "C5",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-275",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (7)",
+  "group": "g-en-wczyt-30",
+  "gap": 7,
+  "answer": 5,
+  "explain": "Akapit 7: „Today” podsumowuje losy dania; kolejne zdania o Ann odnoszą się do kalendarza z jej przepisem.",
+  "req": [
+   "C6",
+   "C5",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-276",
+  "type": "choice",
+  "level": 2,
+  "q": "What is the writer's main point?",
+  "group": "g-en-wczyt-31",
+  "options": [
+   "Statisticians choose their data so that the economy always looks stronger than it is.",
+   "Manufacturers should be forced to keep their products at exactly one size.",
+   "A single national figure cannot show how rising prices affect each household.",
+   "Governments could end inflation quickly if they listened to economists."
+  ],
+  "answer": 2,
+  "explain": "Cały tekst pokazuje, że jedna średnia liczba (wskaźnik inflacji) nie opisuje doświadczeń poszczególnych gospodarstw domowych; autor nie oskarża statystyków o manipulację.",
+  "req": [
+   "C1",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-277",
+  "type": "choice",
+  "level": 2,
+  "q": "Why does the writer mention the bag of crisps?",
+  "group": "g-en-wczyt-31",
+  "options": [
+   "To show that a price can rise although the figure on the label stays the same.",
+   "To suggest that food has become dearer than any other kind of product on sale.",
+   "To prove that factories are less honest than the shops that sell their goods.",
+   "To explain how statisticians decide which products they should record."
+  ],
+  "answer": 0,
+  "explain": "Cena paczki została taka sama, ale waga spadła o 30 g, więc cena za gram wzrosła o jedną czwartą – to ilustracja „shrinkflation”.",
+  "req": [
+   "C2",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-278",
+  "type": "choice",
+  "level": 3,
+  "q": "What does the writer say about pensioners in the third paragraph?",
+  "group": "g-en-wczyt-31",
+  "options": [
+   "They buy more products that become smaller without any change in their price.",
+   "They spend a larger share of their money on transport than younger people do.",
+   "A rise in energy prices can hurt them more than the national figures suggest.",
+   "They are the group for whom the official statistics are mainly calculated."
+  ],
+  "answer": 2,
+  "explain": "Emeryt, którego największe rachunki dotyczą ogrzewania, jest silnie dotknięty drożejącą energią, nawet gdy średnia krajowa wygląda łagodnie.",
+  "req": [
+   "C4",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-279",
+  "type": "choice",
+  "level": 3,
+  "q": "What is the purpose of the example of the phone in paragraph 4?",
+  "group": "g-en-wczyt-31",
+  "options": [
+   "To argue that modern phones are worth much more than all the older models were.",
+   "To suggest that technology becomes cheaper more slowly than food does today.",
+   "To explain why statisticians are invited to so many conferences every year.",
+   "To show that comparing the price of a changed product is not straightforward."
+  ],
+  "answer": 3,
+  "explain": "Przykład telefonu pokazuje problem porównywania produktów: czy droższy telefon z lepszym aparatem to ten sam towar, czy już inny.",
+  "req": [
+   "C5",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-280",
+  "type": "choice",
+  "level": 2,
+  "q": "According to the text, why may a small amount of inflation be useful?",
+  "group": "g-en-wczyt-31",
+  "options": [
+   "It makes everyday goods cheaper for people who have to live on a pension.",
+   "It encourages people to use their money rather than hide it at home.",
+   "It allows governments to collect fewer statistics than they do at present.",
+   "It prevents workers from asking for higher pay."
+  ],
+  "answer": 1,
+  "explain": "Około 2% inflacji zachęca do wydawania i inwestowania zamiast chowania oszczędności „pod łóżkiem” oraz ułatwia firmom dostosowanie płac.",
+  "req": [
+   "C4",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-281",
+  "type": "choice",
+  "level": 3,
+  "q": "Which of these topics does the writer mention LAST in the text?",
+  "group": "g-en-wczyt-31",
+  "options": [
+   "The reason why a little inflation is thought to be healthy.",
+   "An experiment that the readers can try for themselves.",
+   "The example of a bag of crisps that has become lighter.",
+   "The way a price index treats the whole nation as one shopper."
+  ],
+  "answer": 1,
+  "explain": "Ostatni akapit proponuje czytelnikom mały eksperyment; pozostałe tematy pojawiają się wcześniej (akapity 2, 3 i 5).",
+  "req": [
+   "C6",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-282",
+  "type": "choice",
+  "level": 3,
+  "q": "What is the writer's attitude to the work of statisticians?",
+  "group": "g-en-wczyt-31",
+  "options": [
+   "Respectful, but anxious that readers should understand its limits.",
+   "Impatient, because their figures are usually inaccurate and misleading.",
+   "Amused that the public takes their conclusions so seriously.",
+   "Disappointed that their work is so rarely mentioned in the news."
+  ],
+  "answer": 0,
+  "explain": "Autor docenia statystyków („None of this means that the figures are useless”), ale ostrzega przed traktowaniem jednej liczby jak całej prawdy.",
+  "req": [
+   "C2",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-283",
+  "type": "choice",
+  "level": 3,
+  "q": "What does the writer mean by \"You may simply be a person, not an average\"?",
+  "group": "g-en-wczyt-31",
+  "options": [
+   "You should stop reading statistics because they are always wrong in the end.",
+   "Most people cannot understand what an average really means in practice.",
+   "Ministers should talk about individual people rather than about percentages.",
+   "Your own experience may differ from official figures without being wrong."
+  ],
+  "answer": 3,
+  "explain": "Zakończenie podkreśla, że odczucia jednostki mogą odbiegać od średniej i nie oznacza to, że ktoś się myli.",
+  "req": [
+   "C2",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-284",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph describes a study in which two groups of babies were fed in different ways?",
+  "group": "g-en-wczyt-32",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 4,
+  "explain": "Akapit 5: połowa niemowląt dostawała od czwartego miesiąca małe ilości produktów z orzeszków ziemnych, reszta ich unikała.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-285",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph questions a popular explanation by pointing to factors other than cleanliness?",
+  "group": "g-en-wczyt-32",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "explain": "Akapit 4: krytycy wskazują zanieczyszczenie powietrza, dietę i brak słońca, a nie czystość domów.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-286",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph says where researchers found a greater variety of bacteria?",
+  "group": "g-en-wczyt-32",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explain": "Akapit 3: kurz z sypialni dzieci z gospodarstw zawierał znacznie więcej rodzajów bakterii.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-287",
+  "type": "choice",
+  "level": 1,
+  "q": "Which paragraph says that in some parts of the world the problem is much less common?",
+  "group": "g-en-wczyt-32",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 0,
+  "explain": "Akapit 1: w biedniejszych regionach liczby pozostają niskie.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-288",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph explains how the body's defences may react wrongly?",
+  "group": "g-en-wczyt-32",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "explain": "Akapit 2: układ odpornościowy, który nie ma z czym walczyć, atakuje niegroźne substancje.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-289",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph advises caution to parents of a child who already has an allergy?",
+  "group": "g-en-wczyt-32",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 5,
+  "explain": "Akapit 6: rodzice dziecka z rozpoznaną alergią nie powinni eksperymentować na własną rękę.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-290",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph suggests that too little sunshine may be one of the causes?",
+  "group": "g-en-wczyt-32",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "explain": "Akapit 4: dzieci przebywają głównie w domach, więc dostają mniej światła słonecznego i witaminy D.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-291",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph says that a theory has changed the way some parents behave?",
+  "group": "g-en-wczyt-32",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "explain": "Akapit 2: teoria zachęciła niektórych rodziców do mniejszej troski o błoto, kałuże i psy na kanapie.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-292",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph mentions an earlier recommendation that turned out to be mistaken?",
+  "group": "g-en-wczyt-32",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 4,
+  "explain": "Akapit 5: wynik badania podważył wieloletnią radę, by trzymać niemowlęta z dala od takich produktów.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-293",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (1)",
+  "group": "g-en-wczyt-33",
+  "gap": 1,
+  "answer": 5,
+  "explain": "Luka 1: „That first message” nawiązuje do „The first rejection”, a „a hundred and eleven more” prowadzi do „number one hundred and twelve” w następnym zdaniu.",
+  "req": [
+   "C5",
+   "C6",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-294",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (2)",
+  "group": "g-en-wczyt-33",
+  "gap": 2,
+  "answer": 1,
+  "explain": "Luka 2: zdanie przeciwstawia się oczekiwaniu szybkiej pracy („however”), a kolejne wyjaśnia, dlaczego było inaczej („Firms asked for three years…”).",
+  "req": [
+   "C5",
+   "C6",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-295",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (3)",
+  "group": "g-en-wczyt-33",
+  "gap": 3,
+  "answer": 8,
+  "explain": "Luka 3: po zmianie metody (osobny list do każdej firmy) „people began to reply” prowadzi do „The first company to answer”.",
+  "req": [
+   "C5",
+   "C6",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-296",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (4)",
+  "group": "g-en-wczyt-33",
+  "gap": 4,
+  "answer": 4,
+  "explain": "Luka 4: zdanie opisuje skutek pierwszej rozmowy, w której autor nie zadał ani jednego pytania; następne zaczyna się od „For the second interview”.",
+  "req": [
+   "C5",
+   "C6",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-297",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (5)",
+  "group": "g-en-wczyt-33",
+  "gap": 5,
+  "answer": 7,
+  "explain": "Luka 5: po przygotowaniu pytań na drugą rozmowę „The atmosphere changed” opisuje reakcję rozmówczyni; „the manager” przygotowuje następny akapit („telephoned herself”).",
+  "req": [
+   "C5",
+   "C6",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-298",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (6)",
+  "group": "g-en-wczyt-33",
+  "gap": 6,
+  "answer": 0,
+  "explain": "Luka 6: „A week later” i „the manager herself telephoned” wyjaśniają „the offer did not come”; zaimek „she” w następnym zdaniu odnosi się do kierowniczki.",
+  "req": [
+   "C5",
+   "C6",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-299",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (7)",
+  "group": "g-en-wczyt-33",
+  "gap": 7,
+  "answer": 6,
+  "explain": "Luka 7: akapit o nowej pracy zaczyna się od pierwszego zadania; następne zdanie („I had been afraid…”) opisuje obawy autora na początku tej pracy.",
+  "req": [
+   "C5",
+   "C6",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-300",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (8)",
+  "group": "g-en-wczyt-33",
+  "gap": 8,
+  "answer": 3,
+  "explain": "Luka 8: odpowiedź na pytanie o radę dla absolwentów; kolejne zdanie rozwija myśl o odrzuceniach jako części drogi.",
+  "req": [
+   "C5",
+   "C6",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-301",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person is most pleased when a stranger uses something they have made every day?",
+  "group": "g-en-wczyt-34",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Hana: kobieta na targu powiedziała, że codziennie pije herbatę z jej kubka, i Hana się wzruszyła.",
+  "req": [
+   "C4",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-302",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person had to write a large part of a work again in a few days after somebody else changed the plans?",
+  "group": "g-en-wczyt-34",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Lukas: reżyser zmienił zakończenie, więc skomponował od nowa całą ostatnią trzecią część ścieżki dźwiękowej w sześć dni.",
+  "req": [
+   "C4",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-303",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person avoids reading the opinions of strangers about their work?",
+  "group": "g-en-wczyt-34",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 3,
+  "explain": "Marcus stara się nie czytać komentarzy obcych ludzi w internecie.",
+  "req": [
+   "C4",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-304",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person asks the people who live nearby for their views before starting work?",
+  "group": "g-en-wczyt-34",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Nia przez tydzień puka do drzwi mieszkańców i słucha ich opowieści, zanim zaprojektuje mural.",
+  "req": [
+   "C4",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-305",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person believes that the parts of a work that people do not notice can matter most?",
+  "group": "g-en-wczyt-34",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Lukas: to, czego widownia nie zauważa, bywa najważniejsze – scena bez muzyki może działać mocniej niż z orkiestrą.",
+  "req": [
+   "C2",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-306",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person says that the beginning of the finished work is written after everything else?",
+  "group": "g-en-wczyt-34",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 4,
+  "explain": "Rosa: pierwszy rozdział, który czytelnicy widzą najpierw, jest zawsze napisany jako ostatni.",
+  "req": [
+   "C4",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-307",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person regularly loses part of the work through an accident in the process?",
+  "group": "g-en-wczyt-34",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Hana: dwie lub trzy z dziesięciu prac pękają w piecu i trzeba je wyrzucić.",
+  "req": [
+   "C4",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-308",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person has accepted that the work may last only a short time?",
+  "group": "g-en-wczyt-34",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Nia: wiele obrazów nie przetrwa kilku lat, bo budynki zostaną sprzedane, wyremontowane lub zamalowane; kiedyś ją to martwiło, dziś już nie.",
+  "req": [
+   "C2",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-309",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person tests new material in front of small audiences before presenting the final version?",
+  "group": "g-en-wczyt-34",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 3,
+  "explain": "Marcus próbuje każdy nowy żart w małym klubie, a do głównego programu trafia on dopiero po trzydziestu lub czterdziestu wieczorach.",
+  "req": [
+   "C4",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-310",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person dislikes being asked to imitate the style of somebody famous?",
+  "group": "g-en-wczyt-34",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Lukas najmniej lubi zdanie „Can you make it sound like...?” i nigdy nie skopiowałby cudzej pracy.",
+  "req": [
+   "C2",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-311",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person was turned down many times before the first success?",
+  "group": "g-en-wczyt-34",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 4,
+  "explain": "Rosa: pierwszą powieść odrzuciło dwudziestu trzech wydawców, dopiero dwudziesty czwarty się zgodził.",
+  "req": [
+   "C4",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-312",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person never makes fun of somebody without first getting that person's agreement?",
+  "group": "g-en-wczyt-34",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 3,
+  "explain": "Marcus: materiał rodzinny, a jego zasada brzmi: najpierw pytam rodzinę (matka skreśliła dwa jego żarty).",
+  "req": [
+   "C4",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-313",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person has to work outdoors whatever the weather?",
+  "group": "g-en-wczyt-34",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Nia stoi na platformie po dziesięć godzin dziennie i malowała nawet w śniegu.",
+  "req": [
+   "C4",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-314",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person learnt the basics from a member of the family?",
+  "group": "g-en-wczyt-34",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Hana: pierwszą nauczycielką była ciocia, która prowadziła mały warsztat.",
+  "req": [
+   "C4",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-315",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person has to meet a date that other people have decided?",
+  "group": "g-en-wczyt-34",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Lukas: film montuje ktoś inny, a data premiery jest ustalona od miesięcy – termin nigdy nie jest jego.",
+  "req": [
+   "C4",
+   "L9"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-316",
+  "type": "choice",
+  "level": 2,
+  "q": "What is the main message of Dara's interview in Text 1?",
+  "group": "g-en-wczyt-35",
+  "options": [
+   "Young people with a disability should look for a coach who is patient.",
+   "A sport that seemed impossible after an accident gave Dara success and friends.",
+   "A university place is easier to win for those who play in a national junior team.",
+   "Success in sport depends more on talent than on regular practice."
+  ],
+  "answer": 1,
+  "explain": "Dara po wypadku zaczęła grać, odniosła sukces i zdobyła przyjaciół dzięki sportowi, którego sama by nie wybrała.",
+  "req": [
+   "C1",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-317",
+  "type": "choice",
+  "level": 3,
+  "q": "What does the coach mean by \"talent is only a head start\"?",
+  "group": "g-en-wczyt-35",
+  "options": [
+   "In the long run, regular effort matters more than natural ability.",
+   "Players with talent do not need to practise as much as other players.",
+   "Young players should start training as early as they possibly can.",
+   "The best players are usually those who win their first competition."
+  ],
+  "answer": 0,
+  "explain": "„Head start” to przewaga na starcie; trener mówi, że wyścig wygrywa ten, kto wytrwale wraca na treningi.",
+  "req": [
+   "C2",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-318",
+  "type": "choice",
+  "level": 3,
+  "q": "Which of these events happened last?",
+  "group": "g-en-wczyt-35",
+  "options": [
+   "Dara won a place at university thanks to a sports scholarship.",
+   "Dara watched a training session for the first time.",
+   "Dara was chosen for the national junior team at the age of nineteen.",
+   "Dara was invited to join a team by a physiotherapist from the hospital."
+  ],
+  "answer": 0,
+  "explain": "Reprezentacja juniorów – w wieku 19 lat, a stypendium sportowe i miejsce na uniwersytecie – rok później.",
+  "req": [
+   "C6",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-319",
+  "type": "choice",
+  "level": 3,
+  "q": "How does the reviewer feel about \"The Last Lap\" as a whole?",
+  "group": "g-en-wczyt-35",
+  "options": [
+   "It is too slow to hold the attention of most viewers.",
+   "It is a typical sports film with an unusual choice of title.",
+   "It is much less interesting than the documentary's title suggests.",
+   "It is thoughtful and often moving, in spite of some weaknesses."
+  ],
+  "answer": 3,
+  "explain": "Recenzent chwali refleksyjność filmu i ostatnie dwadzieścia minut, ale zauważa też, że momentami jest wolny, a muzyka zbyt głośna.",
+  "req": [
+   "C2",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-320",
+  "type": "choice",
+  "level": 3,
+  "q": "How does the reviewer's comment about the last twenty minutes relate to the earlier criticism?",
+  "group": "g-en-wczyt-35",
+  "options": [
+   "It explains why the director chose such loud music for the finale.",
+   "It shows that the writer changed his or her mind about the film's title.",
+   "It suggests that the weaker points do not spoil the film as a whole.",
+   "It proves that the film should have been shorter than it is."
+  ],
+  "answer": 2,
+  "explain": "Spójnik „But” wprowadza zdanie, które przeważa nad wcześniejszymi zarzutami (wolne tempo, głośna muzyka).",
+  "req": [
+   "C5",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-321",
+  "type": "choice",
+  "level": 1,
+  "q": "Who is the notice in Text 3 written for?",
+  "group": "g-en-wczyt-35",
+  "options": [
+   "The staff of a leisure centre in the city.",
+   "The members of a swimming club and their families.",
+   "Visitors who come to the leisure centre pool for the first time.",
+   "Teachers who take pupils swimming at school."
+  ],
+  "answer": 1,
+  "explain": "Ogłoszenie zaczyna się od „Dear members” i dotyczy zajęć klubowych oraz minibusa dla rodziców.",
+  "req": [
+   "C3",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-322",
+  "type": "choice",
+  "level": 2,
+  "q": "What will happen to the monthly fee?",
+  "group": "g-en-wczyt-35",
+  "options": [
+   "It will be reduced for a month.",
+   "It will be paid to the centre.",
+   "It will be halved.",
+   "It will stay exactly the same."
+  ],
+  "answer": 3,
+  "explain": "„The monthly fee will remain £25” – opłata się nie zmieni.",
+  "req": [
+   "C4",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-323",
+  "type": "choice",
+  "level": 2,
+  "q": "Which of these sentences sounds most like part of an official announcement?",
+  "group": "g-en-wczyt-35",
+  "options": [
+   "I honestly thought that the music was far too loud.",
+   "Try everything once, even if you are sure that you will be hopeless.",
+   "Anyone wishing to volunteer as a driver should contact Mrs Hall.",
+   "Expect to leave the cinema wanting to go for a walk."
+  ],
+  "answer": 2,
+  "explain": "Zwrot „Anyone wishing to … should contact” jest formalny i bezosobowy, typowy dla ogłoszeń; pozostałe zdania są potoczne lub bezpośrednie.",
+  "req": [
+   "C7",
+   "L10"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-324",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (1)",
+  "group": "g-en-wczyt-36",
+  "gap": 1,
+  "answer": 5,
+  "explain": "Luka 1: ostrzeżenie (zapach dymu, samochód z megafonem) otwiera opowieść; kolejny akapit zaczyna się od dzieci z klubu, które trzeba odebrać.",
+  "req": [
+   "C5",
+   "C6",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-325",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (2)",
+  "group": "g-en-wczyt-36",
+  "gap": 2,
+  "answer": 3,
+  "explain": "Luka 2: odbieranie jedenaściorga dzieci i obietnica opieki nad żółwiem Mateo; żółw pojawia się potem w samochodzie i w zakończeniu.",
+  "req": [
+   "C5",
+   "C6",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-326",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (3)",
+  "group": "g-en-wczyt-36",
+  "gap": 3,
+  "answer": 7,
+  "explain": "Luka 3: „The turtle, in a shoebox” nawiązuje do obietnicy z poprzedniego akapitu, a droga do wybrzeża poprzedza noc w hali.",
+  "req": [
+   "C5",
+   "C6",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-327",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (4)",
+  "group": "g-en-wczyt-36",
+  "gap": 4,
+  "answer": 0,
+  "explain": "Luka 4: po drodze następuje noc w hali sportowej („We spent the night”); następny akapit dotyczy powrotu po czterech dniach.",
+  "req": [
+   "C5",
+   "C6",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-328",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (5)",
+  "group": "g-en-wczyt-36",
+  "gap": 5,
+  "answer": 4,
+  "explain": "Luka 5: „four days later” zgadza się ze zdaniem we wstępie („not return … for four days”) i opisuje stan wsi po pożarze.",
+  "req": [
+   "C5",
+   "C6",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-329",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (6)",
+  "group": "g-en-wczyt-36",
+  "gap": 6,
+  "answer": 6,
+  "explain": "Luka 6: „Recovery” (odbudowa) następuje po opisie zniszczeń, a sadzenie drzew w październiku poprzedza opis dzisiejszej wsi.",
+  "req": [
+   "C5",
+   "C6",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-330",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (7)",
+  "group": "g-en-wczyt-36",
+  "gap": 7,
+  "answer": 2,
+  "explain": "Luka 7: „Today” podsumowuje zmiany po katastrofie; ostatni akapit wraca do żółwia Mateo.",
+  "req": [
+   "C5",
+   "C6",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-331",
+  "type": "choice",
+  "level": 2,
+  "q": "What is the writer's main purpose in the text?",
+  "group": "g-en-wczyt-37",
+  "options": [
+   "To argue that warning systems should replace flood defences altogether.",
+   "To describe a recent flood and the damage that it caused in one valley.",
+   "To explain how flood warnings work and why they are hard to get right.",
+   "To compare the flood policies of several countries and rank them."
+  ],
+  "answer": 2,
+  "explain": "Tekst wyjaśnia zasadę działania ostrzeżeń i trudności z ich wydawaniem; nie jest opisem konkretnej powodzi ani rankingiem krajów.",
+  "req": [
+   "C1",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-332",
+  "type": "choice",
+  "level": 3,
+  "q": "What does the writer mean by \"a margin of time\"?",
+  "group": "g-en-wczyt-37",
+  "options": [
+   "An extra period in which people can get ready before the water arrives.",
+   "A short delay between the rainfall and the forecaster's first report.",
+   "The difference between the predicted and the real height of the river at the flood peak.",
+   "The time that a river needs to return to its normal level."
+  ],
+  "answer": 0,
+  "explain": "Czujniki w górach dają miastom w dole rzeki dodatkowy czas na przygotowanie się, zanim woda dotrze.",
+  "req": [
+   "C2",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-333",
+  "type": "choice",
+  "level": 2,
+  "q": "According to the second paragraph, a warning is issued when",
+  "group": "g-en-wczyt-37",
+  "options": [
+   "the model produces a number higher than the one in the last forecast.",
+   "the gauges in the hills show that the rain has stopped falling there.",
+   "the radar shows that a violent storm is moving towards the town.",
+   "the predicted water level comes dangerously close to the defences."
+  ],
+  "answer": 3,
+  "explain": "Prognostycy porównują przewidywany poziom wody z wysokością zabezpieczeń; ostrzeżenie pada, gdy te wartości są niebezpiecznie bliskie.",
+  "req": [
+   "C4",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-334",
+  "type": "choice",
+  "level": 3,
+  "q": "Why does the writer quote the researcher in the third paragraph?",
+  "group": "g-en-wczyt-37",
+  "options": [
+   "To suggest that sirens ought to be replaced by some other signal.",
+   "To show that unnecessary warnings may cause later ones to be ignored.",
+   "To explain that many residents do not understand what the different warnings mean.",
+   "To prove that forecasters rarely admit to making any mistakes."
+  ],
+  "answer": 1,
+  "explain": "Cytat o ostrzeżeniu, któremu nikt nie ufa, ilustruje skutek fałszywych alarmów: mieszkańcy przestają reagować.",
+  "req": [
+   "C2",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-335",
+  "type": "choice",
+  "level": 3,
+  "q": "Why do some countries use colour-coded levels of warning?",
+  "group": "g-en-wczyt-37",
+  "options": [
+   "They make it unnecessary for forecasters to estimate the height of the water.",
+   "They help forecasters to avoid issuing alerts that later prove to be false.",
+   "They are easier for tourists to understand than text messages are.",
+   "They allow residents to decide for themselves how seriously to take a danger."
+  ],
+  "answer": 3,
+  "explain": "Zdanie „so that people can judge for themselves” mówi, że poziomy kolorów zostawiają ocenę zagrożenia mieszkańcom.",
+  "req": [
+   "C5",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-336",
+  "type": "choice",
+  "level": 2,
+  "q": "Why are flood wardens described as useful?",
+  "group": "g-en-wczyt-37",
+  "options": [
+   "They have local knowledge that no computer model can supply.",
+   "They are able to read the measurements sent by the sensors.",
+   "They can predict floods more accurately than the experts.",
+   "They provide the equipment that people need to leave their homes in time."
+  ],
+  "answer": 0,
+  "explain": "Wolontariusze nie są ekspertami, ale wiedzą, którzy sąsiedzi potrzebują pomocy, czego model komputerowy nie wie.",
+  "req": [
+   "C4",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-337",
+  "type": "choice",
+  "level": 3,
+  "q": "What problem do flash floods present?",
+  "group": "g-en-wczyt-37",
+  "options": [
+   "They happen mostly in valleys that have no gauges or sensors at all.",
+   "They damage bridges, so sensors cannot be fixed to them any more.",
+   "The water rises so fast that forecasting is of little practical use.",
+   "They are caused by rain that falls far away from the threatened town."
+  ],
+  "answer": 2,
+  "explain": "Gwałtowne powodzie podnoszą poziom wody o dwa metry w ciągu godziny, więc prognoza nie ma czasu zadziałać.",
+  "req": [
+   "C4",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-338",
+  "type": "choice",
+  "level": 3,
+  "q": "What is the writer's attitude in the last paragraph?",
+  "group": "g-en-wczyt-37",
+  "options": [
+   "Optimistic: new sensors will soon make evacuation plans unnecessary.",
+   "Realistic: technology will improve, but preparation still matters.",
+   "Critical: engineers are too slow in producing cheaper sensors.",
+   "Doubtful: forecasts will never be of any use for small streams."
+  ],
+  "answer": 1,
+  "explain": "Autor zapowiada tańsze czujniki, ale kończy radą, by znać drogę ewakuacji; łączy więc realizm z nadzieją na rozwój techniki.",
+  "req": [
+   "C2",
+   "L13"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-339",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph says that the price of protection is calculated with the help of numbers about earlier accidents?",
+  "group": "g-en-wczyt-38",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "explain": "Akapit 4: statystycy obliczają prawdopodobieństwo wypadków, a cena polisy zależy od ich danych.",
+  "req": [
+   "C4",
+   "L7"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-340",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph says that a customer's own carelessness may mean that no money is returned?",
+  "group": "g-en-wczyt-38",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 5,
+  "explain": "Akapit 6: banki zwracają pieniądze ofiarom oszustw, ale nie wtedy, gdy klient był nieostrożny (np. zdradził PIN).",
+  "req": [
+   "C4",
+   "L7"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-341",
+  "type": "choice",
+  "level": 1,
+  "q": "Which paragraph mentions places in the home where people used to hide their money?",
+  "group": "g-en-wczyt-38",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 0,
+  "explain": "Akapit 1: podłoga, słoiki na mąkę i stare skarpetki.",
+  "req": [
+   "C4",
+   "L7"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-342",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph describes a measure by which a state tries to calm worried customers?",
+  "group": "g-en-wczyt-38",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explain": "Akapit 3: rządy gwarantują oszczędności do określonej kwoty, więc nie ma powodu do kolejek przed bankiem.",
+  "req": [
+   "C4",
+   "L7"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-343",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph describes software that looks for unusual activity on an account?",
+  "group": "g-en-wczyt-38",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 5,
+  "explain": "Akapit 6: oprogramowanie porównuje każdą płatność z nawykami właściciela i może zablokować kartę.",
+  "req": [
+   "C4",
+   "L7"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-344",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph explains why a bank cannot give back all deposits on the same day?",
+  "group": "g-en-wczyt-38",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "explain": "Akapit 2: bank pożycza większość pieniędzy innym klientom i trzyma w gotówce tylko niewielką część.",
+  "req": [
+   "C4",
+   "L7"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-345",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph points out that most of those who pay for protection never receive a payment?",
+  "group": "g-en-wczyt-38",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "explain": "Akapit 4: większość klientów nigdy nie składa roszczenia, więc „nic nie dostaje z powrotem”.",
+  "req": [
+   "C4",
+   "L7"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-346",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph explains why a small loss may bring no payment at all?",
+  "group": "g-en-wczyt-38",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 4,
+  "explain": "Akapit 5: franszyza („excess”) sprawia, że drobna szkoda może nie dać żadnej wypłaty; akapit 6 mówi o oszustwach, nie o małych stratach.",
+  "req": [
+   "C4",
+   "L7"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-347",
+  "type": "choice",
+  "level": 1,
+  "q": "Which paragraph explains how a piece of paper began to be used instead of gold?",
+  "group": "g-en-wczyt-38",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 0,
+  "explain": "Akapit 1: pokwitowanie od złotnika zaczęło funkcjonować jako pieniądz.",
+  "req": [
+   "C4",
+   "L7"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-348",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (1)",
+  "group": "g-en-wczyt-39",
+  "gap": 1,
+  "answer": 6,
+  "explain": "Luka 1: pierwsze zdanie opisuje pierwszy sygnał; następne („On Wednesday it came again”) zaczyna się od jego powtórzenia.",
+  "req": [
+   "C5",
+   "C6",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-349",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (2)",
+  "group": "g-en-wczyt-39",
+  "gap": 2,
+  "answer": 3,
+  "explain": "Luka 2: „Now, suddenly” przeciwstawia się „long silences”; kolejne zdanie pokazuje reakcję dyrektorki.",
+  "req": [
+   "C5",
+   "C6",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-350",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (3)",
+  "group": "g-en-wczyt-39",
+  "gap": 3,
+  "answer": 8,
+  "explain": "Luka 3: po teoriach kucharza następuje teoria geologa; „all this” w następnym zdaniu obejmuje obie.",
+  "req": [
+   "C5",
+   "C6",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-351",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (4)",
+  "group": "g-en-wczyt-39",
+  "gap": 4,
+  "answer": 0,
+  "explain": "Luka 4: Selma traktuje sprawę poważnie – zbiera listy i obraca antenę; następne zdanie opisuje wynik tych działań.",
+  "req": [
+   "C5",
+   "C6",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-352",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (5)",
+  "group": "g-en-wczyt-39",
+  "gap": 5,
+  "answer": 5,
+  "explain": "Luka 5: Tobias przedstawia pomysł na zebraniu; „Several people smiled politely” to reakcja na jego słowa.",
+  "req": [
+   "C5",
+   "C6",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-353",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (6)",
+  "group": "g-en-wczyt-39",
+  "gap": 6,
+  "answer": 7,
+  "explain": "Luka 6: o dwunastej igła skacze w chwili włączenia kuchenki; następne zdanie pokazuje zaskoczenie wszystkich.",
+  "req": [
+   "C5",
+   "C6",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-354",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (7)",
+  "group": "g-en-wczyt-39",
+  "gap": 7,
+  "answer": 1,
+  "explain": "Luka 7: „it” oznacza kuchenkę mikrofalową; informacja o niedawnym zakupie wyjaśnia, dlaczego sygnał pojawił się dopiero teraz.",
+  "req": [
+   "C5",
+   "C6",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-355",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (8)",
+  "group": "g-en-wczyt-39",
+  "gap": 8,
+  "answer": 4,
+  "explain": "Luka 8: akapit końcowy zaczyna się od wniosku Selmy, do którego odnosi się jej cytat („she says”).",
+  "req": [
+   "C5",
+   "C6",
+   "L12"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-356",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person never buys food that has been prepared in a factory?",
+  "group": "g-en-wczyt-40",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Dilys: nigdy nie kupiła gotowego dania i nie czyta etykiet, bo nie ma opakowań.",
+  "req": [
+   "C4",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-357",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person eats regularly even without feeling hungry?",
+  "group": "g-en-wczyt-40",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Cormac: po pięciu godzinach na rowerze nie jest głodny, ale zmusza się do jedzenia co czterdzieści minut.",
+  "req": [
+   "C4",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-358",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person hides one kind of food from the people who eat it?",
+  "group": "g-en-wczyt-40",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 3,
+  "explain": "Beatriz chowa zieleninę w sosie, naleśnikach i cieście czekoladowym.",
+  "req": [
+   "C4",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-359",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person prepares a whole week's dinners in one afternoon?",
+  "group": "g-en-wczyt-40",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Farid gotuje raz w tygodniu, w niedzielę, trzy duże garnki i zamraża porcje.",
+  "req": [
+   "C4",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-360",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person has changed a diet because of medical advice?",
+  "group": "g-en-wczyt-40",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 4,
+  "explain": "Hugo: lekarz kazał mu zrezygnować z soli z powodu wysokiego ciśnienia.",
+  "req": [
+   "C4",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-361",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person takes food along while exercising?",
+  "group": "g-en-wczyt-40",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Cormac nosi w kieszeniach banany i wafle ryżowe.",
+  "req": [
+   "C4",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-362",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person feeds peelings to animals that produce food?",
+  "group": "g-en-wczyt-40",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Dilys: obierki trafiają do kur, a kury dają jajka.",
+  "req": [
+   "C5",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-363",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person is regularly telephoned by a parent about the way he or she lives?",
+  "group": "g-en-wczyt-40",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Farid: matka dzwoni co niedzielę, żeby sprawdzić, jak mu idzie.",
+  "req": [
+   "C4",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-364",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person has a partner who does not approve of the way the family is fed?",
+  "group": "g-en-wczyt-40",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 3,
+  "explain": "Beatriz: jej mąż uważa, że chowanie warzyw w jedzeniu jest nieuczciwe.",
+  "req": [
+   "C4",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-365",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person eats exactly the same meal before an important event?",
+  "group": "g-en-wczyt-40",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Cormac: wieczorem przed wyścigiem zawsze gotuje makaron z oliwą.",
+  "req": [
+   "C4",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-366",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person says that it is not an ingredient that he or she misses, but a product that contained a lot of it?",
+  "group": "g-en-wczyt-40",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 4,
+  "explain": "Hugo: tęskni nie za solą, ale za chlebem z piekarni, który był bardzo słony.",
+  "req": [
+   "C4",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-367",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person says that a way of preparing meals helps to save money?",
+  "group": "g-en-wczyt-40",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Farid: gotowanie raz w tygodniu oszczędza pieniądze i zapobiega zamawianiu pizzy.",
+  "req": [
+   "C4",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-368",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person preserves food for the cold months?",
+  "group": "g-en-wczyt-40",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Dilys: latem robi przetwory w słoikach, a zimą jedzą to, co jest w spiżarni.",
+  "req": [
+   "C4",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-369",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person expects to feel faint on the day a child finally asks for a particular food?",
+  "group": "g-en-wczyt-40",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 3,
+  "explain": "Beatriz: „…and then I shall probably faint” – kiedy córka poprosi o brokuły.",
+  "req": [
+   "C4",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-370",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person has had poor results after eating the wrong dinner?",
+  "group": "g-en-wczyt-40",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Cormac: zły posiłek przed wyścigiem dwa razy zniszczył jego wyniki.",
+  "req": [
+   "C4",
+   "L6"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-371",
+  "type": "choice",
+  "level": 1,
+  "q": "Why has flight BX 412 been delayed?",
+  "group": "g-en-wczyt-41",
+  "options": [
+   "Several passengers with connecting flights had not yet arrived.",
+   "The crew from Madrid had not yet reported for duty.",
+   "The plane from Madrid reached the airport late because of fog.",
+   "Gate 14 had to be closed for urgent repairs this afternoon."
+  ],
+  "answer": 2,
+  "explain": "„Because of thick fog … the aircraft arrived … three hours late” – opóźnienie wynika z pogody.",
+  "req": [
+   "C4",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-372",
+  "type": "choice",
+  "level": 3,
+  "q": "What should a passenger who wants a meal voucher do?",
+  "group": "g-en-wczyt-41",
+  "options": [
+   "Collect it at Desk 3 before half past five this afternoon.",
+   "Ask at the transfer desk on Level 2 before boarding starts.",
+   "Show the boarding card at any restaurant in the departure hall.",
+   "Wait at Gate 14 until the staff bring the vouchers round."
+  ],
+  "answer": 0,
+  "explain": "Vouchery wydaje Desk 3 i tylko do wpół do szóstej; transfer desk dotyczy przesiadek.",
+  "req": [
+   "C4",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-373",
+  "type": "choice",
+  "level": 3,
+  "q": "Which statement about boarding is true?",
+  "group": "g-en-wczyt-41",
+  "options": [
+   "It begins at 16.55, at Gate 14, as shown on the cards.",
+   "It begins at 18.40, at Gate 22, at the same time as departure.",
+   "It begins at 18.10, at the transfer desk on Level 2.",
+   "It begins at 18.10, at a gate other than the one on the cards."
+  ],
+  "answer": 3,
+  "explain": "Boarding o 18.10 przy Gate 22 (a nie 14); 18.40 to godzina odlotu.",
+  "req": [
+   "C4",
+   "C3",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-374",
+  "type": "choice",
+  "level": 3,
+  "q": "How much would two adults and a ten-year-old girl pay for the tour if the girl shares her parents' room?",
+  "group": "g-en-wczyt-41",
+  "options": [
+   "£480",
+   "£600",
+   "£720",
+   "£540"
+  ],
+  "answer": 1,
+  "explain": "2 × £240 + połowa ceny (£120) za dziesięciolatkę = £600.",
+  "req": [
+   "C4",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-375",
+  "type": "choice",
+  "level": 2,
+  "q": "What is included in the price of the tour?",
+  "group": "g-en-wczyt-41",
+  "options": [
+   "Lunch on the farm on Day 3.",
+   "Entrance fees to the farm museum.",
+   "The boat trip to the glacier.",
+   "Breakfast at the hotels each morning."
+  ],
+  "answer": 3,
+  "explain": "W cenie są śniadania w hotelach każdego ranka; obiady, kolacje i opłaty za wstęp są dodatkowe, rejs kosztuje £35.",
+  "req": [
+   "C4",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-376",
+  "type": "choice",
+  "level": 3,
+  "q": "What must a passenger do to join the optional boat trip?",
+  "group": "g-en-wczyt-41",
+  "options": [
+   "Book it at the hotel by the evening of the first day.",
+   "Ask the guide about it early on the morning of Day 2.",
+   "Buy a ticket at the glacier when the coach arrives there.",
+   "Pay £35 when booking the coach tour in Bergen itself."
+  ],
+  "answer": 0,
+  "explain": "Rejs trzeba zarezerwować w hotelu do wieczoru Dnia 1; kosztuje £35 extra.",
+  "req": [
+   "C4",
+   "C5",
+   "L8"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-377",
+  "type": "choice",
+  "level": 2,
+  "q": "What is Bronwen's main purpose in writing to Joaquin?",
+  "group": "g-en-wczyt-41",
+  "options": [
+   "To thank him for an invitation to a party.",
+   "To ask him to contribute to a family event.",
+   "To tell him that the reunion has been cancelled.",
+   "To complain about his father's old accordion."
+  ],
+  "answer": 1,
+  "explain": "Bronwen prosi o napoje i o zagranie na akordeonie na zjeździe rodzinnym.",
+  "req": [
+   "C1",
+   "C2",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-378",
+  "type": "choice",
+  "level": 3,
+  "q": "What does Bronwen mean by \"No pressure at all\"?",
+  "group": "g-en-wczyt-41",
+  "options": [
+   "The music is not important for the event.",
+   "She has already found somebody else to do it.",
+   "He should not feel obliged to play.",
+   "He should hurry up and start practising."
+  ],
+  "answer": 2,
+  "explain": "„No pressure” w nieformalnej wiadomości = nie czuj się zobowiązany; autorka tylko prosi.",
+  "req": [
+   "C2",
+   "C7",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-379",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (1)",
+  "group": "g-en-wczyt-42",
+  "gap": 1,
+  "answer": 5,
+  "explain": "Luka 1: po opisie pudełka z listami potrzebny jest akapit o tłumaczeniu listów po norwesku; „What she read out” z następnego akapitu odnosi się do pani Eklund.",
+  "req": [
+   "C5",
+   "C6",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-380",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (2)",
+  "group": "g-en-wczyt-42",
+  "gap": 2,
+  "answer": 2,
+  "explain": "Luka 2: „What she read out” wiąże się z tłumaczeniem; akapit wyjaśnia, dlaczego Anselm wyjechał – a po nim następuje opis wypłynięcia w 1923 roku.",
+  "req": [
+   "C5",
+   "C6",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-381",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (3)",
+  "group": "g-en-wczyt-42",
+  "gap": 3,
+  "answer": 4,
+  "explain": "Luka 3: po wypłynięciu w marcu 1923 roku następuje opis rejsu („The crossing”); „the girl he had left behind” przygotowuje Wandę z luki 5.",
+  "req": [
+   "C5",
+   "C6",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-382",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (4)",
+  "group": "g-en-wczyt-42",
+  "gap": 4,
+  "answer": 7,
+  "explain": "Luka 4: „Things went no better on land” nawiązuje do choroby morskiej z poprzedniego akapitu; wspomniany kuzyn z adresem to ten, który się wyprowadził.",
+  "req": [
+   "C5",
+   "C6",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-383",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (5)",
+  "group": "g-en-wczyt-42",
+  "gap": 5,
+  "answer": 0,
+  "explain": "Luka 5: „the girl from the voyage letters” i „the same church hall” łączą ten akapit z lukami 3 i 4; piekarz z poprzedniego akapitu dał Anselmowi pracę.",
+  "req": [
+   "C5",
+   "C6",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-384",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (6)",
+  "group": "g-en-wczyt-42",
+  "gap": 6,
+  "answer": 6,
+  "explain": "Luka 6: „the photograph” wraca do pierwszego akapitu; opis domu i ostatniego listu następuje po małżeństwie.",
+  "req": [
+   "C5",
+   "C6",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-385",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (7)",
+  "group": "g-en-wczyt-42",
+  "gap": 7,
+  "answer": 3,
+  "explain": "Luka 7: obecny los domu („Today”) zamyka historię; następny akapit mówi o obietnicy rodziny, która odpisała.",
+  "req": [
+   "C5",
+   "C6",
+   "L5"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-386",
+  "type": "choice",
+  "level": 2,
+  "q": "What is the writer's main point in the first paragraph?",
+  "group": "g-en-wczyt-43",
+  "options": [
+   "Older workers are retiring much earlier because so many jobs are disappearing.",
+   "Fewer young people expect to follow one career path throughout their working lives.",
+   "Economists have replaced the old career staircase with a new system of payment.",
+   "Most young people nowadays prefer jobs that are paid by the hour or the project."
+  ],
+  "answer": 1,
+  "explain": "Pierwszy akapit zestawia dawną „drabinę kariery” z coraz częstszą „patchworkową” karierą.",
+  "req": [
+   "C1",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-387",
+  "type": "choice",
+  "level": 2,
+  "q": "Why does Noor say that she has \"two proper jobs\"?",
+  "group": "g-en-wczyt-43",
+  "options": [
+   "Both jobs pay far more than the office work of her friends.",
+   "She wants her friends in offices to be proud of her.",
+   "She is planning to give up the café job soon.",
+   "Each of them is important to her for a different reason."
+  ],
+  "answer": 3,
+  "explain": "Jedna praca płaci czynsz, druga daje szczęście – obie są dla niej ważne.",
+  "req": [
+   "C2",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-388",
+  "type": "choice",
+  "level": 3,
+  "q": "What is Noor's attitude to the way she works?",
+  "group": "g-en-wczyt-43",
+  "options": [
+   "She is content, although she accepts that it has drawbacks.",
+   "She is anxious because she cannot pay the rent every month.",
+   "She is doubtful and thinks of giving up her drawing.",
+   "She is proud that she earns more than people in offices."
+  ],
+  "answer": 0,
+  "explain": "Noor jest zadowolona, ale przyznaje, że dochód jest nieregularny i trudniej o kredyt.",
+  "req": [
+   "C2",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-389",
+  "type": "choice",
+  "level": 1,
+  "q": "Which of these events in Yusuf's career came first?",
+  "group": "g-en-wczyt-43",
+  "options": [
+   "He lost his job when the company cut its staff.",
+   "He trained as an electrician.",
+   "He set up his own small business.",
+   "He began to teach guitar to children."
+  ],
+  "answer": 1,
+  "explain": "Yusuf najpierw wyuczył się zawodu elektryka; potem pracował dziesięć lat w firmie, stracił pracę i założył własną działalność.",
+  "req": [
+   "C6",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-390",
+  "type": "choice",
+  "level": 3,
+  "q": "What does Yusuf say about his present way of working?",
+  "group": "g-en-wczyt-43",
+  "options": [
+   "It is much easier than his former job in a large firm was.",
+   "It is regular enough for him to plan his holidays well ahead.",
+   "It has been better paid ever since the first frightening year.",
+   "The freedom it gives him is worth more than its uncertainty."
+  ],
+  "answer": 3,
+  "explain": "Pierwszy rok był przerażający, ale teraz sam wybiera godziny i się nie nudzi.",
+  "req": [
+   "C2",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-391",
+  "type": "choice",
+  "level": 3,
+  "q": "According to Ms Karlsen, what is the main risk of a patchwork career?",
+  "group": "g-en-wczyt-43",
+  "options": [
+   "People without savings may suffer when work becomes scarce.",
+   "Freelancers earn so much that they stop saving money.",
+   "Employers refuse to hire anybody who has had several jobs.",
+   "Customers prefer to deal with large companies only."
+  ],
+  "answer": 0,
+  "explain": "Brak płatnego urlopu i zasiłku chorobowego oraz cięcia kosztów uderzają w osoby bez oszczędności.",
+  "req": [
+   "C4",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-392",
+  "type": "choice",
+  "level": 3,
+  "q": "Why does Ms Karlsen mention that big companies \"cannot find\" certain skills?",
+  "group": "g-en-wczyt-43",
+  "options": [
+   "To explain why many large companies are closing down.",
+   "To suggest that most employers dislike freelance workers.",
+   "To show that such workers may develop valuable abilities.",
+   "To warn young people against negotiating prices with firms."
+  ],
+  "answer": 2,
+  "explain": "Cytat wskazuje, że umiejętności z wielu małych zleceń są pożądane przez duże firmy.",
+  "req": [
+   "C5",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-393",
+  "type": "choice",
+  "level": 3,
+  "q": "Which word best describes the writer's attitude towards the patchwork career in the final paragraph?",
+  "group": "g-en-wczyt-43",
+  "options": [
+   "Hopeful: the traditional career staircase will soon be back again.",
+   "Neutral: the trend is a real option, but its future is uncertain.",
+   "Critical: young people ought to choose safer kinds of job than these.",
+   "Alarmed: most people will be unable to build any kind of career."
+  ],
+  "answer": 1,
+  "explain": "Autor nie przesądza przyszłości trendu, ale uznaje go za realną alternatywę.",
+  "req": [
+   "C2",
+   "L4"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-394",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph mentions a criticism of the organisation?",
+  "group": "g-en-wczyt-44",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "explain": "Akapit 4: krytycy twierdzą, że takie programy czynią ludzi podejrzliwymi wobec obcych.",
+  "req": [
+   "C4",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-395",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph says that the members can take home a part of the produce?",
+  "group": "g-en-wczyt-44",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "explain": "Akapit 2: członkowie zabierają do domu część warzyw, dzielonych na wagę w soboty.",
+  "req": [
+   "C4",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-396",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph says that the group started because of the loneliness of one man?",
+  "group": "g-en-wczyt-44",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 4,
+  "explain": "Akapit 5: klub założył wdowiec, któremu dom wydawał się zbyt cichy.",
+  "req": [
+   "C4",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-397",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph says that new members must prove that they are fit?",
+  "group": "g-en-wczyt-44",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explain": "Akapit 3: kandydat musi zdać test sprawności i spędzić noc w górach.",
+  "req": [
+   "C4",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-398",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph says that many members never appear in front of an audience?",
+  "group": "g-en-wczyt-44",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 5,
+  "explain": "Akapit 6: tylko jedna trzecia członków występuje na scenie, reszta pracuje za kulisami.",
+  "req": [
+   "C4",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-399",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph says that the group's membership costs very little?",
+  "group": "g-en-wczyt-44",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "explain": "Akapit 2: składka to pięć funtów, a dzierżawa działki funt rocznie.",
+  "req": [
+   "C4",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-400",
+  "type": "choice",
+  "level": 3,
+  "q": "Which paragraph suggests that the people who need help are often partly to blame for their trouble?",
+  "group": "g-en-wczyt-44",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 2,
+  "explain": "Akapit 3: wezwania pochodzą głównie od turystów w złych butach, którzy zignorowali prognozę.",
+  "req": [
+   "C4",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-401",
+  "type": "choice",
+  "level": 1,
+  "q": "Which paragraph says that some of the present adult helpers were once members themselves?",
+  "group": "g-en-wczyt-44",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 0,
+  "explain": "Akapit 1: kilku obecnych liderów wstąpiło do grupy jako ośmiolatkowie.",
+  "req": [
+   "C4",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-402",
+  "type": "choice",
+  "level": 2,
+  "q": "Which paragraph describes a group in which the participants are of very different ages?",
+  "group": "g-en-wczyt-44",
+  "fixed": true,
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 4,
+  "explain": "Akapit 5: najmłodszy członek ma dwanaście lat, najstarszy dziewięćdziesiąt jeden.",
+  "req": [
+   "C4",
+   "L14"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-403",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (1)",
+  "group": "g-en-wczyt-45",
+  "gap": 1,
+  "answer": 3,
+  "explain": "Luka 1: „The teacher … had read out the register” wyjaśnia, że to się zaczęło w pierwszy dzień – zdanie wprowadza opis tego zdarzenia.",
+  "req": [
+   "C5",
+   "C6",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-404",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (2)",
+  "group": "g-en-wczyt-45",
+  "gap": 2,
+  "answer": 7,
+  "explain": "Luka 2: „At first she did not mind” – powód: krótkie nazwisko było wygodne; „it” w następnym zdaniu odnosi się do nazwiska.",
+  "req": [
+   "C5",
+   "C6",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-405",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (3)",
+  "group": "g-en-wczyt-45",
+  "gap": 3,
+  "answer": 5,
+  "explain": "Luka 3: „Her grandfather, however, was not amused” – dziadek usłyszał, jak Elsie podała listonoszowi skrócone nazwisko; „One evening” rozwija ten wątek.",
+  "req": [
+   "C5",
+   "C6",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-406",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (4)",
+  "group": "g-en-wczyt-45",
+  "gap": 4,
+  "answer": 0,
+  "explain": "Luka 4: opis wózka z lodami z 1962 roku to „the story”, którą Elsie słyszała wiele razy.",
+  "req": [
+   "C5",
+   "C6",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-407",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (5)",
+  "group": "g-en-wczyt-45",
+  "gap": 5,
+  "answer": 6,
+  "explain": "Luka 5: „she saw the cart differently” – zdanie o rozmiarze i urodzie wózka poprzedza opis wyblakłej farby.",
+  "req": [
+   "C5",
+   "C6",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-408",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (6)",
+  "group": "g-en-wczyt-45",
+  "gap": 6,
+  "answer": 1,
+  "explain": "Luka 6: Elsie podnosi rękę przed nazwiskiem i je poprawia; „she repeated slowly” nawiązuje do wcześniejszego zdania w cudzysłowie.",
+  "req": [
+   "C5",
+   "C6",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-409",
+  "type": "bank",
+  "level": 3,
+  "q": "Luka (7)",
+  "group": "g-en-wczyt-45",
+  "gap": 7,
+  "answer": 8,
+  "explain": "Luka 7: „He had been called Tony …” tłumaczy, dlaczego Tarik wiedział, ile kosztuje takie wyznanie.",
+  "req": [
+   "C5",
+   "C6",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-410",
+  "type": "bank",
+  "level": 2,
+  "q": "Luka (8)",
+  "group": "g-en-wczyt-45",
+  "gap": 8,
+  "answer": 4,
+  "explain": "Luka 8: „the whole class could pronounce her name” – kolejne zdanie pokazuje reakcję nauczyciela, Mr Pryce.",
+  "req": [
+   "C5",
+   "C6",
+   "L1"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-411",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person was afraid of being thought less capable at work?",
+  "group": "g-en-wczyt-46",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Marisol: ukrywała aparaty słuchowe, bo bała się, że uznają ją za niekompetentną.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-412",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person says that medical advice has led to a completely new lifestyle?",
+  "group": "g-en-wczyt-46",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Basil: po diagnozie cukrzycy schudł, chodzi na spacery i nauczył się gotować.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-413",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person now uses personal experience to help improve public places?",
+  "group": "g-en-wczyt-46",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Ruairi doradza radom miejskim w sprawie projektowania budynków.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-414",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person has found a form of exercise that eases the symptoms of a long-term condition?",
+  "group": "g-en-wczyt-46",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 3,
+  "explain": "Philippa: joga codziennie rano znacznie zmniejszyła ból.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-415",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person dislikes it when people describe him or her as courageous?",
+  "group": "g-en-wczyt-46",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Ruairi: nie lubi, gdy ktoś nazywa go odważnym – po prostu żyje dalej.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-416",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person was blamed for something for years before the real reason was found?",
+  "group": "g-en-wczyt-46",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 4,
+  "explain": "Emeka: nauczyciele uważali go za leniwego, zanim wykryto dysleksję.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-417",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person chooses equipment in lively colours instead of hiding it?",
+  "group": "g-en-wczyt-46",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Marisol kupuje jasne aparaty słuchowe, a uczniowie zgadują kolor.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-418",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person admits to sometimes breaking the rules of a diet?",
+  "group": "g-en-wczyt-46",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Basil przyznaje, że czasem w ogrodowej szopie zjada ciastka.",
+  "req": [
+   "C2",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-419",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person has had to change jobs but still keeps in touch with the old workplace?",
+  "group": "g-en-wczyt-46",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 3,
+  "explain": "Philippa: z powodu bólu pleców zmieniła pracę, ale co piątek odwiedza dawnych kolegów na oddziale.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-420",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person is often addressed through a companion instead of directly?",
+  "group": "g-en-wczyt-46",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Ruairi: ludzie pytają jego przyjaciół, co chciałby wypić.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-421",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person has a relative who helps to control the diet?",
+  "group": "g-en-wczyt-46",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 2,
+  "explain": "Basil: żona odmierza cukier we wszystkim, co je.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-422",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person has noticed that a difficulty brought a group of people closer?",
+  "group": "g-en-wczyt-46",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 1,
+  "explain": "Marisol: nauka języka migowego zbliżyła całą klasę.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-423",
+  "type": "choice",
+  "level": 2,
+  "q": "Which person encourages younger people who face the same problem?",
+  "group": "g-en-wczyt-46",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 4,
+  "explain": "Emeka mówi młodszym uczniom, że trudności z czytaniem nie wiążą się z inteligencją.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-424",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person was sure at first that a form of exercise would not help?",
+  "group": "g-en-wczyt-46",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 3,
+  "explain": "Philippa początkowo nie wierzyła, że basen może pomóc.",
+  "req": [
+   "C4",
+   "L11"
+  ]
+ },
+ {
+  "id": "q-en-wczyt-425",
+  "type": "choice",
+  "level": 3,
+  "q": "Which person says that physical obstacles in buildings are worse than the attitude of people?",
+  "group": "g-en-wczyt-46",
+  "fixed": true,
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "answer": 0,
+  "explain": "Ruairi: największym wrogiem nie są ludzie, lecz schody.",
+  "req": [
+   "C2",
+   "L11"
+  ]
  }
 ]

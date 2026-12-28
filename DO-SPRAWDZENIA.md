@@ -118,3 +118,6 @@ Trzy arkusze (szkolny, rejonowy, wojewódzki – po 100 zadań) rozwiązało nie
 ### Ślepy przegląd pytań ćwiczeniowych (angielski)
 312 pytań ćwiczeniowych (szkolny 119, rejonowy 92, wojewódzki 101) rozwiązali niezależnie trzej agenci bez wglądu w klucz. Zgodność: 307 z 312. Dwa pytania były dwuznaczne i zostały przeredagowane (q-en-gram-060: „far/fast” dawało też „farther”; q-en-gram-075: „more/less interesting”), do kluczy dopisano 43 sensowne warianty. Ograniczenie jak wyżej: to ten sam model co autor.
 **Rozstrzygnięte (decyzja użytkownika):** skrócona forma przeczna słowa kluczowego (`shouldn't` przy SHOULD, `hadn't` przy HAD, `needn't` przy NEED) jest dozwolona – silnik i klucze ją uznają, a `lint:content` pilnuje obu wariantów. Nie potwierdzono tego w oficjalnych kluczach.
+
+### Denali / McKinley (`woj-kultura`)
+Pytanie o położenie szczytu Denali (q-en-wkult-066) zastąpiono pytaniem o Dolinę Śmierci, bo nazwa góry bywa w USA zmieniana urzędowo (Denali / Mount McKinley) i pytanie zależało od aktualnej nazwy. **Decyzja użytkownika:** gdy w treści pojawia się ten szczyt, podajemy obie nazwy jednocześnie: „Denali (Mount McKinley)”. Pytania o to miejsce nie są wymagane, więc pytanie zastąpione Doliną Śmierci zostaje.

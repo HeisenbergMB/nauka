@@ -45,7 +45,7 @@ for (const sheet of sheets.sheets) {
 
   test(`arkusz ${sheet.id}: pytania wyboru mają rozłożoną pozycję poprawnej odpowiedzi`, () => {
     const mc = sheet.tasks.flatMap((t) => t.items).map((id) => byId.get(id)).filter((q) => q.type === 'choice' && !q.fixed);
-    const counts = [0, 0, 0, 0];
+    const counts = new Array(Math.max(4, ...mc.map((q) => q.options.length))).fill(0);
     for (const q of mc) counts[q.answer]++;
     assert.ok(Math.max(...counts) <= Math.ceil(mc.length * 0.4), `za dużo odpowiedzi na jednej pozycji: ${counts}`);
   });
@@ -123,7 +123,7 @@ test('wszystkie pytania angielskiego dają się wyrenderować w quizie i na spra
 test('arkusz wojewódzki: „który akapit” i tak/nie mają kompaktowe przyciski, a wybór zapisuje się w szkicu', async () => {
   const store = await import('../js/store.js');
   store.update((st) => (st.draft = null));
-  await app.goto('#/sheet/s-en-woj-01/run');
+  await app.goto('#/sheet/s-en-woj-03/run');
   const next = () => [...app.main.querySelectorAll('button')].find((b) => b.textContent.includes('Następne zadanie')).click();
   next(); // zadanie II: który akapit
   const first = app.main.querySelector('.sheet-item');
@@ -141,7 +141,7 @@ test('brak błędów JS', () => assert.deepEqual(app.errors, []));
 test('wyrazy z ramki: w arkuszu ramka to lista słów bez liter, a fragmenty tekstu mają litery', async () => {
   const store = await import('../js/store.js');
   store.update((st) => (st.draft = null));
-  await app.goto('#/sheet/s-en-woj-02/run');
+  await app.goto('#/sheet/s-en-woj-04/run');
   const next = () => [...app.main.querySelectorAll('button')].find((b) => b.textContent.includes('Następne zadanie')).click();
   assert.ok(app.main.querySelector('ol.bank'), 'zadanie I: fragmenty z literami');
   for (let i = 0; i < 5; i++) next(); // zadanie VI: ramka wyrazów

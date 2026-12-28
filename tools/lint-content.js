@@ -81,6 +81,13 @@ export function lintData(data, sheets = null) {
         return lens[q.answer] >= 15 && lens[q.answer] >= mean * 1.3 && lens[q.answer] === Math.max(...lens);
       }).length;
       if (clearlyLongest > choice.length * 0.4) add('warn', `topic ${t.id}`, `poprawna odpowiedź jest wyraźnie dłuższa od pozostałych w ${clearlyLongest} z ${choice.length} pytań – uczeń może zgadywać po długości`);
+      const clearlyShortest = choice.filter((q) => {
+        const lens = q.options.map((o) => o.length);
+        const others = lens.filter((_, i) => i !== q.answer);
+        const mean = others.reduce((x, y) => x + y, 0) / others.length;
+        return mean >= 15 && lens[q.answer] <= mean * 0.7 && lens[q.answer] === Math.min(...lens);
+      }).length;
+      if (clearlyShortest > choice.length * 0.4) add('warn', `topic ${t.id}`, `poprawna odpowiedź jest wyraźnie krótsza od pozostałych w ${clearlyShortest} z ${choice.length} pytań – uczeń może zgadywać po długości`);
     }
   }
 

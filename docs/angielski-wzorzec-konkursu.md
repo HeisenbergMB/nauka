@@ -45,14 +45,25 @@ Kody poniżej to `TASK_KINDS` w `js/sheets.js` (tam jest źródło prawdy; tabel
 | `triple-gap` | Jedno słowo pasuje do 3 zdań (wieloznaczność) | W | lista akceptowanych |
 | `word-box` | Wyrazy z ramki w zmienionej formie, kilka zbędnych | W | lista akceptowanych |
 | `idiom` | Idiom: wybierz brakujące słowo | W | jedna odpowiedź |
-| `biography` | Życiorysy sławnych Brytyjczyków/Amerykanów | W | jedna odpowiedź |
+| `biography` | Sławni ludzie i kraje: życiorysy sławnych Brytyjczyków/Amerykanów oraz geografia i atrakcje Kanady, Australii, Nowej Zelandii (tak/nie albo A–D) | W | jedna odpowiedź |
 
 S = szkolny, R = rejonowy, W = wojewódzki.
 
 ## Zakres treści (z oficjalnego „Zakresu wymagań”)
 - **Szkolny:** podstawa programowa kl. IV–VIII + struktury ponad podstawę (used to, strona bierna Present Perfect/Future Simple, phrasal verbs, mowa zależna, II okres warunkowy, question tags, Present Perfect Continuous, Future Continuous, spójniki unless/although/despite…); geografia i atrakcje UK i USA.
 - **Rejonowy:** szkolny + Past Perfect Continuous, III okres warunkowy, strona bierna wszystkie czasy, had better / it’s high time, have/get sth done, mowa zależna (admit…), czasowniki modalne w przeszłości, be/get used to, imiesłowy, gerund/bezokolicznik, cleft sentences, so am I / neither am I, słowotwórstwo; kultura UK i USA: święta, tradycje.
-- **Wojewódzki:** rejonowy + idiomy, Future Perfect (Continuous), zdania warunkowe mieszane, I wish / if only / as if, inwersja, either/or neither/nor, have sb do sth, formy emfatyczne, wyrazy wieloznaczne; sławni Brytyjczycy i Amerykanie; Kanada, Australia, Nowa Zelandia.
+- **Wojewódzki (PDF 2026/27, `external/zakres-wymagan-jezyk-angielski.pdf`):** wiedza i umiejętności z etapu szkolnego i rejonowego oraz:
+  - wyrażenia idiomatyczne;
+  - Future Perfect i Future Perfect Continuous; zdania warunkowe mieszane;
+  - zdania nierzeczywiste z I wish, If only, suppose, supposing, I’d rather, I’d sooner;
+  - as if / as though; inwersja; either, or, neither, nor;
+  - have sb do sth, get sb to do sth; formy emfatyczne (I do like you); wyrazy wieloznaczne;
+  - sławni Brytyjczycy i Amerykanie, postaci współczesne i historyczne;
+  - geografia i atrakcje turystyczne Kanady, Australii i Nowej Zelandii.
+- **Czego PDF nie wymaga:** tłumaczenie PL→EN (`translation-write`) to forma zadania z oficjalnych arkuszy, a nie wymaganie z PDF; w „przetwarzaniu wypowiedzi” PDF mówi tylko o przekazie EN→EN (key-word, parafrazy). Rozumienia ze słuchu w zakresie nie ma (aplikacja go nie ma).
+- **Wszystkie etapy:** w tekstach sprawdzających rozumienie tekstów pisanych mogą wystąpić środki gramatyczne i leksykalne spoza listy wymagań (uwaga na s. 8 PDF).
+- Numeracja kodów (W2e, S15, R6…) jest umowna: punktory w PDF nie są numerowane. PDF leży lokalnie w `external/` (poza repo, `.gitignore`).
+- Kody wymagań do oznaczania pytań polem `req`: `tools/requirements-angielski.json`; pokrycie: `npm run req`.
 - Literatura obowiązująca (do uzgodnienia, czy wzorujemy słownictwo na niej): Vince *Intermediate Language Practice* (szkolny), + *Language Practice for First*, McCarthy/O’Dell *English Vocabulary in Use Upper-Intermediate* (rejonowy), + *Language Practice for Advanced*, *Vocabulary in Use Advanced* (wojewódzki).
 
 ## Zasady oceniania z oficjalnego schematu

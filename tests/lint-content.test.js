@@ -46,6 +46,8 @@ test('pozycja poprawnej odpowiedzi liczy się tylko w arkuszu; długość – ws
   assert.match(msgs(lintData(base(same), sheets))[0], /jednej pozycji/);
   const longer = Array.from({ length: 9 }, (_, i) => mk(i, i % 3, true));
   assert.match(msgs(lintData(base(longer)))[0], /dłuższa/);
+  const mkShort = (i) => q(`q-s${i}`, { type: 'choice', q: `Pytanie ${i}`, options: ['wrong option one here', 'wrong option two here', 'ok'], answer: 2 });
+  assert.match(msgs(lintData(base(Array.from({ length: 9 }, (_, i) => mkShort(i)))))[0], /krótsza/);
 });
 
 test('ujawnienie klucza w kartach: słownictwo tak, struktury gramatyczne nie', () => {
