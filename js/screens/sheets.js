@@ -29,12 +29,14 @@ function sheetsList() {
     draft && draft.subject === DATA.subject.id && sheetById(draft.sheet)
       ? h('div', { class: 'card' }, h('strong', null, 'Masz rozpoczęty arkusz: '), h('a', { href: `#/sheet/${draft.sheet}` }, sheetById(draft.sheet).title))
       : null,
-    formats.map((f) => {
+    formats.map((f, i) => {
       const list = sheets.filter((s) => s.format === f.id);
+      // Domyślnie rozwinięty jest najwyższy etap (ostatni na liście) oraz etap rozpoczętego arkusza; pozostałe zwinięte.
+      const hasDraft = !!draft && draft.subject === DATA.subject.id && list.some((s) => s.id === draft.sheet);
       return h(
-        'section',
-        null,
-        h('div', { class: 'section-title' }, f.title),
+        'details',
+        { class: 'format-group', open: i === formats.length - 1 || hasDraft },
+        h('summary', { class: 'section-title' }, `${f.title} · ${list.length} ${list.length === 1 ? 'arkusz' : 'arkuszy'}`),
         h('p', { class: 'muted' }, `${f.minutes} minut · ${f.points} punktów`),
         list.length
           ? h(

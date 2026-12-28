@@ -11,12 +11,18 @@ test('start: angielski, bez chemii i bez przełącznika przedmiotów', async ({ 
 test('arkusze: z ekranu startowego da się wejść na listę arkuszy', async ({ app, browser, screen }) => {
   await app.open('/');
   await screen.getByRole('link', 'Arkusze konkursowe').first().tap();
-  await expect(browser.locator('#main')).toContainText('Arkusz 1 – etap szkolny');
+  await expect(browser.locator('#main')).toContainText('Arkusz 3 – etap wojewódzki');
 });
 
-test('arkusz: otwarcie arkusza szkolnego 1 pokazuje ekran startu z czasem', async ({ app, browser, screen }) => {
+test('arkusz: otwarcie arkusza wojewódzkiego 3 pokazuje ekran startu z czasem', async ({ app, browser, screen }) => {
   await app.open('/#/sheets');
-  await screen.getByText('Arkusz 1 – etap szkolny').first().tap();
-  await expect(browser.locator('#main')).toContainText('60 minut');
+  await screen.getByText('Arkusz 3 – etap wojewódzki').first().tap();
+  await expect(browser.locator('#main')).toContainText('120 minut');
   await expect(browser.locator('#main')).toContainText('Zacznij');
+});
+
+test('arkusze: etap wojewódzki rozwinięty, szkolny zwinięty', async ({ app, browser }) => {
+  await app.open('/#/sheets');
+  await expect(browser.locator('details.format-group[open]')).toHaveCount(1);
+  await expect(browser.locator('details.format-group[open]')).toContainText('wojewódzki');
 });
