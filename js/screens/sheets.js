@@ -17,6 +17,22 @@ const draftOf = (id) => {
 };
 const fmtDate = (ts) => new Date(ts).toLocaleString('pl-PL', { weekday: 'short', day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit' });
 
+// Które etapy są rozwinięte – pamiętane do końca sesji (powrót na listę nie zwija ich z powrotem).
+const formatOpen = new Map();
+
+/** Etap z nagłówkiem-przyciskiem (aria-expanded) – zwijanie steruje kod, nie przeglądarka, więc działa tak samo w każdym silniku. */
+function formatGroup(f, open, children) {
+  const body = h('div', { class: 'format-body', id: `fmt-${f.id}`, hidden: !open }, children);
+  const toggle = h('button', { type: 'button', class: 'section-title format-toggle', 'aria-expanded': String(open), 'aria-controls': `fmt-${f.id}` }, f.title);
+  toggle.addEventListener('click', () => {
+    const now = toggle.getAttribute('aria-expanded') !== 'true';
+    toggle.setAttribute('aria-expanded', String(now));
+    body.hidden = !now;
+    formatOpen.set(f.id, now);
+  });
+  return h('section', { class: 'format-group' }, toggle, body);
+}
+
 function sheetsList() {
   const { formats, sheets } = DATA.sheets;
   const draft = store.get().draft;
@@ -33,10 +49,11 @@ function sheetsList() {
       const list = sheets.filter((s) => s.format === f.id);
       // Domyślnie rozwinięty jest najwyższy etap (ostatni na liście) oraz etap rozpoczętego arkusza; pozostałe zwinięte.
       const hasDraft = !!draft && draft.subject === DATA.subject.id && list.some((s) => s.id === draft.sheet);
-      return h(
-        'details',
-        { class: 'format-group', open: i === formats.length - 1 || hasDraft },
-        h('summary', { class: 'section-title' }, `${f.title} · ${list.length} ${list.length === 1 ? 'arkusz' : 'arkuszy'}`),
+      const open = formatOpen.has(f.id) ? formatOpen.get(f.id) : i === formats.length - 1 || hasDraft;
+      return formatGroup(
+        { ...f, title: `${f.title} · ${list.length} ${list.length === 1 ? 'arkusz' : 'arkuszy'}` },
+        open,
+        [
         h('p', { class: 'muted' }, `${f.minutes} minut · ${f.points} punktów`),
         list.length
           ? h(
@@ -49,6 +66,7 @@ function sheetsList() {
               })
             )
           : h('p', { class: 'muted' }, 'Arkusze tego etapu są w przygotowaniu.')
+        ]
       );
     })
   );

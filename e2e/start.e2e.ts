@@ -23,6 +23,12 @@ test('arkusz: otwarcie arkusza wojewódzkiego 3 pokazuje ekran startu z czasem',
 
 test('arkusze: etap wojewódzki rozwinięty, szkolny zwinięty', async ({ app, browser }) => {
   await app.open('/#/sheets');
-  await expect(browser.locator('details.format-group[open]')).toHaveCount(1);
-  await expect(browser.locator('details.format-group[open]')).toContainText('wojewódzki');
+  const toggle = (n: number) => browser.locator('.format-toggle').nth(n);
+  await expect(browser.locator('.format-toggle[aria-expanded="true"]')).toHaveCount(1);
+  await expect(browser.locator('.format-toggle[aria-expanded="true"]')).toContainText('WOJEWÓDZKI');
+  await toggle(0).click();
+  await expect(toggle(0)).toHaveAttribute('aria-expanded', 'true');
+  await expect(browser.locator('#main')).toContainText('Arkusz 1 – etap szkolny');
+  await toggle(0).click();
+  await expect(toggle(0)).toHaveAttribute('aria-expanded', 'false');
 });
