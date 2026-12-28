@@ -1,3 +1,9 @@
 materialy-prywatne/
 node_modules/
 external/
+
+.e2e/logs/
+.e2e/results/
+test-results/
+.e2e/report.json
+.e2e/timings.json
