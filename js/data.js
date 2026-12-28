@@ -23,7 +23,9 @@ async function loadJson(path) {
 
 /** Wczytuje listę przedmiotów i dane przedmiotu `wanted` (gdy go nie ma lub jeszcze nie działa – pierwszy aktywny). */
 export async function loadAll(wanted = DEFAULT_SUBJECT) {
-  const { subjects } = await loadJson(SUBJECTS_PATH);
+  const all = await loadJson(SUBJECTS_PATH);
+  // `hidden: true` w subjects.json = przedmiot zostaje w danych (id, kontrole), ale nie pokazuje się w aplikacji.
+  const subjects = all.subjects.filter((s) => !s.hidden);
   const active = activeSubjects(subjects);
   const subject = active.find((s) => s.id === wanted) || active[0];
   if (!subject) throw new Error(`${SUBJECTS_PATH}: brak aktywnego przedmiotu`);

@@ -16,7 +16,7 @@ w katalogu `data/<przedmiot>/`. Treść działu jest w osobnej paczce; `js/curri
 
 | Plik | Zawartość |
 |---|---|
-| `subjects.json` | `subjects[]`: `id`, `title`, `desc`, `icon`, `status` (`active`/`soon`), `features` (np. `chem` włącza laboratorium, wskaźniki, tabelę rozpuszczalności i wartościowość) |
+| `subjects.json` | `subjects[]`: `id`, `title`, `desc`, `icon`, `status` (`active`/`soon`), opcjonalnie `hidden: true` (przedmiot ukryty w aplikacji, dane i kontrole zostają), `features` (np. `chem` włącza laboratorium, wskaźniki, tabelę rozpuszczalności i wartościowość) |
 | `<przedmiot>/curriculum.json` | `modules[]` → `topics[]` (`id`, `title`, `desc`, `status` `active`/`soon`, opcjonalnie `labs`, `tools`). Kolejność = numeracja w menu |
 | `<przedmiot>/topics/<id>/theory.json` | `cards` (karty teorii) i `flash` (fiszki) działu |
 | `<przedmiot>/topics/<id>/questions.json` | pytania działu |

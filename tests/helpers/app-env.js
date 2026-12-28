@@ -22,8 +22,11 @@ export function seeded(seed) {
   };
 }
 
-/** `files`: { 'ścieżka/pliku.json': obiekt } – podmienia pliki danych (np. dodatkowy przedmiot do testów) zamiast czytać je z dysku. */
-export async function bootApp({ hash = '#/', files = {} } = {}) {
+/**
+ * `files`: { 'ścieżka/pliku.json': obiekt } – podmienia pliki danych (np. dodatkowy przedmiot do testów) zamiast czytać je z dysku.
+ * Domyślnie znika flaga `hidden` z przedmiotów (testy mechaniki ukrytej chemii dalej ją widzą); `keepHidden: true` zostawia ją jak w produkcji.
+ */
+export async function bootApp({ hash = '#/', files = {}, keepHidden = false } = {}) {
   const errors = [];
   const vc = new VirtualConsole();
   vc.on('jsdomError', (e) => errors.push(`jsdomError: ${e.message}`));
@@ -39,13 +42,19 @@ export async function bootApp({ hash = '#/', files = {} } = {}) {
     Object.defineProperty(globalThis, k, { value: window[k], configurable: true, writable: true });
   }
   for (const k of ['File', 'HTMLElement', 'Node', 'CustomEvent']) globalThis[k] = window[k];
+  const unhide = (path, text) => {
+    if (keepHidden || String(path) !== 'data/subjects.json') return text;
+    const j = JSON.parse(text);
+    j.subjects.forEach((x) => delete x.hidden);
+    return JSON.stringify(j);
+  };
   globalThis.fetch = async (path) => {
     if (String(path) in files) {
-      const text = JSON.stringify(files[String(path)]);
+      const text = unhide(path, JSON.stringify(files[String(path)]));
       return { ok: true, status: 200, json: async () => JSON.parse(text), text: async () => text };
     }
     try {
-      const text = readFileSync(join(root, String(path)), 'utf8');
+      const text = unhide(path, readFileSync(join(root, String(path)), 'utf8'));
       return { ok: true, status: 200, json: async () => JSON.parse(text), text: async () => text };
     } catch {
       return { ok: false, status: 404 };

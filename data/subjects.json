@@ -6,6 +6,7 @@
       "desc": "Klasa 8: wodorotlenki, dysocjacja, sole i doświadczenia.",
       "icon": "flask",
       "status": "active",
+      "hidden": true,
       "features": [
         "chem"
       ],
