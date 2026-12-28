@@ -20,23 +20,40 @@
  "flash": [
   {
    "id": "f-en-wczyt-01",
-   "front": "Pytanie \"Which paragraph ...?\" – jak zacząć?",
-   "back": "od mapy tekstu: krótkie hasło przy każdym akapicie"
+   "front": "Zadanie „Which paragraph ...?”: od czego zacząć?",
+   "back": "Od **mapy tekstu**: przeczytaj tekst i przy każdym akapicie zapisz 2–3 słowa o jego treści.",
+   "examples": [
+    "Akapit A – history of the town",
+    "Akapit B – local food",
+    "Pytanie: Which paragraph mentions a typical dish? → B"
+   ],
+   "note": "Dopiero potem czytaj pytania i dopasowuj je do mapy. Dzięki temu nie czytasz całego tekstu od nowa przy każdym pytaniu. W pytaniu szukaj sensu, a nie tych samych słów co w tekście."
   },
   {
    "id": "f-en-wczyt-02",
    "front": "Opcja A–D zawiera słowa z tekstu, ale w złym kontekście. Co to znaczy?",
-   "back": "To typowa opcja błędna – sprawdź, czy tekst naprawdę to potwierdza."
+   "back": "To **typowa opcja błędna**: używa słów z tekstu, ale wyciąga z nich inny wniosek. Sprawdź, czy tekst naprawdę to potwierdza.",
+   "examples": [
+    "Tekst: Tom was late, so he ran to school.",
+    "Opcja: Tom runs to school every day. → błędna (podobne słowa, inne znaczenie)"
+   ],
+   "note": "Błędne bywają też opcje zbyt ogólne albo zbyt szczegółowe. Poprawną odpowiedź zwykle da się zapisać innymi słowami niż w tekście."
   },
   {
    "id": "f-en-wczyt-03",
-   "front": "Ile trwa arkusz wojewódzki i ile ma punktów?",
-   "back": "120 minut i 100 punktów."
+   "front": "Etap wojewódzki: ile trwa arkusz i ile ma punktów?",
+   "back": "120 minut i 100 punktów.",
+   "note": "To średnio ok. 72 sekundy na punkt. Ćwicz całe arkusze z zegarem, tak jak na egzaminie: w aplikacji arkusz sam liczy czas."
   },
   {
    "id": "f-en-wczyt-04",
-   "front": "parafraza",
-   "back": "to samo znaczenie innymi słowami"
+   "front": "Co to jest parafraza (w czytaniu i w przekształcaniu zdań)?",
+   "back": "**to samo znaczenie innymi słowami**",
+   "examples": [
+    "The test was very easy.",
+    "= The test wasn't difficult at all."
+   ],
+   "note": "W czytaniu zdania i opcje A–D są parafrazą fragmentów tekstu. W przekształceniach ze słowem kluczowym sam piszesz parafrazę."
   }
  ],
  "groups": [

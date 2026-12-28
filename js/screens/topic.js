@@ -95,10 +95,13 @@ function flashScreen(id) {
     if (!queue.length) return done();
     const f = queue[0];
     const card = h(
-      'button',
-      { class: `flashcard${revealed ? ' answer' : ''}`, type: 'button', 'aria-label': revealed ? 'Odpowiedź' : 'Pokaż odpowiedź', onClick: () => !revealed && showCard(true) },
+      revealed ? 'div' : 'button',
+      revealed ? { class: 'flashcard answer' } : { class: 'flashcard', type: 'button', onClick: () => showCard(true) },
       h('span', { class: 'side-label' }, revealed ? 'Odpowiedź' : 'Pytanie'),
-      h('span', { html: richText(revealed ? f.back : f.front) })
+      revealed ? h('span', { class: 'flash-recall', html: richText(f.front) }) : null, // przypomnienie pytania, żeby odpowiedź miała kontekst
+      h('span', { class: 'flash-main', html: richText(revealed ? f.back : f.front) }),
+      revealed && f.examples && f.examples.length ? h('span', { class: 'flash-examples' }, f.examples.map((ex) => h('span', { class: 'flash-ex', html: richText(ex) }))) : null,
+      revealed && f.note ? h('span', { class: 'flash-note', html: `<strong>Dobrze wiedzieć:</strong> ${richText(f.note)}` }) : null
     );
     root.replaceChildren(
       h('a', { class: 'back', href: `#/topic/${id}` }, `← ${t.title}`),

@@ -24,63 +24,75 @@
  "flash": [
   {
    "id": "f-en-kult-01",
-   "front": "Stolica Walii",
-   "back": "Cardiff"
+   "front": "Jaka jest stolica Walii?",
+   "back": "**Cardiff**",
+   "note": "Cardiff jest stolicą Walii od 1955 roku. Po walijsku nazywa się Caerdydd. Pozostałe stolice: Londyn (Anglia), Edynburg (Szkocja), Belfast (Irlandia Północna)."
   },
   {
    "id": "f-en-kult-02",
-   "front": "Stolica Irlandii Północnej",
-   "back": "Belfast"
+   "front": "Jaka jest stolica Irlandii Północnej?",
+   "back": "**Belfast**",
+   "note": "Irlandia Północna należy do Zjednoczonego Królestwa, a Irlandia (stolica Dublin) jest osobnym państwem. W Belfaście zbudowano m.in. statek Titanic."
   },
   {
    "id": "f-en-kult-03",
-   "front": "Patron Anglii",
-   "back": "St George"
+   "front": "Kto jest patronem Anglii?",
+   "back": "**St George** (święty Jerzy)",
+   "note": "Jego dzień to 23 kwietnia. Flaga Anglii to czerwony krzyż na białym tle (St George's Cross)."
   },
   {
    "id": "f-en-kult-04",
-   "front": "Patron Szkocji",
-   "back": "St Andrew"
+   "front": "Kto jest patronem Szkocji?",
+   "back": "**St Andrew** (święty Andrzej)",
+   "note": "Jego dzień to 30 listopada. Szkocka flaga to biały ukośny krzyż na niebieskim tle."
   },
   {
    "id": "f-en-kult-05",
-   "front": "Patron Walii",
-   "back": "St David"
+   "front": "Kto jest patronem Walii?",
+   "back": "**St David** (święty Dawid)",
+   "note": "Jego dzień (St David's Day) to 1 marca. Symbolami Walii są por i żonkil."
   },
   {
    "id": "f-en-kult-06",
-   "front": "Union Jack łączy krzyże świętych...",
-   "back": "Jerzego, Andrzeja i Patryka"
+   "front": "Flaga Wielkiej Brytanii (Union Jack) łączy krzyże trzech świętych. Których?",
+   "back": "Jerzego (Anglia), Andrzeja (Szkocja) i Patryka (Irlandia)",
+   "note": "Walii nie ma na fladze: w chwili tworzenia flagi była już częścią Królestwa Anglii. Smok walijski jest tylko na fladze samej Walii."
   },
   {
    "id": "f-en-kult-07",
-   "front": "Guy Fawkes Night",
-   "back": "Bonfire Night, 5 listopada"
+   "front": "Guy Fawkes Night: kiedy i jak się ją obchodzi?",
+   "back": "**5 listopada** (Bonfire Night): ogniska i fajerwerki",
+   "note": "Upamiętnia nieudany spisek prochowy z 1605 roku, w którym chciano wysadzić parlament. Do ogniska często wrzuca się kukłę Guya Fawkesa."
   },
   {
    "id": "f-en-kult-08",
-   "front": "Independence Day (USA)",
-   "back": "Dzień Niepodległości, 4 lipca"
+   "front": "Independence Day w USA: co się obchodzi i kiedy?",
+   "back": "Dzień Niepodległości, **4 lipca**",
+   "note": "Upamiętnia przyjęcie Deklaracji Niepodległości w 1776 roku. Typowo: parady, grille i pokazy fajerwerków."
   },
   {
    "id": "f-en-kult-09",
-   "front": "Boxing Day",
-   "back": "26 grudnia"
+   "front": "Boxing Day: kiedy przypada?",
+   "back": "**26 grudnia**, czyli dzień po Bożym Narodzeniu",
+   "note": "W Wielkiej Brytanii to dzień wolny od pracy (bank holiday). Dziś kojarzy się z wyprzedażami i meczami piłkarskimi, nie z boksem."
   },
   {
    "id": "f-en-kult-10",
-   "front": "Najwyższy szczyt Walii",
-   "back": "Snowdon"
+   "front": "Jaki jest najwyższy szczyt Walii?",
+   "back": "**Snowdon** (1085 m n.p.m.)",
+   "note": "Leży w Parku Narodowym Snowdonia na północy Walii. Po walijsku nazywa się Yr Wyddfa."
   },
   {
    "id": "f-en-kult-11",
-   "front": "Mount Rushmore leży w stanie ...",
-   "back": "South Dakota (Dakota Południowa)"
+   "front": "W którym stanie USA leży Mount Rushmore, góra z wyrzeźbionymi twarzami prezydentów?",
+   "back": "**South Dakota** (Dakota Południowa)",
+   "note": "Na skale wyrzeźbiono twarze czterech amerykańskich prezydentów."
   },
   {
    "id": "f-en-kult-12",
-   "front": "Niagara Falls leży na granicy USA i ...",
-   "back": "Kanady"
+   "front": "Wodospad Niagara leży na granicy USA i którego kraju?",
+   "back": "**Kanady**",
+   "note": "Wodospady leżą między stanem Nowy Jork (USA) a prowincją Ontario (Kanada). Tworzą je trzy części, a największa ma kształt podkowy."
   }
  ]
 }

@@ -366,6 +366,13 @@ a[aria-current="page"] .num, .topic:not(.soon) .num {
   box-shadow: var(--shadow);
 }
 .flashcard .side-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--muted); margin-bottom: 0.8rem; font-weight: 600; }
+.flashcard .flash-main { display: block; }
+.flashcard .flash-recall { display: block; font-size: 0.95rem; color: var(--muted); margin-bottom: 0.7rem; }
+.flashcard.answer .flash-main { font-size: 1.35rem; }
+.flashcard .flash-examples { display: block; margin-top: 1rem; font-size: 1.05rem; font-style: italic; line-height: 1.45; }
+.flashcard .flash-ex { display: block; margin-top: 0.25rem; }
+.flashcard .flash-note { display: block; margin-top: 1rem; padding: 0.75rem 1rem; border-radius: 12px; background: rgba(255, 255, 255, 0.05); font-size: 0.95rem; line-height: 1.5; text-align: left; color: var(--ink); }
+.flashcard .flash-note strong { color: var(--warn); }
 .flashcard.answer { background: var(--primary-soft); border-color: var(--primary-line); border-top-color: var(--a1); }
 
 /* ---------- quiz ---------- */

@@ -1,92 +1,106 @@
 {
- "cards": [
-  {
-   "id": "t-en-wkult-01",
-   "title": "Kanada, Australia i Nowa Zelandia",
-   "body": "**Kanada** – języki urzędowe: angielski i francuski, największe miasto Toronto, symbol: CN Tower, Góry Skaliste i Niagara.\n**Australia** – największe miasto Sydney (z Operą), czerwona skała Uluru, kangury i koale, rdzenni mieszkańcy to Aborygeni.\n**Nowa Zelandia** – największe miasto Auckland, rdzenni mieszkańcy to Maorysi, taniec haka."
-  },
-  {
-   "id": "t-en-wkult-02",
-   "title": "Sławni Brytyjczycy i Amerykanie",
-   "body": "**Wielka Brytania:** Isaac Newton (fizyk), Winston Churchill (premier w czasie II wojny światowej), Elżbieta II, The Beatles, J.K. Rowling (autorka Harry'ego Pottera).\n**USA:** Thomas Edison (wynalazca), Rosa Parks (ruch praw obywatelskich), Amelia Earhart (lotniczka), Steve Jobs (Apple), Walt Disney."
-  },
-  {
-   "id": "t-en-wkult-03",
-   "title": "Więcej sławnych Brytyjczyków i Amerykanów",
-   "body": "**Wielka Brytania:** Alan Turing (matematyk i kryptolog), Agatha Christie (autorka powieści kryminalnych), Charlie Chaplin (aktor i reżyser), Stephen Hawking (fizyk), Mary Shelley (autorka \"Frankensteina\").\n**USA:** Benjamin Franklin (polityk i wynalazca), Henry Ford (przemysłowiec), Muhammad Ali (bokser), Maya Angelou (poetka), Walt Disney (twórca filmów animowanych)."
-  }
- ],
- "flash": [
-  {
-   "id": "f-en-wkult-01",
-   "front": "Największe miasto Nowej Zelandii",
-   "back": "Auckland"
-  },
-  {
-   "id": "f-en-wkult-02",
-   "front": "Największe miasto Australii",
-   "back": "Sydney"
-  },
-  {
-   "id": "f-en-wkult-03",
-   "front": "Symbol Toronto – wieża",
-   "back": "CN Tower"
-  },
-  {
-   "id": "f-en-wkult-04",
-   "front": "Uluru leży w ...",
-   "back": "Australii"
-  },
-  {
-   "id": "f-en-wkult-05",
-   "front": "Premier Wielkiej Brytanii w czasie II wojny światowej",
-   "back": "Winston Churchill"
-  },
-  {
-   "id": "f-en-wkult-06",
-   "front": "Rdzenni mieszkańcy Nowej Zelandii",
-   "back": "Maorysi"
-  },
-  {
-   "id": "f-en-wkult-07",
-   "front": "Rosa Parks",
-   "back": "działaczka ruchu praw obywatelskich w USA"
-  },
-  {
-   "id": "f-en-wkult-08",
-   "front": "Języki urzędowe Kanady",
-   "back": "angielski i francuski"
-  },
-  {
-   "id": "f-en-wkult-09",
-   "front": "Alan Turing",
-   "back": "brytyjski matematyk i kryptolog"
-  },
-  {
-   "id": "f-en-wkult-10",
-   "front": "Agatha Christie",
-   "back": "autorka powieści kryminalnych z Herkulesem Poirot"
-  },
-  {
-   "id": "f-en-wkult-11",
-   "front": "Charlie Chaplin",
-   "back": "aktor i reżyser kina niemego"
-  },
-  {
-   "id": "f-en-wkult-12",
-   "front": "Benjamin Franklin",
-   "back": "amerykański polityk, naukowiec i wynalazca"
-  },
-  {
-   "id": "f-en-wkult-13",
-   "front": "Henry Ford",
-   "back": "amerykański przemysłowiec, twórca samochodów produkowanych taśmowo"
-  },
-  {
-   "id": "f-en-wkult-14",
-   "front": "Muhammad Ali",
-   "back": "amerykański bokser, mistrz wagi ciężkiej"
-  }
- ],
- "groups": []
+  "cards": [
+    {
+      "id": "t-en-wkult-01",
+      "title": "Kanada, Australia i Nowa Zelandia",
+      "body": "**Kanada** – języki urzędowe: angielski i francuski, największe miasto Toronto, symbol: CN Tower, Góry Skaliste i Niagara.\n**Australia** – największe miasto Sydney (z Operą), czerwona skała Uluru, kangury i koale, rdzenni mieszkańcy to Aborygeni.\n**Nowa Zelandia** – największe miasto Auckland, rdzenni mieszkańcy to Maorysi, taniec haka."
+    },
+    {
+      "id": "t-en-wkult-02",
+      "title": "Sławni Brytyjczycy i Amerykanie",
+      "body": "**Wielka Brytania:** Isaac Newton (fizyk), Winston Churchill (premier w czasie II wojny światowej), Elżbieta II, The Beatles, J.K. Rowling (autorka Harry'ego Pottera).\n**USA:** Thomas Edison (wynalazca), Rosa Parks (ruch praw obywatelskich), Amelia Earhart (lotniczka), Steve Jobs (Apple), Walt Disney."
+    },
+    {
+      "id": "t-en-wkult-03",
+      "title": "Więcej sławnych Brytyjczyków i Amerykanów",
+      "body": "**Wielka Brytania:** Alan Turing (matematyk i kryptolog), Agatha Christie (autorka powieści kryminalnych), Charlie Chaplin (aktor i reżyser), Stephen Hawking (fizyk), Mary Shelley (autorka \"Frankensteina\").\n**USA:** Benjamin Franklin (polityk i wynalazca), Henry Ford (przemysłowiec), Muhammad Ali (bokser), Maya Angelou (poetka), Walt Disney (twórca filmów animowanych)."
+    }
+  ],
+  "flash": [
+    {
+      "id": "f-en-wkult-01",
+      "front": "Jakie jest największe miasto Nowej Zelandii?",
+      "back": "**Auckland**",
+      "note": "Uwaga: Auckland nie jest stolicą. Stolicą jest Wellington. Nowa Zelandia składa się głównie z dwóch wysp: Północnej i Południowej."
+    },
+    {
+      "id": "f-en-wkult-02",
+      "front": "Jakie jest największe miasto Australii?",
+      "back": "**Sydney**",
+      "note": "Stolicą Australii jest Canberra. Sydney słynie z Opery (Sydney Opera House) i słynnego mostu."
+    },
+    {
+      "id": "f-en-wkult-03",
+      "front": "Jak nazywa się wieża, symbol miasta Toronto?",
+      "back": "**CN Tower**",
+      "note": "Ma ok. 553 metry wysokości. Toronto leży w Kanadzie, nad jeziorem Ontario."
+    },
+    {
+      "id": "f-en-wkult-04",
+      "front": "W jakim kraju leży Uluru, wielka czerwona skała?",
+      "back": "**w Australii**",
+      "note": "To skalny monolit na pustyni w środku kraju, święty dla rdzennych mieszkańców (Aborygenów). Dawniej nazywano go Ayers Rock."
+    },
+    {
+      "id": "f-en-wkult-05",
+      "front": "Kto był premierem Wielkiej Brytanii w czasie II wojny światowej?",
+      "back": "**Winston Churchill**",
+      "note": "Był premierem w latach 1940–1945 i ponownie 1951–1955. W 1953 roku dostał literacką Nagrodę Nobla."
+    },
+    {
+      "id": "f-en-wkult-06",
+      "front": "Jak nazywają się rdzenni mieszkańcy Nowej Zelandii?",
+      "back": "**Maorysi** (Māori)",
+      "note": "Maoryski jest jednym z języków urzędowych kraju. Znany jest taniec wojenny haka, a maoryska nazwa kraju to Aotearoa."
+    },
+    {
+      "id": "f-en-wkult-07",
+      "front": "Rosa Parks – kim była?",
+      "back": "**działaczka ruchu praw obywatelskich** w USA",
+      "note": "W 1955 roku w Montgomery w stanie Alabama odmówiła ustąpienia miejsca w autobusie białemu pasażerowi. Doprowadziło to do wielkiego bojkotu autobusów."
+    },
+    {
+      "id": "f-en-wkult-08",
+      "front": "Jakie są języki urzędowe Kanady?",
+      "back": "**angielski i francuski**",
+      "note": "Po francusku mówi się głównie w prowincji Quebec. Oba języki widać na opakowaniach i znakach w całym kraju."
+    },
+    {
+      "id": "f-en-wkult-09",
+      "front": "Alan Turing – kim był?",
+      "back": "**brytyjski matematyk i kryptolog**",
+      "note": "Podczas II wojny światowej pracował w Bletchley Park nad złamaniem szyfru niemieckiej maszyny Enigma. Jest uważany za jednego z twórców informatyki."
+    },
+    {
+      "id": "f-en-wkult-10",
+      "front": "Agatha Christie – kim była?",
+      "back": "**autorka powieści kryminalnych** (m.in. o detektywie Herkulesie Poirot)",
+      "note": "Stworzyła też postać panny Marple. Jej sztuka The Mousetrap jest w Londynie wystawiana od 1952 roku."
+    },
+    {
+      "id": "f-en-wkult-11",
+      "front": "Charlie Chaplin – kim był?",
+      "back": "**aktor i reżyser kina niemego**",
+      "note": "Urodził się w Londynie. Znany z postaci włóczęgi (the Tramp) i filmów takich jak The Kid czy Modern Times."
+    },
+    {
+      "id": "f-en-wkult-12",
+      "front": "Benjamin Franklin – kim był?",
+      "back": "**amerykański polityk, naukowiec i wynalazca**",
+      "note": "Był jednym z ojców założycieli USA i sygnatariuszem Deklaracji Niepodległości. Wynalazł m.in. piorunochron. Jego portret jest na banknocie 100 dolarów."
+    },
+    {
+      "id": "f-en-wkult-13",
+      "front": "Henry Ford – kim był?",
+      "back": "**amerykański przemysłowiec**, twórca samochodów produkowanych taśmowo",
+      "note": "W 1908 roku wprowadził model Ford T, a od 1913 roku produkcję na ruchomej linii montażowej, co obniżyło cenę aut."
+    },
+    {
+      "id": "f-en-wkult-14",
+      "front": "Muhammad Ali – kim był?",
+      "back": "**amerykański bokser**, mistrz wagi ciężkiej",
+      "note": "Urodził się jako Cassius Clay. Złoty medal olimpijski zdobył w 1960 roku w Rzymie. Znane jest jego hasło: float like a butterfly, sting like a bee."
+    }
+  ],
+  "groups": []
 }

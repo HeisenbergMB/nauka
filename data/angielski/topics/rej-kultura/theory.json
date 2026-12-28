@@ -1,71 +1,81 @@
 {
- "cards": [
-  {
-   "id": "t-en-rkult-01",
-   "title": "Boże Narodzenie i Wielkanoc w UK i USA",
-   "body": "**Christmas:** Christmas Day 25 grudnia, Christmas pudding, crackers (papierowe tuby z niespodzianką), orędzie monarchy.\n**Easter:** Good Friday (Wielki Piątek), Easter Sunday, Easter Monday, polowanie na czekoladowe jajka (egg hunt).\nW UK święta państwowe nazywają się **bank holidays**."
-  },
-  {
-   "id": "t-en-rkult-02",
-   "title": "Święta państwowe w USA",
-   "body": "Federalne święta: **Presidents' Day** (trzeci poniedziałek lutego), **Veterans Day** (11 listopada, upamiętnia weteranów), **Columbus Day** (drugi poniedziałek października), **Juneteenth** (19 czerwca).\n**Mother's Day** przypada w drugą niedzielę maja, **Father's Day** w trzecią niedzielę czerwca."
-  },
-  {
-   "id": "t-en-rkult-03",
-   "title": "Festiwale i tradycje w UK",
-   "body": "**Glastonbury** – wielki festiwal muzyczny w Anglii; **Notting Hill Carnival** – londyńska parada karaibska; **Edinburgh Festival Fringe** – festiwal sztuk scenicznych; **Bonfire Night** – ogniska i fajerwerki 5 listopada; **Burns Night** – 25 stycznia, wieczór poezji Roberta Burnsa; **Hogmanay** – szkocki Sylwester z pieśnią Auld Lang Syne."
-  }
- ],
- "flash": [
-  {
-   "id": "f-en-rkult-01",
-   "front": "Good Friday",
-   "back": "Wielki Piątek"
-  },
-  {
-   "id": "f-en-rkult-02",
-   "front": "bank holiday",
-   "back": "święto państwowe w UK"
-  },
-  {
-   "id": "f-en-rkult-03",
-   "front": "Presidents' Day (USA)",
-   "back": "trzeci poniedziałek lutego"
-  },
-  {
-   "id": "f-en-rkult-04",
-   "front": "Veterans Day (USA)",
-   "back": "11 listopada – weterani"
-  },
-  {
-   "id": "f-en-rkult-05",
-   "front": "Mother's Day (USA)",
-   "back": "druga niedziela maja"
-  },
-  {
-   "id": "f-en-rkult-06",
-   "front": "Father's Day (USA)",
-   "back": "trzecia niedziela czerwca"
-  },
-  {
-   "id": "f-en-rkult-07",
-   "front": "Juneteenth (USA)",
-   "back": "19 czerwca"
-  },
-  {
-   "id": "f-en-rkult-08",
-   "front": "Christmas crackers",
-   "back": "papierowe tuby z niespodzianką na świątecznym stole"
-  },
-  {
-   "id": "f-en-rkult-09",
-   "front": "Auld Lang Syne",
-   "back": "szkocka pieśń śpiewana o północy w Sylwestra"
-  },
-  {
-   "id": "f-en-rkult-10",
-   "front": "Glastonbury",
-   "back": "wielki festiwal muzyczny w Anglii"
-  }
- ]
+  "cards": [
+    {
+      "id": "t-en-rkult-01",
+      "title": "Boże Narodzenie i Wielkanoc w UK i USA",
+      "body": "**Christmas:** Christmas Day 25 grudnia, Christmas pudding, crackers (papierowe tuby z niespodzianką), orędzie monarchy.\n**Easter:** Good Friday (Wielki Piątek), Easter Sunday, Easter Monday, polowanie na czekoladowe jajka (egg hunt).\nW UK święta państwowe nazywają się **bank holidays**."
+    },
+    {
+      "id": "t-en-rkult-02",
+      "title": "Święta państwowe w USA",
+      "body": "Federalne święta: **Presidents' Day** (trzeci poniedziałek lutego), **Veterans Day** (11 listopada, upamiętnia weteranów), **Columbus Day** (drugi poniedziałek października), **Juneteenth** (19 czerwca).\n**Mother's Day** przypada w drugą niedzielę maja, **Father's Day** w trzecią niedzielę czerwca."
+    },
+    {
+      "id": "t-en-rkult-03",
+      "title": "Festiwale i tradycje w UK",
+      "body": "**Glastonbury** – wielki festiwal muzyczny w Anglii; **Notting Hill Carnival** – londyńska parada karaibska; **Edinburgh Festival Fringe** – festiwal sztuk scenicznych; **Bonfire Night** – ogniska i fajerwerki 5 listopada; **Burns Night** – 25 stycznia, wieczór poezji Roberta Burnsa; **Hogmanay** – szkocki Sylwester z pieśnią Auld Lang Syne."
+    }
+  ],
+  "flash": [
+    {
+      "id": "f-en-rkult-01",
+      "front": "Good Friday – co to za dzień?",
+      "back": "**Wielki Piątek** – piątek przed Wielkanocą",
+      "note": "W Wielkiej Brytanii to dzień wolny od pracy (bank holiday). Tradycyjnie jada się hot cross buns, czyli bułeczki z krzyżem."
+    },
+    {
+      "id": "f-en-rkult-02",
+      "front": "bank holiday – co to znaczy?",
+      "back": "**dzień wolny od pracy** w Wielkiej Brytanii (banki i większość firm są zamknięte)",
+      "note": "Przykłady: Boxing Day, Good Friday, Easter Monday. Wiele z nich wypada w poniedziałek, więc powstaje długi weekend."
+    },
+    {
+      "id": "f-en-rkult-03",
+      "front": "Presidents' Day w USA – kiedy przypada?",
+      "back": "**trzeci poniedziałek lutego**",
+      "note": "To święto federalne, które upamiętnia prezydentów, zwłaszcza George'a Washingtona, urodzonego w lutym. Oficjalna nazwa to Washington's Birthday."
+    },
+    {
+      "id": "f-en-rkult-04",
+      "front": "Veterans Day w USA – kiedy i kogo upamiętnia?",
+      "back": "**11 listopada** – weterani wojskowi",
+      "note": "Data pochodzi od rozejmu kończącego I wojnę światową (11 listopada 1918). W Wielkiej Brytanii podobny dzień nazywa się Remembrance Day i kojarzy się z makami."
+    },
+    {
+      "id": "f-en-rkult-05",
+      "front": "Mother's Day w USA – kiedy przypada?",
+      "back": "**druga niedziela maja**",
+      "note": "W Wielkiej Brytanii to święto (Mothering Sunday) wypada zwykle w marcu (czwarta niedziela Wielkiego Postu), więc daty się różnią. Nie myl z polskim 26 maja."
+    },
+    {
+      "id": "f-en-rkult-06",
+      "front": "Father's Day w USA – kiedy przypada?",
+      "back": "**trzecia niedziela czerwca**",
+      "note": "W Wielkiej Brytanii wypada w tym samym terminie. Jest to ruchome święto, więc data zmienia się z roku na rok."
+    },
+    {
+      "id": "f-en-rkult-07",
+      "front": "Juneteenth w USA – co upamiętnia i kiedy?",
+      "back": "**19 czerwca** – koniec niewolnictwa w Stanach Zjednoczonych",
+      "note": "Nazwa to połączenie słów June i nineteenth. Upamiętnia dzień z 1865 roku, gdy wiadomość o zniesieniu niewolnictwa dotarła do Teksasu. Od 2021 roku to święto federalne."
+    },
+    {
+      "id": "f-en-rkult-08",
+      "front": "Christmas crackers – co to jest?",
+      "back": "**papierowe tuby** na świątecznym stole, które dwie osoby rozrywają, a w środku jest niespodzianka",
+      "note": "Gdy się je rozerwie, słychać trzask. W środku są zwykle papierowa korona, żart i drobny prezent. To brytyjski zwyczaj świąteczny."
+    },
+    {
+      "id": "f-en-rkult-09",
+      "front": "Auld Lang Syne – co to za utwór i kiedy się go śpiewa?",
+      "back": "**szkocka pieśń** śpiewana o północy w Sylwestra",
+      "note": "Słowa napisał szkocki poeta z XVIII wieku. Podczas śpiewu uczestnicy często krzyżują ręce i trzymają się za ręce. Szkocki Sylwester nazywa się Hogmanay."
+    },
+    {
+      "id": "f-en-rkult-10",
+      "front": "Glastonbury – co to jest?",
+      "back": "**wielki festiwal muzyczny** w Anglii",
+      "note": "Odbywa się na farmie w południowo-zachodniej Anglii, zwykle latem. Jest jednym z największych festiwali muzycznych na świecie."
+    }
+  ]
 }

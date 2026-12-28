@@ -25,78 +25,149 @@
  "flash": [
   {
    "id": "f-en-rslow-01",
-   "front": "-less",
-   "back": "bez (hopeless, homeless, endless)"
+   "front": "Przyrostek -less",
+   "back": "**bez, pozbawiony**: hopeless, homeless, endless",
+   "examples": [
+    "The charity helps homeless people."
+   ],
+   "note": "Rzeczownik + -less = przymiotnik: hope → hopeless, home → homeless, end → endless. Czasem istnieje para z -ful: hopeless – hopeful."
   },
   {
    "id": "f-en-rslow-02",
-   "front": "-ful",
-   "back": "pełen (helpful, useful, powerful)"
+   "front": "Przyrostek -ful",
+   "back": "**pełen**: helpful, useful, powerful",
+   "examples": [
+    "Thank you, you've been very helpful."
+   ],
+   "note": "Pisownia: jedno l na końcu (helpful, powerful), w odróżnieniu od słowa full. Gdy rzeczownik kończy się na y, zmienia się ono w i: pity → pitiful."
   },
   {
    "id": "f-en-rslow-03",
-   "front": "-ship",
-   "back": "stan, relacja (membership, leadership)"
+   "front": "Przyrostek -ship",
+   "back": "**stan lub relacja**: membership, leadership, partnership",
+   "examples": [
+    "Their partnership has lasted ten years."
+   ],
+   "note": "Tworzy rzeczowniki od innych rzeczowników: partner → partnership, member → membership, owner → ownership."
   },
   {
    "id": "f-en-rslow-04",
-   "front": "im- / il- / ir-",
-   "back": "przeczące przedrostki przed p/m/b, l, r"
+   "front": "Przedrostki im-, il-, ir-: kiedy którego użyć?",
+   "back": "Tworzą przeczenie. To odmiany przedrostka in-: **im-** przed p, m, b; **il-** przed l; **ir-** przed r.",
+   "examples": [
+    "It was an impatient answer.",
+    "It is illegal to park here.",
+    "This verb is irregular."
+   ],
+   "note": "Pozostałe przedrostki przeczące: un- (unhappy), in- (incorrect), dis- (disagree). Nie zawsze: unpleasant, unlucky, unreal. Dobór trzeba zapamiętać razem ze słowem."
   },
   {
    "id": "f-en-rslow-05",
-   "front": "dis- / mis-",
-   "back": "przeczące / błędne (disagree, misunderstand)"
+   "front": "Przedrostki dis- i mis-: czym się różnią?",
+   "back": "**dis-** = przeciwieństwo (disagree); **mis-** = błędnie, źle (misunderstand)",
+   "examples": [
+    "I disagree. I see it differently.",
+    "Sorry, I misunderstood the question."
+   ],
+   "note": "Mis- zwykle znaczy zrobić coś źle: misspell (źle napisać), mislead (wprowadzić w błąd), misread."
   },
   {
    "id": "f-en-rslow-06",
-   "front": "-ly",
-   "back": "przysłówek (quickly); y → i (easily)"
+   "front": "Przyrostek -ly: co tworzy i jakie ma wyjątki w pisowni?",
+   "back": "**przysłówek**: quick → quickly. Gdy słowo kończy się na y, zmieniamy je na i: easy → easily.",
+   "examples": [
+    "She speaks English fluently.",
+    "He solved the problem easily."
+   ],
+   "note": "Wyjątki: good → well; fast i hard nie mają -ly. Hardly znaczy prawie wcale (nie: ciężko)."
   },
   {
    "id": "f-en-rslow-07",
-   "front": "actual",
-   "back": "rzeczywisty (nie: aktualny = current)"
+   "front": "actual – czy to „aktualny”?",
+   "back": "**Nie.** actual = rzeczywisty, faktyczny. „Aktualny” to current.",
+   "examples": [
+    "The actual price was higher than we expected.",
+    "What is the current situation?"
+   ],
+   "note": "To fałszywy przyjaciel, czyli słowo podobne do polskiego, ale o innym znaczeniu."
   },
   {
    "id": "f-en-rslow-08",
-   "front": "eventually",
-   "back": "w końcu (nie: ewentualnie = possibly)"
+   "front": "eventually – czy to „ewentualnie”?",
+   "back": "**Nie.** eventually = w końcu, po długim czasie. „Ewentualnie” to possibly lub perhaps.",
+   "examples": [
+    "After many problems, we eventually found the hotel."
+   ],
+   "note": "Kolejny fałszywy przyjaciel. Podkreśla, że coś stało się po dłuższym czasie lub wysiłku."
   },
   {
    "id": "f-en-rslow-09",
-   "front": "sensible / sensitive",
-   "back": "rozsądny / wrażliwy"
+   "front": "sensible czy sensitive – które znaczy „rozsądny”, a które „wrażliwy”?",
+   "back": "**sensible** = rozsądny; **sensitive** = wrażliwy",
+   "examples": [
+    "It is sensible to take a map with you.",
+    "She is sensitive to criticism."
+   ],
+   "note": "Podobne w pisowni, odmienne w znaczeniu. Polskie „sensowny” to sensible, a „sensitive” to wrażliwy (na coś)."
   },
   {
    "id": "f-en-rslow-10",
-   "front": "rapid",
-   "back": "quick – szybki"
+   "front": "Prostszy synonim słowa rapid?",
+   "back": "**quick** (lub fast) – szybki",
+   "examples": [
+    "The city's growth was rapid.",
+    "= The city grew quickly."
+   ],
+   "note": "W zadaniach ze zmianą słowa na bliskoznaczne wyraz formalny zamieniasz na prostszy. Rapid brzmi bardziej formalnie niż quick."
   },
   {
    "id": "f-en-rslow-11",
-   "front": "purchase",
-   "back": "buy – kupić"
+   "front": "Prostszy odpowiednik czasownika purchase?",
+   "back": "**buy** – kupić",
+   "examples": [
+    "She purchased a ticket online."
+   ],
+   "note": "Purchase to wersja formalna (ogłoszenia, dokumenty). Rzeczownik a purchase to zakup."
   },
   {
    "id": "f-en-rslow-12",
-   "front": "assist",
-   "back": "help – pomagać"
+   "front": "Prostszy odpowiednik czasownika assist?",
+   "back": "**help** – pomagać",
+   "examples": [
+    "Can I assist you?",
+    "= Can I help you?"
+   ],
+   "note": "Rzeczowniki: assistance (pomoc), assistant (asystent, pomocnik). Assist brzmi formalnie, help to wersja codzienna."
   },
   {
    "id": "f-en-rslow-13",
-   "front": "commence",
-   "back": "begin – zaczynać"
+   "front": "Prostszy odpowiednik czasownika commence?",
+   "back": "**begin** (lub start) – zaczynać",
+   "examples": [
+    "The meeting commences at 8.30.",
+    "= The meeting begins at 8.30."
+   ],
+   "note": "Commence pojawia się w oficjalnych komunikatach i na dokumentach, a begin i start w zwykłej rozmowie."
   },
   {
    "id": "f-en-rslow-14",
-   "front": "achieve",
-   "back": "osiągnąć"
+   "front": "achieve – jakie ma bliskoznaczne wyrazy?",
+   "back": "osiągnąć; bliskoznaczne: **reach** (a goal), **accomplish**",
+   "examples": [
+    "He achieved a great result.",
+    "She achieved a lot this year."
+   ],
+   "note": "Najczęściej mówimy o osiągnięciu celu, wyniku lub sukcesu. Rzeczownik: achievement."
   },
   {
    "id": "f-en-rslow-15",
-   "front": "improve",
-   "back": "poprawić"
+   "front": "improve – jakie ma bliskoznaczne wyrażenie?",
+   "back": "poprawić (się); bliskoznaczne: **make better**, **get better**",
+   "examples": [
+    "Your English has improved.",
+    "= Your English has got better."
+   ],
+   "note": "Improve bywa z dopełnieniem (improve your score) albo bez (poprawić się)."
   }
  ]
 }

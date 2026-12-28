@@ -30,53 +30,99 @@
  "flash": [
   {
    "id": "f-en-wgram-01",
-   "front": "Not only ... ?",
-   "back": "inwersja: Not only did she pass, but ..."
+   "front": "Zdanie zaczyna się od Not only. Co dzieje się z szykiem?",
+   "back": "**Inwersja**: czasownik pomocniczy wchodzi przed podmiot, jak w pytaniu. Not only **did she** pass, but ...",
+   "examples": [
+    "Not only did she win, but she also broke the record.",
+    "Not only is he clever, but he is also kind."
+   ],
+   "note": "Druga część zdania to but ... also. Inwersję powodują też inne zwroty otwierające zdanie: never, rarely, hardly, no sooner."
   },
   {
    "id": "f-en-wgram-02",
-   "front": "Hardly had I arrived ...",
-   "back": "when ... (Hardly had I arrived when it started to rain)"
+   "front": "Hardly had I arrived ... – czym dokończyć?",
+   "back": "słowem **when**: Hardly had I arrived when it started to rain.",
+   "examples": [
+    "Hardly had we sat down when the phone rang."
+   ],
+   "note": "Wzór: hardly + had + podmiot + III forma ... when. Znaczy: ledwo coś zrobiłem, a już stało się coś innego. To inwersja, więc had stoi przed podmiotem."
   },
   {
    "id": "f-en-wgram-03",
-   "front": "No sooner had he left ...",
-   "back": "than ..."
+   "front": "No sooner had he left ... – czym dokończyć?",
+   "back": "słowem **than**: No sooner had he left than the rain stopped.",
+   "examples": [
+    "No sooner had she opened the door than the cat ran out."
+   ],
+   "note": "Pamiętaj parę: hardly ... WHEN, no sooner ... THAN. Obie konstrukcje wymagają Past Perfect i inwersji."
   },
   {
    "id": "f-en-wgram-04",
-   "front": "If only + Past Perfect",
-   "back": "żal o przeszłość"
+   "front": "If only + Past Perfect: co wyraża?",
+   "back": "**żal o przeszłość**: gdybym tylko ...",
+   "examples": [
+    "If only I had listened to you!",
+    "If only we hadn't lost the key."
+   ],
+   "note": "If only to silniejsza wersja I wish. Z Past Simple wyraża żal o teraźniejszość: If only I had more time."
   },
   {
    "id": "f-en-wgram-05",
-   "front": "I wish + Past Simple",
-   "back": "żal o teraźniejszość"
+   "front": "I wish + Past Simple: co wyraża?",
+   "back": "**żal o teraźniejszość**: chciałbym, żeby było inaczej, niż jest",
+   "examples": [
+    "I wish I lived near the sea.",
+    "I wish I were taller."
+   ],
+   "note": "Czas w zdaniu jest o krok wcześniejszy niż rzeczywistość: teraźniejszość → Past Simple, przeszłość → Past Perfect (I wish I had studied). Z be używamy zwykle were."
   },
   {
    "id": "f-en-wgram-06",
-   "front": "would rather + podmiot + ?",
-   "back": "Past Simple: I'd rather you left."
+   "front": "I'd rather + inny podmiot (I'd rather you ...): jaki czas po tym?",
+   "back": "**Past Simple**: I'd rather you left.",
+   "examples": [
+    "I'd rather you didn't smoke here.",
+    "She'd rather we came tomorrow."
+   ],
+   "note": "Gdy podmioty są różne, używamy Past Simple, choć mowa o teraźniejszości lub przyszłości. Gdy podmiot jest ten sam: I'd rather stay (bezokolicznik bez to)."
   },
   {
    "id": "f-en-wgram-07",
-   "front": "Future Perfect: budowa",
-   "back": "will have + III forma"
+   "front": "Future Perfect: jak go zbudować i kiedy używamy?",
+   "back": "**will have + III forma**. Czynność zakończy się przed określonym momentem w przyszłości.",
+   "examples": [
+    "By next June, I will have finished school.",
+    "They will have left by the time we arrive."
+   ],
+   "note": "Typowe sygnały: by + czas (by Friday), by the time."
   },
   {
    "id": "f-en-wgram-08",
-   "front": "Future Perfect Continuous: budowa",
-   "back": "will have been + -ing"
+   "front": "Future Perfect Continuous: jak go zbudować i kiedy używamy?",
+   "back": "**will have been + -ing**. Podkreśla, jak długo coś będzie trwało do momentu w przyszłości.",
+   "examples": [
+    "By 2030 she will have been working here for ten years."
+   ],
+   "note": "Zwykle z for + okres (for ten years). Używa się go rzadko, ale na etapie wojewódzkim trzeba umieć go zbudować."
   },
   {
    "id": "f-en-wgram-09",
-   "front": "as if + ?",
-   "back": "Past Simple (nierzeczywiste): as if he knew"
+   "front": "as if / as though (jakby): jaki czas, gdy sytuacja jest nierzeczywista?",
+   "back": "**Past Simple**: He talks as if he knew everything.",
+   "examples": [
+    "She acts as if she owned the place.",
+    "It looks as if it's going to rain."
+   ],
+   "note": "Gdy sytuacja jest możliwa lub prawdopodobna, czas jest zwykły (It looks as if it's going to rain). Do nierzeczywistych używamy Past Simple, z be zwykle were."
   },
   {
    "id": "f-en-wgram-10",
-   "front": "which is why",
-   "back": "i dlatego (wprowadza skutek)"
+   "front": "which is why – do czego służy?",
+   "back": "Wprowadza **skutek** poprzedniej myśli: i dlatego ...",
+   "examples": [
+    "He didn't study, which is why he got a bad mark."
+   ],
+   "note": "Which odnosi się do całego poprzedniego zdania. Przed which stawiamy przecinek. Bliskoznaczne: and that's why."
   }
  ],
  "groups": [

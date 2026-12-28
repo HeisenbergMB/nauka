@@ -32,102 +32,183 @@
   {
    "id": "f-en-wslow-01",
    "front": "on the same page",
-   "back": "mieć wspólne zdanie"
+   "back": "mieć wspólne zdanie, rozumieć sprawę tak samo",
+   "examples": [
+    "Before we start, let's make sure we're all on the same page."
+   ],
+   "note": "To idiom, więc nie tłumacz go dosłownie. Często używany w pracy i szkole przy ustalaniu planów."
   },
   {
    "id": "f-en-wslow-02",
    "front": "the ball is in your court",
-   "back": "teraz Twoja kolej na działanie"
+   "back": "teraz **Twoja kolej** na działanie lub decyzję",
+   "examples": [
+    "I've made my offer. Now the ball is in your court."
+   ],
+   "note": "Idiom pochodzi z tenisa: piłka jest po Twojej stronie kortu. Mówimy, gdy ktoś musi odpowiedzieć lub zadecydować."
   },
   {
    "id": "f-en-wslow-03",
    "front": "bite off more than you can chew",
-   "back": "porwać się z motyką na słońce"
+   "back": "**porwać się z motyką na słońce** (podjąć się za dużo)",
+   "examples": [
+    "She took five extra classes and bit off more than she could chew."
+   ],
+   "note": "Dosłownie: odgryźć więcej, niż da się przeżuć. Zaimki zmieniają się z osobą: bite off more than I can chew."
   },
   {
    "id": "f-en-wslow-04",
    "front": "cost an arm and a leg",
-   "back": "kosztować fortunę"
+   "back": "**kosztować fortunę** (być bardzo drogim)",
+   "examples": [
+    "That new phone cost an arm and a leg."
+   ],
+   "note": "Dosłownie: kosztować rękę i nogę. Bliskoznaczne: cost a fortune."
   },
   {
    "id": "f-en-wslow-05",
    "front": "let the cat out of the bag",
-   "back": "zdradzić sekret"
+   "back": "**zdradzić sekret** (często przypadkiem)",
+   "examples": [
+    "Tom let the cat out of the bag about the surprise party."
+   ],
+   "note": "Nie myl z polskim kupować kota w worku. Po angielsku to buy a pig in a poke (kupić coś bez sprawdzenia)."
   },
   {
    "id": "f-en-wslow-06",
    "front": "hit the books",
-   "back": "intensywnie się uczyć"
+   "back": "**intensywnie się uczyć** (np. przed egzaminem)",
+   "examples": [
+    "I can't go out tonight. I need to hit the books."
+   ],
+   "note": "Potoczny idiom. Książki nie są tu bite; to tylko obraz zabrania się do nauki."
   },
   {
    "id": "f-en-wslow-07",
    "front": "once in a blue moon",
-   "back": "bardzo rzadko"
+   "back": "**bardzo rzadko**",
+   "examples": [
+    "We only eat out once in a blue moon."
+   ],
+   "note": "Blue moon to rzadkie zjawisko drugiej pełni Księżyca w jednym miesiącu. Bliskoznaczne: very rarely."
   },
   {
    "id": "f-en-wslow-08",
    "front": "the last straw",
-   "back": "kropla, która przepełniła czarę"
+   "back": "**kropla, która przepełniła czarę**",
+   "examples": [
+    "His behaviour was the last straw. I left."
+   ],
+   "note": "Pełna wersja przysłowia: the last straw that broke the camel's back. Chodzi o ostatnią, drobną rzecz po wielu wcześniejszych."
   },
   {
    "id": "f-en-wslow-09",
-   "front": "production",
-   "back": "rzeczownik od produce"
+   "front": "Rzeczownik od czasownika produce",
+   "back": "**production**",
+   "examples": [
+    "The production of the car takes three days."
+   ],
+   "note": "Końcówka -ion lub -tion tworzy rzeczowniki od czasowników: create → creation, produce → production."
   },
   {
    "id": "f-en-wslow-10",
-   "front": "application",
-   "back": "rzeczownik od apply"
+   "front": "Rzeczownik od czasownika apply",
+   "back": "**application**",
+   "examples": [
+    "Please send your application by Friday."
+   ],
+   "note": "Zmiana: y → ic + -ation (apply → application, multiply → multiplication). Znaczenia: podanie, zgłoszenie albo aplikacja (program)."
   },
   {
    "id": "f-en-wslow-11",
-   "front": "adventurous",
-   "back": "przymiotnik od adventure"
+   "front": "Przymiotnik od rzeczownika adventure",
+   "back": "**adventurous** – lubiący przygody, odważny",
+   "examples": [
+    "She is an adventurous traveller."
+   ],
+   "note": "Końcówka -ous tworzy przymiotniki: fame → famous, poison → poisonous, adventure → adventurous. W rzeczowniku usuwamy końcowe -e."
   },
   {
    "id": "f-en-wslow-12",
    "front": "neither ... nor",
-   "back": "ani ... ani"
+   "back": "**ani ... ani** (ani jedno, ani drugie)",
+   "examples": [
+    "Neither Tom nor Anna knows the answer.",
+    "He is neither rich nor famous."
+   ],
+   "note": "Samo neither i nor niesie już przeczenie, więc nie dodajemy not. Czasownik zgadza się zwykle z bliższym podmiotem."
   },
   {
    "id": "f-en-wslow-13",
    "front": "break a leg",
-   "back": "powodzenia (życzenie przed występem)"
+   "back": "**powodzenia** (życzenie przed występem)",
+   "examples": [
+    "You’re on stage in five minutes. Break a leg!"
+   ],
+   "note": "W teatrze życzenie good luck uchodzi za pechowe, więc najczęściej przed występem mówi się break a leg. To zwrot teatralny, przy zwykłych okazjach wystarczy good luck."
   },
   {
    "id": "f-en-wslow-14",
    "front": "hit the sack",
-   "back": "pójść spać"
+   "back": "**pójść spać**",
+   "examples": [
+    "I'm so tired. I'm going to hit the sack."
+   ],
+   "note": "Potoczne. Bliskoznaczne: go to bed, turn in."
   },
   {
    "id": "f-en-wslow-15",
    "front": "two-faced",
-   "back": "dwulicowy"
+   "back": "**dwulicowy** (mówiący co innego w oczy, a co innego za plecami)",
+   "examples": [
+    "Don't trust him. He's two-faced."
+   ],
+   "note": "To przymiotnik złożony, pisany z łącznikiem. Podobnie: well-known, good-looking."
   },
   {
    "id": "f-en-wslow-16",
    "front": "let sleeping dogs lie",
-   "back": "nie ruszać tego, co spokojne"
+   "back": "**nie ruszać tego, co spokojne** (nie wywoływać wilka z lasu)",
+   "examples": [
+    "The problem is old. Let sleeping dogs lie."
+   ],
+   "note": "Dosłownie: pozwól śpiącym psom leżeć. Mówimy, gdy poruszenie sprawy mogłoby przynieść kłopoty."
   },
   {
    "id": "f-en-wslow-17",
    "front": "a storm in a teacup",
-   "back": "burza w szklance wody"
+   "back": "**burza w szklance wody** (wielkie poruszenie z drobnego powodu)",
+   "examples": [
+    "Their quarrel was just a storm in a teacup."
+   ],
+   "note": "To wersja brytyjska. W USA mówi się częściej a tempest in a teapot."
   },
   {
    "id": "f-en-wslow-18",
    "front": "burn the midnight oil",
-   "back": "pracować do późna w nocy"
+   "back": "**pracować lub uczyć się do późna w nocy**",
+   "examples": [
+    "She burned the midnight oil to finish the project."
+   ],
+   "note": "Idiom pochodzi z czasów lamp olejnych. Dziś mówimy tak o nocnej pracy lub nauce."
   },
   {
    "id": "f-en-wslow-19",
    "front": "sit on the fence",
-   "back": "nie zajmować stanowiska"
+   "back": "**nie zajmować stanowiska**, nie opowiadać się po żadnej stronie",
+   "examples": [
+    "Stop sitting on the fence – tell us what you think."
+   ],
+   "note": "Dosłownie: siedzieć na płocie i nie zejść na żadną stronę."
   },
   {
    "id": "f-en-wslow-20",
    "front": "bury the hatchet",
-   "back": "zakopać topór wojenny"
+   "back": "**zakopać topór wojenny** (pogodzić się)",
+   "examples": [
+    "After years of arguing, the brothers buried the hatchet."
+   ],
+   "note": "Polski odpowiednik jest dosłownym tłumaczeniem. Czasownik bury ma formę przeszłą buried."
   }
  ],
  "groups": [

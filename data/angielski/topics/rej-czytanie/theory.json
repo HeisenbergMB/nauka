@@ -25,33 +25,54 @@
  "flash": [
   {
    "id": "f-en-rczyt-01",
-   "front": "suggest / may / seem w tekście",
-   "back": "Zdanie nie jest pewne – nie możesz uznać go za udowodnione."
+   "front": "W tekście stoi suggest, may lub seem. Co to znaczy dla zdania w zadaniu?",
+   "back": "Autor **nie jest pewny**. Takiego zdania nie wolno traktować jak udowodnionego faktu.",
+   "examples": [
+    "Tekst: The results suggest that exercise helps concentration.",
+    "Zdanie: Exercise definitely improves concentration. → FALSE (definitely jest zbyt mocne)"
+   ],
+   "note": "Słowa niepewności: may, might, seem, appear, suggest, probably, perhaps. Słowa pewności: prove, show, always, definitely."
   },
   {
    "id": "f-en-rczyt-02",
-   "front": "Tekst: \"some people\". Zdanie: \"all people\".",
-   "back": "FALSE – uogólnienie."
+   "front": "Tekst mówi o some people, a zdanie o all people. TRUE czy FALSE?",
+   "back": "**FALSE** – zdanie uogólnia, bo rozszerza część osób na wszystkich.",
+   "examples": [
+    "Tekst: Some people prefer tea.",
+    "Zdanie: All people prefer tea. → FALSE"
+   ],
+   "note": "Typowe pary pułapek: some ↔ all, sometimes ↔ always, few ↔ none, can ↔ must."
   },
   {
    "id": "f-en-rczyt-03",
-   "front": "however / on the other hand",
-   "back": "wyrażenia przeciwstawne – zapowiadają zmianę kierunku myśli"
+   "front": "however / on the other hand – co zapowiadają?",
+   "back": "**przeciwieństwo**: za chwilę myśl zmieni kierunek",
+   "examples": [
+    "The film was long. However, it was never boring.",
+    "Cities are exciting. On the other hand, they can be noisy."
+   ],
+   "note": "Po tych słowach często leży odpowiedź na pytanie o zdanie lub opinię autora. Po however stawiamy przecinek."
   },
   {
    "id": "f-en-rczyt-04",
-   "front": "as a result",
-   "back": "w rezultacie – po nim następuje skutek"
+   "front": "as a result – co zapowiada?",
+   "back": "**skutek** tego, o czym była mowa wcześniej (w rezultacie)",
+   "examples": [
+    "It rained all day. As a result, we stayed at home."
+   ],
+   "note": "Bliskoznaczne: therefore, so, consequently. Przy brakujących zdaniach szukaj w poprzednim zdaniu przyczyny, do której pasuje skutek."
   },
   {
    "id": "f-en-rczyt-05",
-   "front": "Ile trwa arkusz rejonowy i ile ma punktów?",
-   "back": "90 minut i 100 punktów."
+   "front": "Etap rejonowy: ile trwa arkusz i ile ma punktów?",
+   "back": "90 minut i 100 punktów.",
+   "note": "To średnio ok. 54 sekundy na punkt. Zadania dłuższe (tekst z lukami, przekształcenia) zaplanuj tak, żeby zostało kilka minut na sprawdzenie pisowni."
   },
   {
    "id": "f-en-rczyt-06",
-   "front": "Dwa zdania w zadaniu z brakującymi zdaniami są ...",
-   "back": "zbędne – nie pasują do żadnej luki."
+   "front": "W zadaniu z brakującymi zdaniami są dwa zdania więcej niż luk. Co to znaczy?",
+   "back": "Dwa zdania są **zbędne** – nie pasują do żadnej luki.",
+   "note": "Szukaj w zdaniach wokół luki wskazówek: zaimków (he, this, they), spójników i powtórzonych słów. Najpierw wstaw zdania, których jesteś pewny, resztę dopasuj eliminacją."
   }
  ],
  "groups": [

@@ -31,32 +31,58 @@
   {
    "id": "f-en-czyt-01",
    "front": "Zdanie zawiera always, never lub all. Na co uważasz?",
-   "back": "To słowa o skrajnym znaczeniu: sprawdź, czy tekst naprawdę potwierdza \"zawsze/nigdy/wszystko\"."
+   "back": "Takie słowa mówią o **100%**. Zdanie jest TRUE tylko wtedy, gdy tekst potwierdza „zawsze / nigdy / wszyscy”.",
+   "examples": [
+    "Tekst: Most pupils like the new canteen.",
+    "Zdanie: All pupils like the new canteen. → FALSE (most ≠ all)"
+   ],
+   "note": "Podobnie działają: every, only, nobody, completely. Mocnym słowom w zdaniu rzadko odpowiadają łagodne słowa w tekście (most, often, some)."
   },
   {
    "id": "f-en-czyt-02",
-   "front": "Tekst nie wspomina o rzeczy z zdania. Co robisz?",
-   "back": "Nie zgadujesz z własnej wiedzy: odpowiedź w arkuszu wynika z tekstu."
+   "front": "Zdanie mówi o czymś, czego tekst w ogóle nie wspomina. Co robisz?",
+   "back": "Nie zgadujesz z własnej wiedzy. Odpowiedź musi wynikać z tekstu: jeśli nie wskażesz fragmentu, który zdanie potwierdza, nie uznajesz go za prawdziwe.",
+   "examples": [
+    "Zdanie: The writer lives in Paris.",
+    "Tekst mówi tylko, że często tam jeździ → nie możesz uznać, że tam mieszka."
+   ],
+   "note": "Szukaj konkretnego fragmentu i go zaznacz. Brak potwierdzenia w tekście zwykle oznacza FALSE."
   },
   {
    "id": "f-en-czyt-03",
-   "front": "more than half",
-   "back": "więcej niż połowa (ponad 50%)"
+   "front": "more than half – ile to w liczbach?",
+   "back": "więcej niż połowa (ponad 50%)",
+   "examples": [
+    "More than half of the students walk to school.",
+    "= ponad 50% uczniów chodzi do szkoły pieszo."
+   ],
+   "note": "Uważaj: more than half to nie to samo co half. Dokładnie 50% to exactly half. Takie wyrażenia pojawiają się w zdaniach z procentami i ułamkami."
   },
   {
    "id": "f-en-czyt-04",
-   "front": "one in five",
-   "back": "jeden na pięciu, czyli 20%"
+   "front": "one in five – ile to procent?",
+   "back": "jeden na pięciu, czyli 20%",
+   "examples": [
+    "One in five teenagers has a part-time job.",
+    "= 20% nastolatków pracuje dorywczo."
+   ],
+   "note": "Wzór: one in ten = 10%, one in four = 25%, three in four = 75%. Podobnie: a quarter = 25%, a third ≈ 33%."
   },
   {
    "id": "f-en-czyt-05",
-   "front": "Ile czasu i punktów ma arkusz etapu szkolnego?",
-   "back": "60 minut i 100 punktów."
+   "front": "Etap szkolny: ile trwa arkusz i ile ma punktów?",
+   "back": "60 minut i 100 punktów.",
+   "note": "To średnio ok. 36 sekund na punkt. Nie utykaj na jednym zadaniu: zaznacz je, idź dalej i wróć, jeśli zostanie czas."
   },
   {
    "id": "f-en-czyt-06",
-   "front": "Co jest ważniejsze: te same słowa czy to samo znaczenie?",
-   "back": "Znaczenie – zdania są zwykle parafrazą tekstu."
+   "front": "Co jest ważniejsze w zadaniu TRUE/FALSE: te same słowa czy to samo znaczenie?",
+   "back": "Znaczenie. Zdania w zadaniu to zwykle parafraza tekstu, czyli to samo innymi słowami.",
+   "examples": [
+    "Tekst: The museum opens at nine.",
+    "Zdanie: You can enter the museum in the morning. → TRUE (inne słowa, to samo znaczenie)"
+   ],
+   "note": "Pułapka działa też odwrotnie: zdanie może powtarzać słowa z tekstu, a zmieniać szczegół (liczbę, osobę, czas). Wtedy jest FALSE."
   }
  ],
  "groups": [

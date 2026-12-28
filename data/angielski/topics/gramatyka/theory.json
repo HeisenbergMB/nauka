@@ -50,63 +50,124 @@
  "flash": [
   {
    "id": "f-en-gram-01",
-   "front": "used to + ?",
-   "back": "bezokolicznik: dawny nawyk lub stan"
+   "front": "used to (dawniej tak było, teraz już nie) – co stoi po nim?",
+   "back": "bezokolicznik: used to **play**. Mówi o dawnym nawyku lub stanie, który się skończył.",
+   "examples": [
+    "I used to play chess every day.",
+    "Did you use to live here? (w pytaniu i przeczeniu: did/didn't + use to)"
+   ],
+   "note": "Nie mylić z be used to (przyzwyczajony). Used to nie ma formy teraźniejszej: o dzisiejszym nawyku mówimy Present Simple."
   },
   {
    "id": "f-en-gram-02",
-   "front": "be used to + ?",
-   "back": "-ing lub rzeczownik: być przyzwyczajonym"
+   "front": "be used to (być przyzwyczajonym) – co stoi po nim?",
+   "back": "forma **-ing** lub rzeczownik: be used to doing / to something.",
+   "examples": [
+    "I'm used to getting up early.",
+    "She isn't used to the heat."
+   ],
+   "note": "Czasownik be zmienia formę: am/is/are used to (teraz), was used to (kiedyś). Porównaj: I used to play (kiedyś grałem) i I am used to playing (jestem przyzwyczajony do grania). Get used to = przyzwyczajać się."
   },
   {
    "id": "f-en-gram-03",
-   "front": "Strona bierna: Past Simple",
-   "back": "was/were + III forma"
+   "front": "Strona bierna w Past Simple: jak ją zbudować?",
+   "back": "**was / were + III forma** czasownika",
+   "examples": [
+    "The castle was built in 1250.",
+    "The letters were sent yesterday."
+   ],
+   "note": "Strony biernej używamy, gdy ważniejszy jest skutek niż sprawca. Sprawcę możesz dodać przez by: The book was written by Orwell."
   },
   {
    "id": "f-en-gram-04",
-   "front": "Strona bierna: Present Perfect",
-   "back": "have/has + been + III forma"
+   "front": "Strona bierna w Present Perfect: jak ją zbudować?",
+   "back": "**have / has + been + III forma** czasownika",
+   "examples": [
+    "The road has been repaired.",
+    "Three new rooms have been added."
+   ],
+   "note": "Słowo been jest obowiązkowe; bez niego zdanie byłoby czynne. Liczbę dobieramy do podmiotu: has been (jeden), have been (wielu)."
   },
   {
    "id": "f-en-gram-05",
-   "front": "Mowa zależna: will zmienia się w ...",
-   "back": "would"
+   "front": "Mowa zależna po czasowniku w przeszłości (said, told): w co zmienia się will?",
+   "back": "w **would**",
+   "examples": [
+    "„I will call you,” he said.",
+    "→ He said (that) he would call me."
+   ],
+   "note": "Cofamy czas o krok: am/is → was, can → could, will → would, Present Simple → Past Simple. Zmieniają się też zaimki (I → he) i okoliczniki (tomorrow → the next day)."
   },
   {
    "id": "f-en-gram-06",
-   "front": "II okres warunkowy: schemat",
-   "back": "If + Past Simple, would + bezokolicznik"
+   "front": "II okres warunkowy (sytuacja nierealna lub mało prawdopodobna): jaki schemat?",
+   "back": "**If + Past Simple, would + bezokolicznik**",
+   "examples": [
+    "If I had more time, I would learn Spanish.",
+    "If she were taller, she would play basketball."
+   ],
+   "note": "Po if stoi czas przeszły, ale sens dotyczy teraźniejszości lub przyszłości. Z I/he/she/it można użyć were; w radach: If I were you, I would apologise."
   },
   {
    "id": "f-en-gram-07",
-   "front": "Present Perfect Continuous: budowa",
-   "back": "have/has + been + -ing"
+   "front": "Present Perfect Continuous: jak go zbudować i kiedy używamy?",
+   "back": "**have / has + been + -ing**. Podkreśla czas trwania czynności, która trwa do teraz.",
+   "examples": [
+    "I have been waiting for an hour.",
+    "It has been raining since morning."
+   ],
+   "note": "Często występuje z for (for two hours – jak długo) i since (since 8 o'clock – od kiedy)."
   },
   {
    "id": "f-en-gram-08",
-   "front": "Future Continuous: budowa",
-   "back": "will be + -ing"
+   "front": "Future Continuous: jak go zbudować i kiedy używamy?",
+   "back": "**will be + -ing**. Czynność będzie w toku w określonym momencie w przyszłości.",
+   "examples": [
+    "This time tomorrow I will be flying to London.",
+    "Don't call at eight. We will be having dinner."
+   ],
+   "note": "Porównaj: I will fly to London (zapowiedź lub decyzja) i I will be flying to London (w tym momencie będę w trakcie lotu)."
   },
   {
    "id": "f-en-gram-09",
-   "front": "Pytanie o podmiot: czy potrzebne did/does?",
-   "back": "Nie: Who broke the cup?"
+   "front": "Pytanie o podmiot (Kto? Co się stało?): czy potrzebne did / does?",
+   "back": "**Nie.** Szyk jest taki jak w zdaniu oznajmującym: Who broke the cup?",
+   "examples": [
+    "Who broke the cup?",
+    "Which team won the match?"
+   ],
+   "note": "Porównaj: pytanie o dopełnienie ma did (Who did you meet? – Kogo spotkałeś?), a pytanie o podmiot nie (Who met you? – Kto cię spotkał?)."
   },
   {
    "id": "f-en-gram-10",
-   "front": "Question tag do: You aren't tired, ...",
-   "back": "are you?"
+   "front": "Question tag po zdaniu przeczącym: You aren't tired, ...?",
+   "back": "**are you?** – zdanie przeczące, więc tag twierdzący.",
+   "examples": [
+    "You aren't tired, are you?",
+    "She likes tea, doesn't she?"
+   ],
+   "note": "Zasada: zdanie twierdzące → tag przeczący, zdanie przeczące → tag twierdzący. Czasownik w tagu bierzemy z czasu zdania (will → won’t, Present Simple → do/does). Wyjątki: I am → aren’t I?, Let’s → shall we?, tryb rozkazujący → will you?"
   },
   {
    "id": "f-en-gram-11",
-   "front": "enjoy / avoid / mind + ?",
-   "back": "forma -ing"
+   "front": "Po czasownikach enjoy, avoid, mind stoi ...?",
+   "back": "forma **-ing**: enjoy swimming",
+   "examples": [
+    "I enjoy reading.",
+    "She avoids eating sweets.",
+    "Do you mind waiting a moment?"
+   ],
+   "note": "Po tych czasownikach nie używamy bezokolicznika z to. Podobnie: finish, suggest, keep, give up, can't stand."
   },
   {
    "id": "f-en-gram-12",
-   "front": "let / make + osoba + ?",
-   "back": "bezokolicznik bez to"
+   "front": "Po let i make + osoba stoi ...?",
+   "back": "bezokolicznik **bez to**: let him go, make her laugh",
+   "examples": [
+    "My parents let us stay up late.",
+    "The film made everybody cry."
+   ],
+   "note": "Uwaga na stronę bierną: po make wraca to (He was made to apologise)."
   }
  ]
 }

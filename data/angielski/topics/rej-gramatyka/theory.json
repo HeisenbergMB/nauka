@@ -45,63 +45,122 @@
  "flash": [
   {
    "id": "f-en-rgram-01",
-   "front": "must have + III forma",
-   "back": "pewny wniosek o przeszłości"
+   "front": "must have + III forma: co wyraża?",
+   "back": "**pewny wniosek** o przeszłości: na pewno tak było",
+   "examples": [
+    "The streets are wet. It must have rained.",
+    "He must have forgotten his keys."
+   ],
+   "note": "Wniosek wynika z dowodów, które widzisz teraz. Przeciwieństwo (na pewno nie było): can't have + III forma."
   },
   {
    "id": "f-en-rgram-02",
-   "front": "can't have + III forma",
-   "back": "pewność, że coś się nie stało"
+   "front": "can't have + III forma: co wyraża?",
+   "back": "**pewność, że coś się nie stało**",
+   "examples": [
+    "She can't have seen us – she was abroad.",
+    "They can't have left yet; their car is still here."
+   ],
+   "note": "W tym znaczeniu używamy can't have (albo couldn't have), nie mustn't have. Zdanie dotyczy przeszłości, ale oceniasz je z dzisiejszej perspektywy."
   },
   {
    "id": "f-en-rgram-03",
-   "front": "should have + III forma",
-   "back": "krytyka lub żal: powinieneś był"
+   "front": "should have + III forma: co wyraża?",
+   "back": "**krytykę lub żal**: powinieneś był, a tego nie zrobiłeś",
+   "examples": [
+    "You should have called me.",
+    "I shouldn't have eaten so much."
+   ],
+   "note": "shouldn’t have + III forma = nie powinienem był tego robić (a zrobiłem). Nie myl z needn’t have + III forma = niepotrzebnie to zrobiłem. Czynność już się odbyła – zmiany nie ma."
   },
   {
    "id": "f-en-rgram-04",
-   "front": "III okres warunkowy",
-   "back": "If + Past Perfect, would have + III forma"
+   "front": "III okres warunkowy (o przeszłości, której nie da się zmienić): jaki schemat?",
+   "back": "**If + Past Perfect, would have + III forma**",
+   "examples": [
+    "If I had studied harder, I would have passed.",
+    "If it hadn’t rained, we would have gone to the beach."
+   ],
+   "note": "Wyraża żal lub domysł o przeszłości, która potoczyła się inaczej. Nie wstawiaj would po if: błędne jest If I would have studied."
   },
   {
    "id": "f-en-rgram-05",
-   "front": "have something done",
-   "back": "zlecić wykonanie usługi: have my hair cut"
+   "front": "have something done: co oznacza ta konstrukcja?",
+   "back": "**zlecić wykonanie usługi** komuś innemu: have + dopełnienie + III forma",
+   "examples": [
+    "I had my hair cut yesterday.",
+    "We are having the windows cleaned."
+   ],
+   "note": "Nie robisz tego sam. Czas pokazuje have: had (przeszłość), am having (teraz), will have (przyszłość)."
   },
   {
    "id": "f-en-rgram-06",
-   "front": "warn + osoba + ?",
-   "back": "(not) to + bezokolicznik"
+   "front": "warn + osoba + ... : co stoi po osobie?",
+   "back": "**(not) to + bezokolicznik**: warn him not to go",
+   "examples": [
+    "The teacher warned us not to be late.",
+    "She warned him to be quiet."
+   ],
+   "note": "Taki sam wzorzec mają tell, ask, advise i remind (+ osoba + to + bezokolicznik). Często pojawia się w mowie zależnej."
   },
   {
    "id": "f-en-rgram-07",
-   "front": "admit + ?",
-   "back": "-ing: admitted breaking"
+   "front": "admit + ... : co stoi po admit?",
+   "back": "forma **-ing**: admitted breaking",
+   "examples": [
+    "He admitted breaking the window.",
+    "She admitted lying to us."
+   ],
+   "note": "Admit może też mieć zdanie z that: He admitted that he had broken it. Z formą -ing łączą się też deny i suggest."
   },
   {
    "id": "f-en-rgram-08",
-   "front": "It's high time + ?",
-   "back": "Past Simple: It's high time you left."
+   "front": "It's high time + ... (najwyższy czas, żeby ...): jaki czas po tym zwrocie?",
+   "back": "podmiot + **Past Simple**: It's high time you left.",
+   "examples": [
+    "It's high time we went home.",
+    "It's time you learned to cook."
+   ],
+   "note": "Forma jest przeszła, a sens dotyczy teraz. Do ogólnej wypowiedzi wystarczy It's time to go (bezokolicznik)."
   },
   {
    "id": "f-en-rgram-09",
-   "front": "had better + ?",
-   "back": "bezokolicznik bez to"
+   "front": "had better + ... : co stoi po had better?",
+   "back": "bezokolicznik **bez to**: you had better go",
+   "examples": [
+    "You had better take an umbrella.",
+    "We'd better hurry."
+   ],
+   "note": "To rada lub ostrzeżenie, ze znaczeniem teraźniejszym i przyszłym, mimo formy had. Przeczenie: had better not + bezokolicznik."
   },
   {
    "id": "f-en-rgram-10",
-   "front": "Past Perfect Continuous: budowa",
-   "back": "had been + -ing"
+   "front": "Past Perfect Continuous: jak go zbudować i kiedy używamy?",
+   "back": "**had been + -ing**. Czynność trwała do określonego momentu w przeszłości.",
+   "examples": [
+    "She was tired because she had been working all day.",
+    "They had been waiting for an hour when the bus came."
+   ],
+   "note": "Często występuje z for i since albo tłumaczy przyczynę czegoś, co było potem."
   },
   {
    "id": "f-en-rgram-11",
-   "front": "Odpowiedź na \"I'm tired.\" w znaczeniu \"ja też\"",
-   "back": "So am I."
+   "front": "Ktoś mówi: I'm tired. Jak odpowiesz w znaczeniu „ja też”?",
+   "back": "**So am I.**",
+   "examples": [
+    "„I'm tired.” – „So am I.”",
+    "„I love pizza.” – „So do I.”"
+   ],
+   "note": "Wzór: So + czasownik pomocniczy + podmiot. Pomocniczy musi pasować do zdania: I can swim → So can I; I have finished → So have I. Przeczenie: Neither / Nor am I."
   },
   {
    "id": "f-en-rgram-12",
-   "front": "Skrócenie (mustn't) w limicie słów",
-   "back": "liczy się jako jedno słowo"
+   "front": "Zadanie z limitem słów: jak liczy się skrót, np. mustn't?",
+   "back": "jako **jedno słowo**",
+   "examples": [
+    "You mustn't be late. (limit: 3 słowa: mustn't, be, late)"
+   ],
+   "note": "Limit w przekształceniach ze słowem kluczowym obejmuje także podane słowo. Nie zmieniaj formy słowa kluczowego i nie dopisuj go drugi raz."
   }
  ],
  "groups": [

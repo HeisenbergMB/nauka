@@ -93,7 +93,7 @@ export function lintData(data, sheets = null) {
 
   // ujawnienie klucza arkusza w kartach teorii i fiszkach (dla słownictwa i faktów; struktury gramatyczne są tematem kart, więc pytania ze słowem kluczowym pomijamy)
   if (sheets) {
-    const corpus = [...data.cards.map((c) => `${c.title} ${c.body} ${(c.examples || []).join(' ')} ${c.tip || ''}`), ...data.flash.map((f) => `${f.front} ${f.back}`)].join('\n').toLowerCase();
+    const corpus = [...data.cards.map((c) => `${c.title} ${c.body} ${(c.examples || []).join(' ')} ${c.tip || ''}`), ...data.flash.map((f) => `${f.front} ${f.back} ${(f.examples || []).join(' ')} ${f.note || ''}`)].join('\n').toLowerCase();
     const leaked = (key) => {
       const k = key.toLowerCase().replace(/[?.!]$/, '').trim();
       if (k.length < 6 || k.split(/\s+/).every((x) => STOP.has(x))) return false;

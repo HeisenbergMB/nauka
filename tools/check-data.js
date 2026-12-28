@@ -177,6 +177,15 @@ function checkSubject(subject) {
       if (!f.front || !f.back) err(w, 'brak front/back');
       checkText(f.front, w);
       checkText(f.back, w);
+      // opcjonalny kontekst fiszki: przykładowe zdania i uwaga
+      if (f.examples !== undefined) {
+        if (!Array.isArray(f.examples) || !f.examples.length || f.examples.some((e) => typeof e !== 'string' || !e.trim())) err(w, 'examples: niepusta tablica niepustych tekstów');
+        else for (const e of f.examples) checkText(e, `${w} example`);
+      }
+      if (f.note !== undefined) {
+        if (typeof f.note !== 'string' || f.note.trim().length < 15) err(w, 'note: tekst (min. 15 znaków)');
+        else checkText(f.note, `${w} note`);
+      }
     }
   }
 
